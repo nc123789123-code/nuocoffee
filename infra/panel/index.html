@@ -134,6 +134,8 @@ dl.gl dt{font-weight:600;color:var(--text);}
 dl.gl dd{color:var(--muted);}
 .cta{display:inline-block;margin-top:10px;font-weight:700;font-size:.9rem;color:#08131c;text-decoration:none;
   background:linear-gradient(100deg,var(--tiffany2),var(--tiffany) 30%,var(--sky) 58%,var(--pink) 92%);border-radius:999px;padding:10px 18px;}
+#primer ~ .card .flow .t{width:66px;white-space:nowrap;}
+#primer ~ .card td:first-child{white-space:nowrap;padding-right:10px;}
 </style>
 <link rel="stylesheet" href="/lib/editorial.css" />
 <script src="/lib/logo.js" defer></script>
@@ -143,7 +145,7 @@ dl.gl dd{color:var(--muted);}
 <nav class="bar"><div class="bar__in">
   <span class="cup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h11v4a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V9Z"/><path d="M16 10h2.4a2.4 2.4 0 0 1 0 4.8H16"/><path d="M8 3.4c-.5 1 .5 1.6 0 2.6M11.5 3.4c-.5 1 .5 1.6 0 2.6"/></svg></span>
   <span class="bar__n"><a href="/">Coffee with Onlu</a></span>
-  <span class="jump"><a href="#flow">流程</a><a href="#topics">话题</a><a href="#prep">准备</a><a href="#rules">须知</a></span>
+  <span class="jump"><a href="#flow">流程</a><a href="#topics">话题</a><a href="#primer">科普</a><a href="#prep">准备</a><a href="#rules">须知</a></span>
 </div></nav>
 <div class="wrap">
 
@@ -180,7 +182,7 @@ dl.gl dd{color:var(--muted);}
   <div class="card" style="--ac:var(--pink)">
     <div class="k">Part III</div>
     <div class="t">Underwriting, Due Diligence &amp; Risk Management<br><span style="color:var(--muted);font-weight:500;font-size:.9rem">承销、尽调与风险管理</span></div>
-    <ul class="dots" style="--ac:var(--pink)"><li>相较于传统基建资产，数据中心在估值、财务尽调、现金流质量、投资回报及交易执行方面有哪些特殊考虑？</li><li>在数据中心融资中，如何评估租户信用、长期合同、Cash Flow Visibility、电力供应、建设风险及 Sponsor Support？</li><li>面对建设延期、需求放缓、电力不足及客户违约等情景，如何进行 Cash Flow Modeling 及 Downside Stress Test？</li></ul>
+    <ul class="dots" style="--ac:var(--pink)"><li>相较于传统基建资产，数据中心在估值、财务尽调、现金流质量、投资回报及交易执行方面有哪些特殊考虑？</li><li>在数据中心融资中，如何评估租户信用、长期合同、电力供应、建设风险及 Sponsor Support？如何做 Downside Stress Test？</li><li>基础设施 M&amp;A 怎么定价和执行：Locked Box 还是 Completion Accounts，签约到交割之间的风险怎么在 SPA 里分配？</li></ul>
   </div>
   <div class="card" style="--ac:#ffc35a">
     <div class="k">Part IV</div>
@@ -197,6 +199,60 @@ dl.gl dd{color:var(--muted);}
       <li><b>带一个问题来</b>：Q&amp;A 有 20 分钟，具体的问题最容易得到好回答。Panel 后还有小组讨论时间。</li>
       <li>你最近在工作里碰到的数据中心、电力或 AI 融资相关的案例或疑问。</li>
       <li>如果现在有一笔钱投基础设施，你会投哪个细分领域？现场可以对照嘉宾的答案。</li>
+    </ul>
+  </div>
+
+  <h2 id="primer" style="--ac:var(--sky)">5 分钟科普：数据中心投融资 101</h2>
+  <p class="txt">大家背景不同，这部分帮大家对齐基本概念。都是通用框架，具体项目差异很大。</p>
+
+  <div class="card" style="--ac:var(--tiffany)">
+    <div class="k">1 · 数据中心怎么赚钱</div>
+    <ul class="dots" style="--ac:var(--tiffany)">
+      <li><b>卖的是“带电的空间”</b>：租金通常按电力容量（MW / kW）计，而不是按面积。能拿到多少电，基本决定了能租出多少。</li>
+      <li><b>三类主要模式</b>：<b>Build-to-suit / Hyperscale</b>（为一家大型云厂商定制，长租约）；<b>Wholesale</b>（整层或整栋租给少数大租户）；<b>Colocation</b>（按机柜租给很多中小客户，租约短、单价高）。</li>
+      <li><b>租户信用 = 现金流质量</b>：投资级 hyperscaler 签的长租约，现金流接近“类债券”；租户越分散、越小、租期越短，风险和收益都越高。</li>
+    </ul>
+  </div>
+
+  <div class="card" style="--ac:var(--sky)">
+    <div class="k">2 · 一个项目的生命周期和对应的钱</div>
+    <ol class="flow" style="margin-top:8px">
+      <li><span class="t">拿地拿电</span><span><b>Sponsor 股权 / 开发资本</b><span class="s">风险最高：并网排队、审批、能不能签到租户都还不确定</span></span></li>
+      <li><span class="t">建设</span><span><b>Construction loan、Private Credit</b><span class="s">按建设进度放款，看重完工风险和 Sponsor Support</span></span></li>
+      <li><span class="t">稳定运营</span><span><b>再融资：Term loan、ABS / CMBS、投资级债券</b><span class="s">租满、现金流稳定后，换成更便宜、更长期的钱</span></span></li>
+      <li><span class="t">退出</span><span><b>M&amp;A、出售股权、引入长期资本（养老金、基础设施基金）</b><span class="s">开发商回收资本，投入下一个项目</span></span></li>
+    </ol>
+  </div>
+
+  <div class="card" style="--ac:var(--indigo)">
+    <div class="k">3 · GPU 融资和数据中心融资不是一回事</div>
+    <table>
+      <tr><th></th><th>数据中心（楼 + 电）</th><th>GPU（芯片和服务器）</th></tr>
+      <tr><td><b>资产寿命</b></td><td>几十年，可以换租户</td><td>几年，技术迭代快</td></tr>
+      <tr><td><b>抵押品价值</b></td><td>相对稳定，看电力和位置</td><td>下降快，残值不确定</td></tr>
+      <tr><td><b>常见结构</b></td><td>Project finance、ABS、CMBS</td><td>设备融资、租赁、表外 SPV</td></tr>
+      <tr><td><b>贷方最担心</b></td><td>建设延期、电力、租户续约</td><td>折旧速度、租约到期后谁来用</td></tr>
+    </table>
+  </div>
+
+  <div class="card" style="--ac:var(--pink)">
+    <div class="k">4 · M&amp;A 交易机制入门</div>
+    <ul class="dots" style="--ac:var(--pink)">
+      <li><b>Locked Box</b>：按过去某个日期的资产负债表定价，之后价格不变，靠“漏损”（leakage）条款防止卖方期间把钱拿走。卖方喜欢，确定性高。</li>
+      <li><b>Completion Accounts</b>：交割后按交割日实际的净债务、营运资本等调整价格。买方喜欢，但交割后容易有争议。</li>
+      <li><b>Signing 到 Closing</b>：签约后往往要等监管审批（如外资收购涉及的 CFIUS、电力资产涉及的 FERC）和融资到位，这段时间的风险靠 Interim Covenants（卖方经营限制）和 Closing Conditions（交割前提）来分配。</li>
+      <li><b>W&amp;I 保险</b>：陈述与保证保险，卖方的保证出问题时由保险赔，买卖双方都少一点扯皮，在基础设施交易里很常见。</li>
+      <li><b>数据中心尽调特别看</b>：电力合同和并网排队位置、租约条款（续约、提前终止、扩容权）、建设合同和工期、冷却和设备更新的资本开支。</li>
+    </ul>
+  </div>
+
+  <div class="card" style="--ac:#ffc35a">
+    <div class="k">5 · 政策情景（如 Blue Wave）怎么影响数据中心债务定价</div>
+    <ul class="dots" style="--ac:#ffc35a">
+      <li><b>利率和财政</b>：财政和货币政策预期变化，会直接影响基准利率和再融资成本。</li>
+      <li><b>能源政策</b>：清洁能源税收抵免、电网审批和环保要求，会改变电力成本和建设时间表。</li>
+      <li><b>电价分摊</b>：大型用电负荷由谁承担电网升级成本，是各州正在讨论的问题，直接影响项目经济性。</li>
+      <li><b>监管和外资审查</b>：对科技公司、外资收购的态度，影响 M&amp;A 能不能做、多久能做完。</li>
     </ul>
   </div>
 
@@ -221,6 +277,15 @@ dl.gl dd{color:var(--muted);}
     <dt>Hyperscaler</dt><dd>大型云服务商，通常是数据中心最重要的长期租户。</dd>
     <dt>PPA</dt><dd>Power purchase agreement，长期购电协议。</dd>
     <dt>ABS</dt><dd>资产证券化，数据中心和光纤资产已有相关发行。</dd>
+    <dt>MW / IT load</dt><dd>数据中心能给服务器供多少电，是衡量规模和计租的核心单位。</dd>
+    <dt>PUE</dt><dd>总用电 ÷ IT 设备用电，越接近 1 越省电。</dd>
+    <dt>WALT</dt><dd>加权平均剩余租期，越长现金流越确定。</dd>
+    <dt>DSCR</dt><dd>偿债覆盖率 = 可用于还债的现金流 ÷ 当期本息，贷款条款常设最低要求。</dd>
+    <dt>LTC / LTV</dt><dd>贷款占项目总成本 / 资产价值的比例，衡量杠杆。</dd>
+    <dt>Cap rate</dt><dd>净运营收入 ÷ 资产价格，越低代表估值越高。</dd>
+    <dt>W&amp;I insurance</dt><dd>陈述与保证保险，M&amp;A 中替代部分卖方赔偿责任。</dd>
+    <dt>CFIUS</dt><dd>美国外国投资委员会，审查外资收购是否涉及国家安全。</dd>
+    <dt>Blue Wave</dt><dd>指民主党在选举中大幅获胜、同时掌控更多政府部门的情形。</dd>
   </dl>
 
   <h2 id="rules" style="--ac:var(--indigo)">参加须知</h2>
