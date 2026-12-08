@@ -81,6 +81,7 @@
       note: "Closed-door panel · infra PE, project finance and M&A advisory",
       full: false,
       partiful: "",
+      page: "/infra/panel/",
       luma: "https://luma.com/fq4y5lqk",
     },
     {

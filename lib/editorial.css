@@ -70,3 +70,7 @@ input[type="checkbox"], input[type="radio"] { width: auto !important; accent-col
 
 /* headline tags as plain labels, like the homepage */
 .hl__cat { border: 0 !important; padding: 0 !important; border-radius: 0 !important; background: none !important; }
+
+/* Nav brand: keep "Coffee with Onlu" on one line next to the mark */
+.bar__n{white-space:nowrap;}
+@media (max-width:420px){.bar__n{font-size:.8rem;}}
