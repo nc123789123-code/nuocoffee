@@ -135,6 +135,12 @@ dl.gl dt{font-weight:600;color:var(--text);}
 dl.gl dd{color:var(--muted);}
 .cta{display:inline-block;margin-top:10px;font-weight:700;font-size:.9rem;color:#08131c;text-decoration:none;
   background:linear-gradient(100deg,var(--tiffany2),var(--tiffany) 30%,var(--sky) 58%,var(--pink) 92%);border-radius:999px;padding:10px 18px;}
+.who{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px;}
+.who span{font-family:var(--mono);font-size:.66rem;font-weight:700;letter-spacing:.06em;color:var(--ac,var(--tiffany));border:1px solid var(--ac,var(--tiffany));border-radius:999px;padding:2px 9px;opacity:.9;}
+ol.qs li .who{margin-top:5px;}
+#qwrap{counter-reset:q;}
+#qwrap ol.qs{counter-reset:none;}
+.part{font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;color:var(--dim);margin-left:auto;}
 </style>
 <link rel="stylesheet" href="/lib/editorial.css" />
 <script src="/lib/logo.js" defer></script>
@@ -144,88 +150,63 @@ dl.gl dd{color:var(--muted);}
 <nav class="bar"><div class="bar__in">
   <span class="cup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h11v4a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V9Z"/><path d="M16 10h2.4a2.4 2.4 0 0 1 0 4.8H16"/><path d="M8 3.4c-.5 1 .5 1.6 0 2.6M11.5 3.4c-.5 1 .5 1.6 0 2.6"/></svg></span>
   <span class="bar__n"><a href="/">Coffee with Onlu</a></span>
-  <span class="jump"><a href="#flow">流程</a><a href="#ask">准备</a><a href="#topics">话题</a><a href="#rules">约定</a></span>
+  <span class="jump"><a href="#flow">流程</a><a href="#topics">话题分工</a><a href="#rules">约定</a></span>
 </div></nav>
 <div class="wrap">
 
   <header>
-    <p class="eyebrow">嘉宾资料 · Panelist brief</p>
+    <p class="eyebrow">嘉宾版 · Panelist brief</p>
     <h1>Infrastructure &amp;<br><span class="grad">Digital Infrastructure</span></h1>
-    <p class="facts">周六 12月12日 · 3:15–5:30 PM · 纽约 · 闭门 Panel · <a href="https://luma.com/fq4y5lqk" target="_blank" rel="noopener">Luma</a></p>
-    <p class="lede"><b>感谢您抽时间参加！</b>这页是给嘉宾的讨论框架和活动安排。以下为初步框架，具体问题和时间可以根据各位的背景和兴趣灵活调整，<b>欢迎提出希望重点分享的交易案例或讨论方向。</b></p>
+    <p class="facts">周六 12月12日 · 3:00 签到 · 3:15 开始 · 5:30 结束 · 纽约 · 闭门 Panel · <a href="https://luma.com/fq4y5lqk" target="_blank" rel="noopener">Luma</a></p>
+    <p class="lede"><b>感谢各位抽时间参加！</b>以下问题结合了参与者的报名反馈及各位嘉宾的专业背景，<b>分工仅作为讨论参考</b>。欢迎大家从各自的角度自由补充、交流不同观点，不需要逐一准备正式回答，现场也会根据讨论情况灵活调整。</p>
   </header>
 
   <h2 id="flow" style="--ac:var(--tiffany2)">活动流程</h2>
   <ol class="flow">
-    <li><span class="t">3:15</span><span><b>开场及嘉宾介绍</b><span class="s">10 分钟 · 全体 · 每位约 1–2 分钟：背景 + 目前关注的方向</span></span></li>
-    <li><span class="t">3:25</span><span><b>AI 基础设施投资趋势</b><span class="s">15 分钟 · Infrastructure PE / M&amp;A</span></span></li>
-    <li><span class="t">3:40</span><span><b>融资结构与资本来源</b><span class="s">20 分钟 · Project Finance / Private Credit</span></span></li>
-    <li><span class="t">4:00</span><span><b>Infrastructure M&amp;A：交易定价与执行</b><span class="s">15 分钟 · Energy &amp; Infrastructure M&amp;A</span></span></li>
-    <li><span class="t">4:15</span><span><b>估值、信用分析与投资风险</b><span class="s">10 分钟 · Infrastructure PE / Project Finance</span></span></li>
-    <li><span class="t">4:25</span><span><b>未来投资机会与市场展望</b><span class="s">10 分钟 · 全体</span></span></li>
-    <li><span class="t">4:35</span><span><b>观众 Q&amp;A</b><span class="s">10 分钟 · 全体</span></span></li>
-    <li><span class="t">4:45</span><span><b>Networking</b><span class="s">30 分钟 · 自由交流</span></span></li>
-    <li><span class="t">5:15</span><span><b>收尾</b><span class="s">活动 5:30 前结束</span></span></li>
+    <li><span class="t">3:00</span><span><b>Check-in &amp; Networking</b><span class="s">15 分钟 · 嘉宾建议 2:50 前到场</span></span></li>
+    <li><span class="t">3:15</span><span><b>Opening &amp; Speaker Introduction</b><span class="s">10 分钟 · 每位约 1–2 分钟：背景 + 最近关注的方向</span></span></li>
+    <li><span class="t">3:25</span><span><b>Panel Discussion</b><span class="s">75 分钟 · Part I–IV，见下方</span></span></li>
+    <li><span class="t">4:40</span><span><b>Audience Q&amp;A</b><span class="s">20 分钟</span></span></li>
+    <li><span class="t">5:00</span><span><b>Networking &amp; Small Group Discussions</b><span class="s">30 分钟 · 5:30 结束</span></span></li>
   </ol>
-  <p class="txt">各环节标注的是<b>主要讨论的领域</b>，其他嘉宾随时欢迎补充或提出不同看法。不需要准备 slides。如方便，建议提前 10–15 分钟到场。</p>
 
-  <h2 id="ask" style="--ac:var(--pink)">想请您提前想一想</h2>
-  <div class="card" style="--ac:var(--pink)">
-    <ul class="dots" style="--ac:var(--pink)">
-      <li><b>开场 1–2 分钟：</b>您的背景，以及最近最关注的一个方向。</li>
-      <li><b>1–2 个交易或项目案例</b>（可匿名、可模糊数字）：最能说明您观点的那种。</li>
-      <li><b>一个“不太主流”的观点</b>：市场可能高估或低估了什么。</li>
-      <li><b>收尾一句话：</b>如果现在配置资本，您最看好哪个细分领域？</li>
-      <li>有不想谈或不方便谈的话题，提前告诉主持人即可，我们会绕开。</li>
-    </ul>
-  </div>
+  <h2 id="topics" style="--ac:var(--tiffany)">Panel 话题与建议分工</h2>
+  <p class="txt">每个 Part 的时间为建议，主持人会根据讨论情况控时。名字标注的是建议先开口的嘉宾，其他嘉宾随时欢迎补充或提出不同看法。</p>
 
-  <h2 id="topics" style="--ac:var(--tiffany)">讨论话题</h2>
-  
+  <div id="qwrap">
   <div class="card" style="--ac:var(--tiffany)">
-    <div class="k">01 · 15 分钟 · Infrastructure PE / M&amp;A</div>
-    <div class="t">AI 基础设施投资趋势</div>
-    <ol class="qs" style="--ac:var(--tiffany)"><li>AI 算力需求如何改变传统基础设施投资逻辑？数据中心是否正在成为核心基础设施资产类别？</li><li>当前北美数据中心及数字基础设施的投资、并购和估值趋势如何？</li><li>数据中心、GPU 算力、电力基础设施等领域，哪些投资机会最具吸引力？</li></ol>
+    <div class="k">Part I · 约 20 分钟 · 3:25–3:45</div>
+    <div class="t">Macro Trends &amp; Investment Thesis<br><span style="color:var(--muted);font-weight:500;font-size:.9rem">宏观趋势与投资逻辑</span></div>
+    <ol class="qs" style="--ac:var(--tiffany)"><li value="1">AI 算力需求如何改变传统基建的投资逻辑、资产估值及投资偏好？数据中心是否正在成为核心基础设施资产类别？欧洲与美国基础设施基金在投资策略及资产定位上有哪些差异？<span class="who"><span>Shuang</span><span>Xi</span></span></li><li value="2">电力供应、并网周期、能源成本及环境影响是否正在成为 AI 基建发展的主要瓶颈？电力、Utility、清洁能源及其他配套基础设施领域会因此产生哪些投资机会？<span class="who"><span>Shuang</span><span>Joy</span></span></li></ol>
   </div>
-  
   <div class="card" style="--ac:var(--sky)">
-    <div class="k">02 · 20 分钟 · Project Finance / Private Credit</div>
-    <div class="t">融资结构与资本来源</div>
-    <ol class="qs" style="--ac:var(--sky)"><li>数据中心不同发展阶段，如何选择 Project Finance、Acquisition Finance、Corporate Finance 或 Private Credit？</li><li>银行和 Private Credit 在数字基础设施融资中的角色如何演变？</li><li>GPU Financing 与传统 Project Finance 有何不同？如何评估设备折旧、技术迭代及残值风险？</li><li>贷款机构如何评估租户信用、长期合同、电力供应、建设风险及 Sponsor Support？</li></ol>
+    <div class="k">Part II · 约 20 分钟 · 3:45–4:05</div>
+    <div class="t">Financing &amp; Capital Structure<br><span style="color:var(--muted);font-weight:500;font-size:.9rem">融资与资本结构</span></div>
+    <ol class="qs" style="--ac:var(--sky)"><li value="3">数据中心在开发、建设、运营及收购等不同阶段，如何选择 Project Finance、Acquisition Finance、Corporate Finance 和 Private Credit？不同资本来源各有什么优势及局限？<span class="who"><span>Xi</span><span>Shuang</span></span></li><li value="4">GPU Financing 与传统数据中心 Project Finance 有何区别？如何评估设备折旧、技术迭代、资产残值及再融资风险？<span class="who"><span>Xi</span><span>Joy</span></span></li></ol>
   </div>
-  
-  <div class="card" style="--ac:var(--indigo)">
-    <div class="k">03 · 15 分钟 · Energy &amp; Infrastructure M&amp;A</div>
-    <div class="t">Infrastructure M&amp;A：交易定价与执行</div>
-    <ol class="qs" style="--ac:var(--indigo)"><li>基础设施 M&amp;A 中常见的 Purchase Price Mechanisms：Locked Box、Completion Accounts 及 Purchase Price Adjustments。</li><li>Signing-to-Closing（Interim Period）期间常见的交易风险：经营变化、建设延期、融资条件及监管审批等。</li><li>如何通过 SPA 中的 Price Adjustments、Interim Covenants、Closing Conditions 等条款反映和分配交易风险？</li><li>数据中心及其他基础设施资产在估值、尽调及交易执行方面有哪些特殊考虑？</li></ol>
-  </div>
-  
   <div class="card" style="--ac:var(--pink)">
-    <div class="k">04 · 10 分钟 · Infrastructure PE / Project Finance</div>
-    <div class="t">估值、信用分析与投资风险</div>
-    <ol class="qs" style="--ac:var(--pink)"><li>PE 如何评估数据中心项目的投资回报、杠杆水平和退出策略？</li><li>从 Credit Underwriting 角度，数据中心及 GPU 融资有哪些容易被低估的风险？</li><li>如何对建设延期、需求放缓、电力供应不足等情景做 Downside Stress Test？</li></ol>
+    <div class="k">Part III · 约 20 分钟 · 4:05–4:25</div>
+    <div class="t">Underwriting, Due Diligence &amp; Risk Management<br><span style="color:var(--muted);font-weight:500;font-size:.9rem">承销、尽调与风险管理</span></div>
+    <ol class="qs" style="--ac:var(--pink)"><li value="5">相较于传统基建资产，数据中心在估值、财务尽调、现金流质量、投资回报及交易执行方面有哪些特殊考虑？<span class="who"><span>Isa</span><span>Shuang</span></span></li><li value="6">在数据中心融资中，如何评估租户信用、长期合同、Cash Flow Visibility、电力供应、建设风险及 Sponsor Support？如何判断项目的偿债能力，以及这些因素对信用评级、Leverage 及融资成本的影响？<span class="who"><span>Joy</span><span>Isa</span></span></li><li value="7">面对建设延期、需求放缓、电力不足及客户违约等情景，如何进行 Cash Flow Modeling 及 Downside Stress Test？如何评估 DSCR、流动性及潜在违约风险？<span class="who"><span>Joy</span><span>Isa</span></span></li></ol>
   </div>
-  
   <div class="card" style="--ac:#ffc35a">
-    <div class="k">05 · 10 分钟 · 全体嘉宾</div>
-    <div class="t">未来投资机会与市场展望</div>
-    <ol class="qs" style="--ac:#ffc35a"><li>未来 12–24 个月，数字基础设施领域最值得关注的投资及融资机会在哪里？</li><li>电力供应及能源成本是否会成为数据中心发展的主要瓶颈？</li><li>再融资、资产证券化及二级市场是否会带来新的投资机会？</li><li>如果现在配置资本，各位最看好哪些细分领域？</li></ol>
+    <div class="k">Part IV · 约 15 分钟 · 4:25–4:40</div>
+    <div class="t">Capital Markets &amp; Future Opportunities<br><span style="color:var(--muted);font-weight:500;font-size:.9rem">资本市场与未来机会</span></div>
+    <ol class="qs" style="--ac:#ffc35a"><li value="8">随着数字基建资产逐渐成熟，再融资、ABS、M&amp;A 及二级市场交易将如何改变资本退出机制？这些交易对现金流可持续性及财务尽调有哪些特殊要求？在不同宏观经济及政策情景下（例如 Blue Wave），现有数据中心债务可能如何重新定价？<span class="who"><span>Isa</span><span>Xi</span></span></li><li value="9">未来 12–24 个月，数字基建领域最值得关注的投融资机会是什么？有哪些可能被市场低估或高估的机会与风险？<span class="who"><span>All speakers</span></span></li></ol>
   </div>
-  <div class="card" style="--ac:var(--tiffany2)">
-    <div class="k">06 · 10 分钟 · 全体</div>
-    <div class="t">观众 Q&amp;A</div>
-    <p>开放观众提问，围绕投资机会、融资结构、交易执行及市场风险。主持人会帮忙筛选和控时。</p>
   </div>
+
+  <div class="bring">我们希望留出充足的时间，让嘉宾和参与者在 Panel 结束后围绕各自感兴趣的话题进行<b>小范围讨论和 Networking</b>。</div>
 
   <h2 id="room" style="--ac:var(--sky)">现场是谁</h2>
-  <p class="txt">小规模闭门交流。来的主要是纽约的金融从业者，背景包括基础设施和能源投资、数据中心投融资、Private Credit、Project Finance、投行和 M&amp;A，也有关注 AI 基础设施的科技背景朋友。报名会按背景筛选。</p>
+  <p class="txt">小规模闭门交流。参与者主要是纽约的金融从业者，背景包括基础设施和能源投资、数据中心投融资、Private Credit、Project Finance、投行和 M&amp;A，也有关注 AI 基础设施的科技背景朋友。报名会按背景筛选。</p>
 
   <h2 id="rules" style="--ac:var(--indigo)">闭门约定</h2>
   <ul class="dots" style="--ac:var(--indigo)">
     <li>观点可以被带走讨论，但<b>不对外引用发言者的姓名和机构</b>（Chatham House 规则）。</li>
-    <li>各位以个人身份发言，不代表所在机构；请不要分享任何非公开或保密信息，案例可以匿名处理。</li>
-    <li>宣传中只写嘉宾的领域，不写姓名和机构。</li>
-    <li>如果您的机构需要事先合规审批，告诉我们，我们可以提供活动说明。</li>
+    <li>各位以个人身份发言，不代表所在机构；请不要分享非公开或保密信息，案例可以匿名、数字可以模糊处理。</li>
+    <li>对外宣传和观众版页面只写嘉宾的领域，不写姓名、机构和分工。</li>
+    <li>不需要准备 slides。如果您的机构需要事先合规审批，告诉我们，我们可以提供活动说明。</li>
   </ul>
 
   <h2 id="context" style="--ac:var(--tiffany2)">近期市场动态（供参考）</h2>
@@ -234,7 +215,7 @@ dl.gl dd{color:var(--muted);}
     <li><b>Barclays</b> 据 Bloomberg 10 月 28 日报道，正为超过 $100 亿的 AI 基础设施（数据中心）贷款购买信用保险，对冲敞口。<span class="src">来源：<a href="https://www.bloomberg.com/news/articles/2026-10-28/barclays-turns-to-insurers-to-hedge-billions-of-data-center-debt" target="_blank" rel="noopener">Bloomberg</a></span></li>
     <li><b>Private credit 压力：</b>Moody's 统计的 607 家借款人中，截至 2026 年 6 月的 12 个月违约率 4.0%；把 PIK 修改和到期展期算进去是 5.8%。<span class="src">来源：<a href="https://www.moodys.com/web/en/us/site-assets/risk-assessments-within-private-credit.pdf" target="_blank" rel="noopener">Moody's</a> · <a href="https://www.bloomberg.com/news/articles/2026-10-14/us-private-credit-stress-masked-by-growing-pik-use-moody-s-says" target="_blank" rel="noopener">Bloomberg</a></span></li>
   </ul></div>
-  <p class="txt">观众版页面：<a href="/infra/panel/" target="_blank" rel="noopener">coffeewithonlu.com/infra/panel</a>。更多新闻和市场数据：<a href="/news/" target="_blank" rel="noopener">coffeewithonlu.com/news</a></p>
+  <p class="txt">观众版页面（不含分工）：<a href="/infra/panel/" target="_blank" rel="noopener">coffeewithonlu.com/infra/panel</a>。更多新闻和市场数据：<a href="/news/" target="_blank" rel="noopener">coffeewithonlu.com/news</a></p>
 
   <h2 id="gloss" style="--ac:var(--tiffany)">术语对照（观众背景不同，供参考）</h2>
   <dl class="gl">
@@ -251,8 +232,8 @@ dl.gl dd{color:var(--muted);}
   </dl>
 
   <h2 id="contact" style="--ac:var(--pink)">联系</h2>
-  <p class="txt">有任何问题、想调整话题或时间分配，请直接联系主持人 Karlie（微信，或邮件 <a href="mailto:hello@onlu.ai" target="_blank" rel="noopener">hello@onlu.ai</a>）。地点会单独发给各位。</p>
-  <a class="cta" href="https://luma.com/fq4y5lqk" target="_blank" rel="noopener">活动 Luma 页面 →</a>
+  <p class="txt">如果大家有特别想分享的方向，或者对讨论问题及分工有任何建议，欢迎随时告诉主持人 Karlie（微信，或邮件 <a href="mailto:hello@onlu.ai" target="_blank" rel="noopener">hello@onlu.ai</a>）。地点会单独发给各位。</p>
+  <p class="txt"><b>感谢大家，期待周六见！</b></p>
 
   <p class="foot">Coffee with Onlu · <a href="/">coffeewithonlu.com</a><br>An Onlu Intel project · NYC</p>
 </div>
