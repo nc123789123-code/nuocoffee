@@ -1,5 +1,145 @@
 [
  {
+  "id": "2026-12-07-brent",
+  "date": "2026-12-07",
+  "area": "Resources",
+  "title": "Brent settles below $90 as surplus worries outweigh tanker attacks",
+  "short": "Brent fell 1.9% to $89.89 on Monday, its third straight drop, with WTI at $81.59.",
+  "what": "Brent crude fell $1.74, or 1.9%, to settle at $89.89 a barrel on December 7, extending a three-day slide. WTI closed at $81.59. Fresh attacks on tankers in the Gulf were outweighed by resilient Gulf exports and rising expectations that global supply will run ahead of demand in the coming months. Brent had settled at $91.63 on Friday, December 4, after a weak U.S. jobs report and higher inventories.",
+  "why": [
+   "The market is now trading the surplus story more than the Hormuz risk story, a reversal from the spring spike above $120.",
+   "Lower oil helps the inflation picture the Fed is fighting, but only at the margin while core inflation stays above 3%.",
+   "Energy credits and producers that budgeted for $100 oil face tighter cash flow if prices keep sliding."
+  ],
+  "take": "Geopolitical headlines still move oil for a day or two. Supply and inventories decide where it settles.",
+  "src": [
+   {
+    "n": "Nation Thailand (Reuters)",
+    "u": "https://www.nationthailand.com/news/world/40074378"
+   },
+   {
+    "n": "Bloomberg",
+    "u": "https://bloomberg.com/news/articles/2026-12-07/latest-oil-market-news-and-analysis-for-dec-8"
+   },
+   {
+    "n": "EnergyNow",
+    "u": "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-04-jobs",
+  "date": "2026-12-04",
+  "area": "Macro",
+  "title": "The U.S. loses 6,000 jobs in November, days before an expected Fed hike",
+  "short": "Payrolls fell 6,000 against forecasts of a gain near 86,000. Unemployment dipped to 4.0% as people left the labor force.",
+  "what": "The November jobs report showed payrolls down 6,000, far below economists' forecasts of a gain of roughly 86,000. Private employers added 6,000 jobs while government cut 12,000. September and October were revised down by a combined 78,000. The unemployment rate fell to 4.0% from 4.1%, but only because participation slipped to 61.8%. Hotels, restaurants and bars cut more than 26,000 jobs and couriers lost 22,000. The Fed meets December 8–9 and markets still price a quarter-point hike, with October PCE inflation at 3.8%.",
+  "why": [
+   "A shrinking job market alongside inflation near 4% is the hardest mix for a central bank: hiking hurts growth, waiting lets inflation settle in.",
+   "Downward revisions matter as much as the headline: the last three months are weaker than first reported.",
+   "For credit, softer hiring in consumer-facing sectors is an early sign for loan performance in restaurants, hospitality and logistics."
+  ],
+  "take": "The Fed is expected to look past one weak report. The question is how many more it can look past.",
+  "src": [
+   {
+    "n": "Fox Business",
+    "u": "https://foxbusiness.com/economy/us-jobs-report-november-2026"
+   },
+   {
+    "n": "Stateline",
+    "u": "https://stateline.org/2026/12/04/repub/jobs-shed-nationwide-last-month-government-report-shows/"
+   },
+   {
+    "n": "CNBC",
+    "u": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-04-bcred-q4",
+  "date": "2026-12-04",
+  "area": "Credit",
+  "title": "BCRED holds withdrawals to 5% for a third straight quarter",
+  "short": "Requests eased to about 9% of shares, roughly $3.7bn. The fund will pay about $2.0bn, a bit over half.",
+  "what": "Blackstone's private credit fund for individual investors, BCRED, received fourth-quarter repurchase requests of about 9% of shares, or roughly $3.7 billion, down from about 10% in the third quarter. It will again buy back 5%, about $2.0 billion, so holders get a bit over half of what they asked for and the rest rolls into later quarters. The fund said much of the demand came from investors resubmitting requests that were only partly filled before. New money through December 3 was about $650 million. Separately, Blue Owl's head of private wealth said on December 3 that wealthy investors are coming back to private credit and called 2027 \"a much more constructive environment.\"",
+  "why": [
+   "Requests are easing, but slowly: a queue of resubmitted requests means the 5% cap could bind for several more quarters.",
+   "New sales of about $650 million are well below what is going out, so the fund is still shrinking on net.",
+   "BCRED is the benchmark for semi-liquid private credit; other managers' wealth funds tend to follow its pattern."
+  ],
+  "take": "The gate is doing what it was built to do. The real signal is whether new subscriptions recover before the backlog clears.",
+  "src": [
+   {
+    "n": "AltsWire",
+    "u": "https://altswire.com/bcred-q4-repurchase-requests-ease-to-9-as-fund-fills-about-55/"
+   },
+   {
+    "n": "BCRED letter (SEC)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1803498/000121390026126661/ea031445501ex99a1vii.htm"
+   },
+   {
+    "n": "Bloomberg",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-04/blackstone-private-credit-fund-restricts-exits-for-a-third-time"
+   },
+   {
+    "n": "Bloomberg (Blue Owl)",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-03/blue-owl-sees-wealth-investors-coming-back-to-private-credit"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-04-samsung-modexus",
+  "date": "2026-12-04",
+  "area": "AI",
+  "title": "Samsung is reportedly near a $15bn cash deal for data center cooler Modexus",
+  "short": "The reported price is about twice Modexus's market value, after its data center cooling sales nearly doubled in a year.",
+  "what": "Samsung Electronics is in advanced talks to buy Modexus Solutions, the Wisconsin cooling maker formerly known as Modine, for about $15 billion in cash, Bloomberg reported on December 4. Modexus was valued at roughly $7.6 billion at Friday's close. Its data center cooling sales rose 95% from a year earlier to about $440 million in the July–September quarter. A deal would be the largest overseas takeover by a South Korean company, ahead of Samsung's $8 billion purchase of Harman in 2017. Nothing has been announced.",
+  "why": [
+   "AI chips run hot: cooling has become a bottleneck, and buyers are paying chip-like multiples for the companies that solve it.",
+   "A near-100% premium shows how scarce scaled data center cooling assets are.",
+   "A foreign buyer for a U.S. supplier to data centers could draw regulatory review."
+  ],
+  "take": "The AI build-out is spreading value down the supply chain, from chips to power to the pipes that carry heat away.",
+  "src": [
+   {
+    "n": "ValueAdd VC",
+    "u": "https://valueaddvc.com/pulse/samsung-modexus-15b-acquisition-talks-data-center-cooling-2026"
+   },
+   {
+    "n": "FourWeekMBA",
+    "u": "https://fourweekmba.com/ai-samsung-nears-15b-cash-deal-for-data-center-cooler-modexus/"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-24-sanofi-insmed-deal",
+  "date": "2026-11-24",
+  "area": "Healthcare",
+  "title": "Sanofi agrees to buy Insmed for about $41bn, the year's largest biopharma deal",
+  "short": "$175 a share in cash, about 46% above Insmed's price before the first reports. Closing is expected in the first half of 2027.",
+  "what": "Sanofi agreed on November 24 to buy Insmed for $175 a share in cash, an equity value of about $41 billion. The price is about 46% above Insmed's close on November 18, the day before reports of a possible deal, and about 17.5% above its last close before the announcement. Sanofi gets Brinsupri (brensocatib) for bronchiectasis, Arikayce, and a phase 3 inhaled treprostinil program. It is the largest biotech deal since Pfizer agreed to buy Seagen for $43 billion in 2023. Insmed shareholders and regulators still need to approve.",
+  "why": [
+   "Sanofi is buying revenue to replace Dupixent, its biggest drug, which starts losing exclusivity from 2031.",
+   "Big pharma's patent cliff is driving large deals for late-stage and newly launched drugs, not early science.",
+   "The premium math shows how much of the deal leaked: most of the run-up happened between the first reports and the signing."
+  ],
+  "take": "Patent cliffs set the M&A calendar in pharma. Expect more buyers to pay up for drugs that are already selling.",
+  "src": [
+   {
+    "n": "Insmed 8-K (SEC)",
+    "u": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126045364/ef20086426_ex99-1.htm"
+   },
+   {
+    "n": "BioPharma Dive",
+    "u": "https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/"
+   },
+   {
+    "n": "BioWorld",
+    "u": "https://www.bioworld.com/articles/735644-sanofi-snapping-up-insmed-for-41b"
+   }
+  ]
+ },
+ {
   "id": "2026-11-21-spacex-chips",
   "date": "2026-11-21",
   "area": "AI",
