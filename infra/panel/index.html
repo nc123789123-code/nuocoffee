@@ -134,8 +134,8 @@ dl.gl dt{font-weight:600;color:var(--text);}
 dl.gl dd{color:var(--muted);}
 .cta{display:inline-block;margin-top:10px;font-weight:700;font-size:.9rem;color:#08131c;text-decoration:none;
   background:linear-gradient(100deg,var(--tiffany2),var(--tiffany) 30%,var(--sky) 58%,var(--pink) 92%);border-radius:999px;padding:10px 18px;}
-#primer ~ .card .flow .t{width:70px;white-space:nowrap;}
-#primer ~ .card td:first-child{white-space:nowrap;padding-right:10px;}
+details.more .card .flow .t{width:70px;white-space:nowrap;}
+details.more .card td:first-child{white-space:nowrap;padding-right:10px;}
 .chain{display:flex;flex-direction:column;gap:0;margin:10px 0 6px;}
 .lyr{border:1px solid var(--line);border-left:3px solid var(--ac);border-radius:12px;background:var(--surface);padding:11px 14px;}
 .lyr.hot{background:rgba(95,212,196,.10);border-color:var(--ac);box-shadow:0 0 0 1px var(--ac) inset;}
@@ -147,6 +147,17 @@ dl.gl dd{color:var(--muted);}
 .lyr__cap b{color:var(--text);font-weight:600;}
 .arr{font-family:var(--mono);font-size:.66rem;color:var(--dim);padding:4px 0 4px 18px;letter-spacing:.04em;}
 .take{display:grid;gap:8px;margin-top:12px;}
+details.more{border:1px solid var(--line);border-radius:14px;background:var(--surface);margin-bottom:10px;}
+details.more>summary{cursor:pointer;list-style:none;padding:13px 16px;font-weight:600;font-size:.95rem;display:flex;justify-content:space-between;gap:10px;}
+details.more>summary::-webkit-details-marker{display:none;}
+details.more>summary::after{content:"+";font-family:var(--mono);color:var(--tiffany2);}
+details.more[open]>summary::after{content:"−";}
+details.more>.in{padding:0 14px 14px;}
+.tl{list-style:none;display:flex;flex-direction:column;}
+.tl li{display:flex;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:.9rem;line-height:1.55;color:var(--muted);}
+.tl li:first-child{border-top:0;padding-top:2px;}
+.tl b{color:var(--text);font-weight:600;display:block;}
+.tl .n{font-family:var(--mono);font-size:.66rem;font-weight:700;letter-spacing:.1em;color:var(--tiffany2);flex:none;width:62px;white-space:nowrap;padding-top:3px;}
 </style>
 <link rel="stylesheet" href="/lib/editorial.css" />
 <script src="/lib/logo.js" defer></script>
@@ -156,30 +167,46 @@ dl.gl dd{color:var(--muted);}
 <nav class="bar"><div class="bar__in">
   <span class="cup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h11v4a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V9Z"/><path d="M16 10h2.4a2.4 2.4 0 0 1 0 4.8H16"/><path d="M8 3.4c-.5 1 .5 1.6 0 2.6M11.5 3.4c-.5 1 .5 1.6 0 2.6"/></svg></span>
   <span class="bar__n"><a href="/">Coffee with Onlu</a></span>
-  <span class="jump"><a href="#chain">全局</a><a href="#flow">流程</a><a href="#topics">话题</a><a href="#primer">科普</a><a href="#prep">准备</a><a href="#rules">须知</a></span>
+  <span class="jump"><a href="#topics">话题</a><a href="#more">科普</a></span>
 </div></nav>
 <div class="wrap">
 
   <header>
     <p class="eyebrow">闭门 Panel · Closed-door panel</p>
     <h1>Infrastructure &amp;<br><span class="grad">Digital Infrastructure</span></h1>
-    <p class="facts">周六 12月12日 · 3:00–5:30 PM · 纽约 · 地点报名后通知 · <a href="https://luma.com/fq4y5lqk" target="_blank" rel="noopener">Luma</a></p>
-    <p class="lede">AI 正在把数据中心、电力和算力变成新的基础设施资产。这场小规模闭门 panel 请来<b>四位一线从业者</b>，背景覆盖 <b>基础设施 PE、银行基础设施和数据中心融资、信用评级和 M&amp;A 财务尽调</b>，从投资、融资、评级到交易执行，聊聊这一轮基础设施投资里真正的机会和风险。</p>
+    <p class="facts">周六 12月12日 · 3:00–5:30 PM · 纽约 · 地点报名后通知</p>
+    <p class="lede">AI 正在把数据中心、电力和算力变成新的基础设施资产。四位一线从业者从投资、融资、评级到交易执行，聊聊这一轮基础设施投资里真正的机会和风险。</p>
     <a class="cta" href="https://luma.com/fq4y5lqk" target="_blank" rel="noopener">在 Luma 报名 →</a>
   </header>
 
-  <h2 id="flow" style="--ac:var(--tiffany2)">活动流程</h2>
+  <h2 id="flow" style="--ac:var(--tiffany2)">流程</h2>
   <ol class="flow">
-    <li><span class="t">3:00</span><span><b>Check-in &amp; Networking</b></span></li>
+    <li><span class="t">3:00</span><span><b>签到 &amp; Networking</b></span></li>
     <li><span class="t">3:15</span><span><b>开场及嘉宾介绍</b></span></li>
-    <li><span class="t">3:25</span><span><b>Panel Discussion</b><span class="s">四个部分，见下方</span></span></li>
+    <li><span class="t">3:25</span><span><b>Panel Discussion</b></span></li>
     <li><span class="t">4:40</span><span><b>观众 Q&amp;A</b></span></li>
     <li><span class="t">5:00</span><span><b>Networking &amp; 小组讨论</b><span class="s">5:30 结束</span></span></li>
   </ol>
-  <p class="txt">时间为大致安排，现场可能微调。3:00 开始签到，建议 3:15 前到场。</p>
 
-  <h2 id="chain" style="--ac:var(--tiffany)">先看全局：数据中心在 AI 产业链里的位置</h2>
-  <p class="txt">一句话：<b>数据中心把电变成算力。</b>它一头连着变化慢的能源和地产，一头连着变化快的芯片和 AI 应用。</p>
+  <h2 id="topics" style="--ac:var(--tiffany)">聊什么</h2>
+  <div class="card" style="--ac:var(--tiffany)">
+    <ul class="tl">
+      <li><span class="n">PART I</span><span><b>宏观趋势</b>数据中心是不是新的核心基建？电力会不会成为最大瓶颈？</span></li>
+      <li><span class="n">PART II</span><span><b>融资</b>不同阶段用什么钱；GPU 融资有何不同；Meta、Google 和 Neocloud 当租户，信用差多少</span></li>
+      <li><span class="n">PART III</span><span><b>风险与交易</b>尽调看什么；信用和压力测试；买卖数据中心时风险怎么分</span></li>
+      <li><span class="n">PART IV</span><span><b>展望</b>退出和再融资；政策情景下的债务定价；未来 12–24 个月的机会和风险</span></li>
+    </ul>
+  </div>
+
+  <h2 id="rules" style="--ac:var(--indigo)">须知</h2>
+  <ul class="dots" style="--ac:var(--indigo)">
+    <li>小规模闭门交流，报名按背景筛选，地点通过后通知。</li>
+    <li>Chatham House 规则：观点可以带走，但请不要对外引用嘉宾的姓名和机构；Panel 期间请不要录音录像。</li>
+    <li>带一个具体的问题来，Q&amp;A 有 20 分钟。</li>
+  </ul>
+
+  <h2 id="more" style="--ac:var(--sky)">想提前了解？</h2>
+  <details class="more"><summary>数据中心在 AI 产业链里的位置</summary><div class="in">
   <div class="chain">
     <div class="lyr" style="--ac:var(--pink)"><div class="lyr__top"><span class="lyr__n">需求</span><span class="lyr__t">AI 应用和用户</span></div>
       <div class="lyr__who">企业客户、消费者，为 AI 产品和 API 付费</div>
@@ -210,50 +237,14 @@ dl.gl dd{color:var(--muted);}
     <div class="bring"><b>为什么数据中心是焦点：</b>它站在交界处，用基础设施的钱（长期、便宜）服务科技的需求（周期短、变化快）。这正是今天的核心问题：<b>它什么时候是可以放心融资的基础设施，什么时候其实是在承担科技风险？</b></div>
   </div>
 
-  <h2 id="topics" style="--ac:var(--tiffany)">我们会聊什么</h2>
-
-  <div class="card" style="--ac:var(--tiffany)">
-    <div class="k">Part I</div>
-    <div class="t">Macro Trends &amp; Investment Thesis<br><span style="color:var(--muted);font-weight:500;font-size:.9rem">宏观趋势与投资逻辑</span></div>
-    <ul class="dots" style="--ac:var(--tiffany)"><li>AI 算力需求正在怎样改变基础设施的投资逻辑和资产估值？数据中心是否已经成为核心基础设施资产，欧美基础设施基金对它的定位有什么不同？</li><li>电力供应、并网周期和能源成本，是否已经成为 AI 基建最大的瓶颈？这会给电力、Utility 和清洁能源带来哪些投资机会？</li></ul>
-  </div>
-  <div class="card" style="--ac:var(--sky)">
-    <div class="k">Part II</div>
-    <div class="t">Financing &amp; Capital Structure<br><span style="color:var(--muted);font-weight:500;font-size:.9rem">融资与资本结构</span></div>
-    <ul class="dots" style="--ac:var(--sky)"><li>数据中心在开发、建设、运营和收购等不同阶段，应该如何选择 Project Finance、Acquisition Finance、Corporate Finance 或 Private Credit？各自的优势和局限是什么？</li><li>GPU 融资和传统数据中心 Project Finance 最大的区别是什么？设备折旧、技术迭代、残值和再融资风险应该如何评估和定价？</li><li>同样是数据中心的租户，Meta、Google 这样的 Hyperscaler 和 CoreWeave 这类 Neocloud 信用差别很大。很多交易里，贷款人最终看的是背后大公司的信用，比如 Meta 为 Hyperion 园区提供的残值担保、Google 为 Fluidstack 的租约兜底。这种“看穿”到最终付钱的人的结构是怎么运作的？租户本身信用弱、但有大公司担保或长约支撑时，风险和融资成本应该怎么看？</li></ul>
-  </div>
-  <div class="card" style="--ac:var(--pink)">
-    <div class="k">Part III</div>
-    <div class="t">Underwriting, Due Diligence &amp; Risk Management<br><span style="color:var(--muted);font-weight:500;font-size:.9rem">承销、尽调与风险管理</span></div>
-    <ul class="dots" style="--ac:var(--pink)"><li>和传统基础设施相比，数据中心在估值、财务尽调、现金流质量和投资回报上，有哪些需要特别关注的地方？</li><li>评估数据中心项目的信用时，租户信用、长期合同、电力供应、建设风险和 Sponsor Support 分别有多重要？面对建设延期、需求放缓或客户违约，压力测试和 DSCR 应该怎么看？</li><li>买卖一个数据中心，从签合同到真正交割往往要等好几个月。这期间如果项目延期、电力没到位、融资或审批卡住，损失该由买方还是卖方承担？价格是签约时就定死，还是交割时再按实际情况调整（也就是 Locked Box 和 Completion Accounts 的区别）？</li></ul>
-  </div>
-  <div class="card" style="--ac:#ffc35a">
-    <div class="k">Part IV</div>
-    <div class="t">Capital Markets &amp; Future Opportunities<br><span style="color:var(--muted);font-weight:500;font-size:.9rem">资本市场与未来机会</span></div>
-    <ul class="dots" style="--ac:#ffc35a"><li>随着资产逐渐成熟，再融资、ABS、M&amp;A 和二级市场会如何改变资本的退出方式？在不同的宏观和政策情景下（例如 Blue Wave），现有数据中心债务可能会怎样重新定价？</li><li>未来 12–24 个月，数字基建领域最值得关注的投融资机会是什么？有哪些可能被市场低估或高估的机会与风险？</li></ul>
-  </div>
-
-  <h2 id="who" style="--ac:var(--sky)">适合谁来</h2>
-  <p class="txt">小规模闭门交流，报名按背景筛选。适合在基础设施和能源投资、数据中心投融资、Private Credit、Project Finance、投行和 M&amp;A 工作的朋友，也欢迎关注 AI 基础设施的科技背景朋友。不需要是这个领域的专家，下面有术语对照。</p>
-
-  <h2 id="prep" style="--ac:var(--pink)">来之前可以想一想</h2>
-  <div class="card" style="--ac:var(--pink)">
-    <ul class="dots" style="--ac:var(--pink)">
-      <li><b>带一个问题来</b>：Q&amp;A 有 20 分钟，具体的问题最容易得到好回答。Panel 后还有小组讨论时间。</li>
-      <li>你最近在工作里碰到的数据中心、电力或 AI 融资相关的案例或疑问。</li>
-      <li>如果现在有一笔钱投基础设施，你会投哪个细分领域？现场可以对照嘉宾的答案。</li>
-    </ul>
-  </div>
-
-  <h2 id="primer" style="--ac:var(--sky)">科普：数据中心投融资 101</h2>
-  <p class="txt">大家背景不同，这部分帮大家对齐基本概念。都是通用框架，具体项目差异很大。</p>
-
+  </div></details>
+  <details class="more"><summary>科普：数据中心投融资 101</summary><div class="in">
   <div class="say" style="border-color:var(--tiffany)"><span class="lbl" style="color:var(--tiffany)">核心思考 · THE QUESTION</span>When does AI infrastructure become a bankable infrastructure asset, and when is it effectively technology risk financed with infrastructure capital?<br><span style="color:var(--muted);font-size:.88rem">AI 基础设施什么时候算得上可以融资的“基础设施资产”，什么时候其实是用基础设施的钱在承担科技风险？</span></div>
 
   <div class="card" style="--ac:var(--tiffany)">
     <div class="k">1 · 行业背景与投资逻辑</div>
     <ul class="dots" style="--ac:var(--tiffany)">
-      <li>（产业链全景见上方“先看全局”。）AI Training、Inference 和云计算推动算力需求持续增长。大型训练集中在偏远的超大园区（“AI 工厂”），而低延迟的 Inference 正带动城市核心区 Colocation 和边缘机房的需求。</li>
+      <li>（产业链全景见上一栏。）AI Training、Inference 和云计算推动算力需求持续增长。大型训练集中在偏远的超大园区（“AI 工厂”），而低延迟的 Inference 正带动城市核心区 Colocation 和边缘机房的需求。</li>
       <li>电力接入、土地审批、建设周期和设备供应成为主要供给瓶颈。</li>
       <li>长期租约加上资本密集，给 PE、Private Credit、Project Finance 和保险资金创造了投资机会。</li>
       <li><b>但 AI 需求增长不等于投资回报一定上升</b>，估值和潜在的产能过剩仍要关注。</li>
@@ -377,16 +368,8 @@ dl.gl dd{color:var(--muted);}
     </ul>
   </div>
 
-  <h2 id="context" style="--ac:var(--tiffany2)">近期市场动态（供参考）</h2>
-  <div class="facts-box" style="--ac:var(--sky)"><ul class="dots">
-    <li><b>Microsoft</b> 10 月 29 日发行 $250 亿高级无抵押债券，为 2017 年以来首次发债，用于 AI 投入；据报道认购峰值约 $1,150 亿。<span class="src">来源：<a href="https://247wallst.com/investing/2026/10/30/microsoft-is-borrowing-25-billion-for-ai-its-first-bond-sale-since-2017/" target="_blank" rel="noopener">24/7 Wall St.（as reported）</a></span></li>
-    <li><b>Barclays</b> 据 Bloomberg 10 月 28 日报道，正为超过 $100 亿的 AI 基础设施（数据中心）贷款购买信用保险，对冲敞口。<span class="src">来源：<a href="https://www.bloomberg.com/news/articles/2026-10-28/barclays-turns-to-insurers-to-hedge-billions-of-data-center-debt" target="_blank" rel="noopener">Bloomberg</a></span></li>
-    <li><b>SpaceX</b> 据报道 11 月完成约 $320 亿 AI 芯片融资，芯片放在表外载体中租给 SpaceX；最大一档约 $252 亿，收益率 8.259%，明显高于美国投资级债券平均水平。<span class="src">来源：<a href="https://www.taipeitimes.com/News/biz/archives/2026/11/21/2003868108" target="_blank" rel="noopener">Taipei Times（as reported）</a></span></li>
-    <li><b>Samsung</b> 据 Bloomberg 12 月 4 日报道，正洽谈以约 $150 亿现金收购数据中心冷却设备商 Modexus（原 Modine），尚未宣布。<span class="src">来源：<a href="https://valueaddvc.com/pulse/samsung-modexus-15b-acquisition-talks-data-center-cooling-2026" target="_blank" rel="noopener">ValueAdd VC（as reported）</a></span></li>
-  </ul></div>
-  <p class="txt">更多新闻和市场数据：<a href="/news/" target="_blank" rel="noopener">coffeewithonlu.com/news</a></p>
-
-  <h2 id="gloss" style="--ac:var(--tiffany)">术语对照</h2>
+  </div></details>
+  <details class="more"><summary>术语对照</summary><div class="in">
   <dl class="gl">
     <dt>Locked box</dt><dd>以某个历史资产负债表日定价，之后不再调整，靠“漏损”（leakage）条款保护买方。</dd>
     <dt>Completion accounts</dt><dd>交割后按交割日的实际营运资本、净债务等调整价格。</dd>
@@ -418,17 +401,8 @@ dl.gl dd{color:var(--muted);}
     <dt>Neocloud</dt><dd>专门出租 GPU 算力的新型云厂商。</dd>
     <dt>Blue Wave</dt><dd>指民主党在选举中大幅获胜、同时掌控更多政府部门的情形。</dd>
   </dl>
-
-  <h2 id="rules" style="--ac:var(--indigo)">参加须知</h2>
-  <ul class="dots" style="--ac:var(--indigo)">
-    <li><b>闭门交流</b>：观点可以带走讨论，但<b>请不要对外引用嘉宾的姓名和机构</b>（Chatham House 规则）。</li>
-    <li>Panel 期间请不要录音录像；拍照前请先问一下。</li>
-    <li>嘉宾以个人身份发言，不代表所在机构。</li>
-    <li>地点在报名通过后单独通知。</li>
-  </ul>
-
-  <h2 id="contact" style="--ac:var(--pink)">联系</h2>
-  <p class="txt">有问题请联系主持人 Karlie（微信，或邮件 <a href="mailto:hello@onlu.ai" target="_blank" rel="noopener">hello@onlu.ai</a>）。</p>
+  </div></details>
+  <p class="txt">更多新闻和市场数据：<a href="/news/" target="_blank" rel="noopener" style="color:var(--tiffany2)">coffeewithonlu.com/news</a> · 问题请联系 <a href="mailto:hello@onlu.ai" style="color:var(--tiffany2)">hello@onlu.ai</a></p>
   <a class="cta" href="https://luma.com/fq4y5lqk" target="_blank" rel="noopener">在 Luma 报名 →</a>
 
   <p class="foot">Coffee with Onlu · <a href="/">coffeewithonlu.com</a><br>An Onlu Intel project · NYC</p>
