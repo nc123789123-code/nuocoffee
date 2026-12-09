@@ -78,7 +78,7 @@
       date: "Saturday, Dec 12",
       time: "3:00–5:30 PM",
       place: "NYC · location shared after signup",
-      note: "Closed-door panel · infra PE, project finance and M&A advisory",
+      note: "Closed-door panel · infra PE, infra banking, credit ratings and M&A due diligence",
       full: false,
       partiful: "",
       page: "/infra/panel/",
