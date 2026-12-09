@@ -220,7 +220,7 @@ dl.gl dd{color:var(--muted);}
   <div class="card" style="--ac:var(--sky)">
     <div class="k">Part II</div>
     <div class="t">Financing &amp; Capital Structure<br><span style="color:var(--muted);font-weight:500;font-size:.9rem">融资与资本结构</span></div>
-    <ul class="dots" style="--ac:var(--sky)"><li>数据中心在开发、建设、运营和收购等不同阶段，应该如何选择 Project Finance、Acquisition Finance、Corporate Finance 或 Private Credit？各自的优势和局限是什么？</li><li>GPU 融资和传统数据中心 Project Finance 最大的区别是什么？设备折旧、技术迭代、残值和再融资风险应该如何评估和定价？</li></ul>
+    <ul class="dots" style="--ac:var(--sky)"><li>数据中心在开发、建设、运营和收购等不同阶段，应该如何选择 Project Finance、Acquisition Finance、Corporate Finance 或 Private Credit？各自的优势和局限是什么？</li><li>GPU 融资和传统数据中心 Project Finance 最大的区别是什么？设备折旧、技术迭代、残值和再融资风险应该如何评估和定价？</li><li>同样是数据中心的租户，Meta、Google 这样的 Hyperscaler 和 CoreWeave 这类 Neocloud 信用差别很大。很多交易里，贷款人最终看的是背后大公司的信用，比如 Meta 为 Hyperion 园区提供的残值担保、Google 为 Fluidstack 的租约兜底。这种“看穿”到最终付钱的人的结构是怎么运作的？租户本身信用弱、但有大公司担保或长约支撑时，风险和融资成本应该怎么看？</li></ul>
   </div>
   <div class="card" style="--ac:var(--pink)">
     <div class="k">Part III</div>
@@ -272,8 +272,19 @@ dl.gl dd{color:var(--muted);}
     </ul>
   </div>
 
+  <div class="card" style="--ac:var(--sky)">
+    <div class="k">3 · 租户信用：Hyperscaler 和 Neocloud</div>
+    <ul class="dots" style="--ac:var(--sky)">
+      <li><b>Hyperscaler</b>（如 Meta、Google、Microsoft、Amazon）：投资级信用、长租约，数据中心靠它们的租约能拿到便宜的钱。</li>
+      <li><b>Neocloud</b>（如 CoreWeave）：增长快，但信用是非投资级、客户集中。2026 年 10 月，CoreWeave 五年期 CDS 一度升到约 1,195bp。<span class="src">来源：<a href="https://cryptobriefing.com/coreweave-credit-risk-record-high/" target="_blank" rel="noopener">Crypto Briefing</a></span></li>
+      <li><b>大公司兜底</b>：Google 为 Fluidstack 在 TeraWulf、Cipher 等项目的租约提供担保，换取这些公司的股权；租约有了 Google 的信用，项目才融得到资。<span class="src">来源：<a href="https://fortune.com/crypto/2025/09/25/google-fluidstack-cipher-mining-bitcoin-miner-ai-data-centers/" target="_blank" rel="noopener">Fortune</a> · <a href="https://decrypt.co/341339/google-dives-deeper-bitcoin-mining-backstopping-ai-hosting" target="_blank" rel="noopener">Decrypt</a></span></li>
+      <li><b>表外结构 + 残值担保</b>：Meta 的 Hyperion 园区由 Blue Owl 管理的基金持股 80%、Meta 20%，Meta 签 4 年初始租约（可续），并提供前 16 年的残值担保。<span class="src">来源：<a href="https://about.fb.com/news/2025/10/meta-blue-owl-capital-develop-hyperion-data-center/" target="_blank" rel="noopener">Meta</a> · <a href="https://www.bisnow.com/news/national/data-center-capital-markets/meta-pushes-its-largest-data-center-project-off-its-books-with-27b-joint-venture-131490" target="_blank" rel="noopener">Bisnow</a></span></li>
+      <li><b>一句话</b>：结构再复杂，贷款人最终“看穿”到谁在付租金、合同能不能提前退出、有没有大公司兜底。</li>
+    </ul>
+  </div>
+
   <div class="card" style="--ac:var(--pink)">
-    <div class="k">3 · 不同阶段的融资方式</div>
+    <div class="k">4 · 不同阶段的融资方式</div>
     <ol class="flow" style="margin-top:8px">
       <li><span class="t">早期开发</span><span><b>Sponsor Equity、Development Capital</b><span class="s">风险最高：并网、审批、租户都还不确定</span></span></li>
       <li><span class="t">建设</span><span><b>Construction Loan、Project Finance、Private Credit</b><span class="s">按进度放款，看完工风险和 Sponsor 实力</span></span></li>
@@ -284,7 +295,7 @@ dl.gl dd{color:var(--muted);}
   </div>
 
   <div class="card" style="--ac:#ffc35a">
-    <div class="k">4 · 核心信用评估框架</div>
+    <div class="k">5 · 核心信用评估框架</div>
     <ul class="dots" style="--ac:#ffc35a">
       <li><b>租户</b>：信用、客户集中度、母公司担保。</li>
       <li><b>合同</b>：期限、最低付款义务、提前解约条款。</li>
@@ -296,7 +307,7 @@ dl.gl dd{color:var(--muted);}
   </div>
 
   <div class="card" style="--ac:var(--tiffany2)">
-    <div class="k">5 · GPU 融资和数据中心融资不是一回事</div>
+    <div class="k">6 · GPU 融资和数据中心融资不是一回事</div>
     <table>
       <tr><th></th><th>数据中心（楼 + 电）</th><th>GPU（芯片和服务器）</th></tr>
       <tr><td><b>资产寿命</b></td><td>几十年，可以换租户</td><td>几年，技术迭代快</td></tr>
@@ -308,7 +319,7 @@ dl.gl dd{color:var(--muted);}
   </div>
 
   <div class="card" style="--ac:var(--indigo)">
-    <div class="k">6 · 估值与 M&amp;A</div>
+    <div class="k">7 · 估值与 M&amp;A</div>
     <ul class="dots" style="--ac:var(--indigo)">
       <li><b>常见估值方法</b>：EV/EBITDA、Cap Rate、EV/MW、DCF。</li>
       <li><b>容量要分清</b>：已运营、在建、已拿到电力承诺、还在规划，这四种容量的价值差很多。</li>
@@ -320,7 +331,7 @@ dl.gl dd{color:var(--muted);}
   </div>
 
   <div class="card" style="--ac:var(--sky)">
-    <div class="k">7 · 电力瓶颈与衍生投资机会</div>
+    <div class="k">8 · 电力瓶颈与衍生投资机会</div>
     <ul class="dots" style="--ac:var(--sky)">
       <li><b>“电力是新的地段”</b>：选址先看能不能拿到电，而不是土地和光纤。美国发电项目从申请并网到投运的<b>中位数约 5 年</b>（2025 年投运项目）。<span class="src">来源：<a href="https://emp.lbl.gov/queues" target="_blank" rel="noopener">Berkeley Lab</a></span></li>
       <li><b>设备也排队</b>：大型电力变压器交期约 <b>2–4 年</b>，开关柜（switchgear）和调试人员同样紧张。<span class="src">来源：<a href="https://pv-magazine-usa.com/2026/05/11/u-s-transformer-market-faces-severe-supply-constraints-as-lead-times-extend-to-four-years/" target="_blank" rel="noopener">pv magazine</a> · <a href="https://www.kitco.com/news/off-the-wire/2026-07-09/us-power-companies-scramble-secure-equipment-surging-data-center" target="_blank" rel="noopener">Reuters via Kitco</a></span></li>
@@ -331,7 +342,7 @@ dl.gl dd{color:var(--muted);}
   </div>
 
   <div class="card" style="--ac:var(--pink)">
-    <div class="k">8 · 主要下行风险</div>
+    <div class="k">9 · 主要下行风险</div>
     <ul class="dots" style="--ac:var(--pink)">
       <li>AI 需求不及预期、产能过剩</li>
       <li>租户违约、客户集中度高</li>
@@ -344,7 +355,7 @@ dl.gl dd{color:var(--muted);}
   </div>
 
   <div class="card" style="--ac:#ffc35a">
-    <div class="k">9 · 政策情景（如 Blue Wave）怎么影响数据中心债务定价</div>
+    <div class="k">10 · 政策情景（如 Blue Wave）怎么影响数据中心债务定价</div>
     <ul class="dots" style="--ac:#ffc35a">
       <li><b>利率和财政</b>：财政和货币政策预期变化，直接影响基准利率和再融资成本。</li>
       <li><b>能源政策</b>：清洁能源税收抵免、电网审批和环保要求，会改变电力成本和建设时间表。</li>
@@ -354,7 +365,7 @@ dl.gl dd{color:var(--muted);}
   </div>
 
   <div class="card" style="--ac:var(--tiffany)">
-    <div class="k">10 · 值得进一步讨论的问题</div>
+    <div class="k">11 · 值得进一步讨论的问题</div>
     <ul class="dots" style="--ac:var(--tiffany)">
       <li>数字基建与传统基建的估值和投资回报有什么区别？</li>
       <li>欧美基础设施基金的投资策略和定位有什么不同？</li>
