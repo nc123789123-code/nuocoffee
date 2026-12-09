@@ -143,7 +143,6 @@ ol.qs li .who{margin-top:5px;}
 .part{font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;color:var(--dim);margin-left:auto;}
 #primer ~ .card .flow .t{width:70px;white-space:nowrap;}
 #primer ~ .card td:first-child{white-space:nowrap;padding-right:10px;}
-#kit ~ .card td:first-child{width:34%;}
 ol.qs li .lead{display:block;font-size:.86rem;color:var(--muted);border-left:2px solid var(--pink);padding:1px 0 1px 9px;margin-bottom:6px;line-height:1.6;}
 .plead{font-size:.88rem;color:var(--muted);margin:-2px 0 10px;line-height:1.6;}
 .plead b{color:var(--pink);font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;font-weight:700;margin-right:6px;}
@@ -167,7 +166,7 @@ ol.qs li .lead{display:block;font-size:.86rem;color:var(--muted);border-left:2px
 <nav class="bar"><div class="bar__in">
   <span class="cup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h11v4a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V9Z"/><path d="M16 10h2.4a2.4 2.4 0 0 1 0 4.8H16"/><path d="M8 3.4c-.5 1 .5 1.6 0 2.6M11.5 3.4c-.5 1 .5 1.6 0 2.6"/></svg></span>
   <span class="bar__n"><a href="/">Coffee with Onlu</a></span>
-  <span class="jump"><a href="#chain">全局</a><a href="#flow">流程</a><a href="#script">串场</a><a href="#topics">话题分工</a><a href="#kit">准备包</a><a href="#primer">科普</a><a href="#rules">约定</a></span>
+  <span class="jump"><a href="#chain">全局</a><a href="#flow">流程</a><a href="#script">串场</a><a href="#topics">话题分工</a><a href="#primer">科普</a><a href="#rules">约定</a></span>
 </div></nav>
 <div class="wrap">
 
@@ -217,7 +216,6 @@ ol.qs li .lead{display:block;font-size:.86rem;color:var(--muted);border-left:2px
   <div class="take">
     <div class="bring"><b>钱怎么流：</b>用户付费给模型和应用，模型公司付钱给云，云付租金给数据中心，数据中心付电费给电网。越往下，资产越长寿、现金流越稳；越往上，增长越快、不确定性越大。</div>
     <div class="bring"><b>为什么数据中心是焦点：</b>它站在交界处，用基础设施的钱（长期、便宜）服务科技的需求（周期短、变化快）。这正是今天的核心问题：<b>它什么时候是可以放心融资的基础设施，什么时候其实是在承担科技风险？</b></div>
-    <div class="bring"><b>今天的四个视角正好对上这条链：</b>PE 投资方、银行融资方、评级机构、交易尽调。</div>
   </div>
 
   <h2 id="script" style="--ac:var(--pink)">主持人串场词</h2>
@@ -233,77 +231,42 @@ ol.qs li .lead{display:block;font-size:.86rem;color:var(--muted);border-left:2px
   <p class="txt">每个 Part 的时间为建议，主持人会根据讨论情况控时。名字标注的是建议先开口的嘉宾，其他嘉宾随时欢迎补充或提出不同看法。</p>
 
   <table style="margin:4px 0 14px">
-    <tr><th>嘉宾</th><th>视角</th><th>先开口</th><th>补充</th></tr>
-    <tr><td><b>Shuang</b></td><td>基础设施 PE（投资方）</td><td style="white-space:nowrap">Q1 Q8</td><td style="white-space:nowrap">Q3 Q5</td></tr>
-    <tr><td><b>Xi</b></td><td>银行，基础设施和数据中心交易（融资方）</td><td style="white-space:nowrap">Q2 Q3</td><td style="white-space:nowrap">Q4 Q7</td></tr>
-    <tr><td><b>Joy</b></td><td>评级机构，信用评级</td><td style="white-space:nowrap">Q4 Q6</td><td style="white-space:nowrap">Q2 Q8</td></tr>
-    <tr><td><b>Isa</b></td><td>M&amp;A 财务尽调（FDD）</td><td style="white-space:nowrap">Q5 Q7</td><td style="white-space:nowrap">Q1 Q6</td></tr>
+    <tr><th>嘉宾</th><th>先开口</th><th>补充</th></tr>
+    <tr><td><b>Shuang</b></td><td>Q1 · Q8</td><td>Q3 · Q5</td></tr>
+    <tr><td><b>Xi</b></td><td>Q2 · Q3</td><td>Q4 · Q7</td></tr>
+    <tr><td><b>Joy</b></td><td>Q4 · Q6</td><td>Q2 · Q8</td></tr>
+    <tr><td><b>Isa</b></td><td>Q5 · Q7</td><td>Q1 · Q6</td></tr>
   </table>
-  <p class="txt">按各位的专业分：投资逻辑和退出给 PE，融资结构给银行，信用和压力测试给评级，估值、尽调和交易机制给 FDD。每位 4 题（2 题先开口、2 题补充），Part I 四位都会发言，每两位嘉宾之间都有搭档的题。Q9 大家都答。</p>
+  <p class="txt">每位 4 题（2 题先开口、2 题补充），Q9 大家都答。</p>
 
   <div id="qwrap">
   <div class="card" style="--ac:var(--tiffany)">
     <div class="k">Part I · 约 20 分钟 · 3:25–3:45</div>
     <div class="t">Macro Trends &amp; Investment Thesis<br><span style="color:var(--muted);font-weight:500;font-size:.9rem">宏观趋势与投资逻辑</span></div>
     <p class="plead"><b>引入</b>先从大逻辑说起：AI 让哪些基础设施变成了好资产？</p>
-    <ol class="qs" style="--ac:var(--tiffany)"><li value="1"><span class="lead">过去基建投的是公路、管道、电网；现在数据中心也进了基础设施基金。</span>数据中心是否已经成为核心基础设施资产？<span class="f">追问：欧美基础设施基金在这件事上的看法有什么不同？</span><span class="who"><span>Shuang</span><span>Isa</span></span></li><li value="2"><span class="lead">现在选址先看电：美国发电项目从申请并网到投运，中位数约 5 年；大型变压器要排 2–4 年。</span>电力是不是 AI 基建现在最大的瓶颈？<span class="f">追问：电力、Utility、清洁能源里会出现哪些投资机会？</span><span class="who"><span>Xi</span><span>Joy</span></span></li></ol>
+    <ol class="qs" style="--ac:var(--tiffany)"><li value="1"><span class="lead">过去基建投的是公路、管道、电网；现在数据中心也进了基础设施基金。</span>AI 算力需求正在怎样改变基础设施的投资逻辑和资产估值？数据中心是否已经成为核心基础设施资产，欧美基础设施基金对它的定位有什么不同？<span class="who"><span>Shuang</span><span>Isa</span></span></li><li value="2"><span class="lead">现在选址先看电：美国发电项目从申请并网到投运，中位数约 5 年；大型变压器要排 2–4 年。</span>电力供应、并网周期和能源成本，是否已经成为 AI 基建最大的瓶颈？这会给电力、Utility 和清洁能源带来哪些投资机会？<span class="who"><span>Xi</span><span>Joy</span></span></li></ol>
   </div>
   <div class="card" style="--ac:var(--sky)">
     <div class="k">Part II · 约 20 分钟 · 3:45–4:05</div>
     <div class="t">Financing &amp; Capital Structure<br><span style="color:var(--muted);font-weight:500;font-size:.9rem">融资与资本结构</span></div>
     <p class="plead"><b>引入</b>说完为什么投，再说钱从哪里来。</p>
-    <ol class="qs" style="--ac:var(--sky)"><li value="3"><span class="lead">从拿地到稳定运营，每个阶段用的钱都不一样。</span>数据中心在开发、建设、运营、收购各阶段，分别用什么钱最合适？<span class="f">追问：银行和 Private Credit 的分工在怎么变？</span><span class="who"><span>Xi</span><span>Shuang</span></span></li><li value="4"><span class="lead">SpaceX 刚为 AI 芯片融了约 320 亿美元，最大一档收益率 8.259%。芯片几年就过时，贷方在押什么？</span>GPU 融资和数据中心融资最大的区别是什么？<span class="f">追问：折旧、残值和再融资风险怎么定价？</span><span class="who"><span>Joy</span><span>Xi</span></span></li></ol>
+    <ol class="qs" style="--ac:var(--sky)"><li value="3"><span class="lead">从拿地到稳定运营，每个阶段用的钱都不一样。</span>数据中心在开发、建设、运营和收购等不同阶段，应该如何选择 Project Finance、Acquisition Finance、Corporate Finance 或 Private Credit？各自的优势和局限是什么？<span class="who"><span>Xi</span><span>Shuang</span></span></li><li value="4"><span class="lead">SpaceX 刚为 AI 芯片融了约 320 亿美元，最大一档收益率 8.259%。芯片几年就过时，贷方在押什么？</span>GPU 融资和传统数据中心 Project Finance 最大的区别是什么？设备折旧、技术迭代、残值和再融资风险应该如何评估和定价？<span class="who"><span>Joy</span><span>Xi</span></span></li></ol>
   </div>
   <div class="card" style="--ac:var(--pink)">
     <div class="k">Part III · 约 20 分钟 · 4:05–4:25</div>
     <div class="t">Underwriting, Due Diligence &amp; Risk Management<br><span style="color:var(--muted);font-weight:500;font-size:.9rem">承销、尽调与风险管理</span></div>
     <p class="plead"><b>引入</b>接下来换到放款人和买方的角度，看风险。</p>
-    <ol class="qs" style="--ac:var(--pink)"><li value="5"><span class="lead">同样叫基础设施，数据中心和一条管道差在哪？</span>和传统基建比，数据中心尽调最需要多看什么？<span class="f">追问：现金流质量怎么判断？</span><span class="who"><span>Isa</span><span>Shuang</span></span></li><li value="6"><span class="lead">据报道，Barclays 正为超过 100 亿美元的数据中心贷款买信用保险。</span>给数据中心项目评级，最看重哪几个因素？<span class="f">追问：压力测试里最容易出问题的情景是什么？DSCR 怎么看？</span><span class="who"><span>Joy</span><span>Isa</span></span></li><li value="7"><span class="lead">据报道，Samsung 正洽谈以约 150 亿美元收购冷却设备商 Modexus。</span>数据中心 M&amp;A，选 Locked Box 还是 Completion Accounts？<span class="f">追问：签约到交割之间的风险，怎么在 SPA 里分配？</span><span class="who"><span>Isa</span><span>Xi</span></span></li></ol>
+    <ol class="qs" style="--ac:var(--pink)"><li value="5"><span class="lead">同样叫基础设施，数据中心和一条管道差在哪？</span>和传统基础设施相比，数据中心在估值、财务尽调、现金流质量和投资回报上，有哪些需要特别关注的地方？<span class="who"><span>Isa</span><span>Shuang</span></span></li><li value="6"><span class="lead">据报道，Barclays 正为超过 100 亿美元的数据中心贷款买信用保险。</span>评估数据中心项目的信用时，租户信用、长期合同、电力供应、建设风险和 Sponsor Support 分别有多重要？面对建设延期、需求放缓或客户违约，压力测试和 DSCR 应该怎么看？<span class="who"><span>Joy</span><span>Isa</span></span></li><li value="7"><span class="lead">据报道，Samsung 正洽谈以约 150 亿美元收购冷却设备商 Modexus。</span>数据中心 M&amp;A 中，Locked Box 和 Completion Accounts 应该如何选择？签约到交割之间的建设、融资和审批风险，怎么通过 SPA 条款来分配？<span class="who"><span>Isa</span><span>Xi</span></span></li></ol>
   </div>
   <div class="card" style="--ac:#ffc35a">
     <div class="k">Part IV · 约 15 分钟 · 4:25–4:40</div>
     <div class="t">Capital Markets &amp; Future Opportunities<br><span style="color:var(--muted);font-weight:500;font-size:.9rem">资本市场与未来机会</span></div>
     <p class="plead"><b>引入</b>最后往前看：资产成熟之后，钱怎么退出、机会在哪。</p>
-    <ol class="qs" style="--ac:#ffc35a"><li value="8"><span class="lead">Microsoft 10 月发了 250 亿美元债，是 2017 年以来第一次。资产成熟后，退出和再融资是关键。</span>资产成熟后，再融资、ABS 和 M&amp;A 会怎么改变退出方式？<span class="f">追问：如果出现 Blue Wave 这类政策情景，现有数据中心债务会怎么重新定价？</span><span class="who"><span>Shuang</span><span>Joy</span></span></li><li value="9"><span class="lead">最后请每位嘉宾都答。</span>一句话：未来 12–24 个月最看好的一个机会，和最担心的一个风险？<span class="who"><span>All speakers</span></span></li></ol>
+    <ol class="qs" style="--ac:#ffc35a"><li value="8"><span class="lead">Microsoft 10 月发了 250 亿美元债，是 2017 年以来第一次。资产成熟后，退出和再融资是关键。</span>随着资产逐渐成熟，再融资、ABS、M&amp;A 和二级市场会如何改变资本的退出方式？在不同的宏观和政策情景下（例如 Blue Wave），现有数据中心债务可能会怎样重新定价？<span class="who"><span>Shuang</span><span>Joy</span></span></li><li value="9"><span class="lead">最后请每位嘉宾都答。</span>未来 12–24 个月，数字基建领域最值得关注的投融资机会是什么？有哪些可能被市场低估或高估的机会与风险？<span class="who"><span>All speakers</span></span></li></ol>
   </div>
   </div>
 
   <div class="bring">我们希望留出充足的时间，让嘉宾和参与者在 Panel 结束后围绕各自感兴趣的话题进行<b>小范围讨论和 Networking</b>。</div>
-
-  <h2 id="kit" style="--ac:var(--pink)">嘉宾准备包 · Prep kit</h2>
-  <p class="txt">供参考，不需要逐条准备。下面是这个话题在 2026 年底最常被问到的方向和一些回答思路。</p>
-
-  <div class="card" style="--ac:var(--tiffany)">
-    <div class="k">四个大主题</div>
-    <ul class="dots" style="--ac:var(--tiffany)">
-      <li><b>Power is the new real estate</b>：选址看并网排队和大规模基荷电力，而不是土地和光纤。表后自发电、电网约束、变压器交期会被问到。</li>
-      <li><b>Air-to-liquid transition</b>：AI 机柜功率已超过 100 kW，风冷到了物理极限。Direct-to-chip vs 浸没式、老机房改造、用水监管。</li>
-      <li><b>Training vs inference economics</b>：训练集中在偏远的超大园区，Inference 带动城市核心区和边缘机房需求回升。</li>
-      <li><b>Stranded asset risk &amp; financing</b>：投资人在看 PPA、租户信用，以及专为 AI 建的机房在硬件架构变化后能不能改用。</li>
-    </ul>
-  </div>
-
-  <div class="card" style="--ac:var(--sky)">
-    <div class="k">常见主持人问题 · 回答角度</div>
-    <table>
-      <tr><th>问题</th><th>可以这样切入</th></tr>
-      <tr><td><b>现在最大的瓶颈在哪里？</b></td><td>别只说 GPU：开关柜、高压变压器和调试人员。资本不缺，缺的是电和人。</td></tr>
-      <tr><td><b>怎么解决电力约束？</b></td><td>过渡方案：与现有电厂同址、微电网、储能削峰、与电网签可中断负荷协议。</td></tr>
-      <tr><td><b>AI 基建是不是泡沫？</b></td><td>把投机性的“未通电土地”和已签约容量分开看：长期 hyperscale 租约、高切换成本、主权 AI 需求支撑真实现金流。</td></tr>
-      <tr><td><b>规模和可持续怎么平衡？</b></td><td>闭环液冷（不蒸发耗水）、余热利用、24/7 无碳电力匹配，而不只是年度抵消。</td></tr>
-    </table>
-  </div>
-
-  <div class="card" style="--ac:var(--pink)">
-    <div class="k">发言小技巧</div>
-    <ul class="dots" style="--ac:var(--pink)">
-      <li><b>每次 45–60 秒</b>：四位嘉宾一起，短回答让讨论更有来回。</li>
-      <li><b>Headline → Proof point → Implication</b>：先说结论，再给一个证据，最后说意味着什么。</li>
-      <li><b>用数字代替形容词</b>：与其说“电很紧”，不如说“美国发电项目并网到投运的中位数已约 5 年，开发商在往有闲置天然气或水电的二线市场走”。</li>
-      <li><b>准备一个建设性的不同意见</b>：大家都同意时讨论最无聊。比如可以论证：在液冷热潮下，风冷的企业级 Colocation 为什么还有很长的生命周期。</li>
-    </ul>
-    <p class="src">数据来源：<a href="https://emp.lbl.gov/queues" target="_blank" rel="noopener">Berkeley Lab</a> · <a href="https://pv-magazine-usa.com/2026/05/11/u-s-transformer-market-faces-severe-supply-constraints-as-lead-times-extend-to-four-years/" target="_blank" rel="noopener">pv magazine</a> · <a href="https://www.kitco.com/news/off-the-wire/2026-07-09/us-power-companies-scramble-secure-equipment-surging-data-center" target="_blank" rel="noopener">Reuters via Kitco</a> · <a href="https://www.datacenterknowledge.com/ai-data-centers/ai-rack-density-s-real-limits-power-cooling-failure-risk" target="_blank" rel="noopener">Data Center Knowledge</a></p>
-  </div>
 
   <h2 id="room" style="--ac:var(--sky)">现场是谁</h2>
   <p class="txt">小规模闭门交流。参与者主要是纽约的金融从业者，背景包括基础设施和能源投资、数据中心投融资、Private Credit、Project Finance、投行和 M&amp;A，也有关注 AI 基础设施的科技背景朋友。报名会按背景筛选。</p>
