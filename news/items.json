@@ -1,5 +1,53 @@
 [
  {
+  "id": "2026-12-08-kbra-ai-debt",
+  "date": "2026-12-08",
+  "area": "AI",
+  "title": "KBRA: the AI build-out will need about $1.9 trillion of debt over three years",
+  "short": "Kroll Bond Rating Agency expects global AI-related borrowing to total about $1.9 trillion through 2029, as some banks start to pull back.",
+  "what": "Global borrowing to fund the AI boom is expected to total about $1.9 trillion over the next three years, through 2029, according to a Kroll Bond Rating Agency forecast reported by Bloomberg on December 8. The estimate comes as lenders grow more selective: Société Générale has started turning away some data center funding deals and tightening its terms, according to Reuters reporting cited by Benzinga. Data center project financings, chip leases and hyperscaler bonds have all been drawing on bank, private credit and public bond markets this year.",
+  "why": [
+   "The scale means AI capex is now a credit-market story, not just an equity one: banks, private credit, ABS and investment-grade bonds will all have to absorb it.",
+   "When some banks tighten terms while demand for funding keeps rising, pricing shifts toward private credit and structured deals, at higher spreads.",
+   "Rating agencies' forecasts shape how much of this debt can be rated, securitized and sold to insurers and other long-term buyers."
+  ],
+  "take": "The question for lenders is no longer whether AI needs debt, but which layer of the stack can carry it: contracted data center leases, chips with short lives, or the tenants behind them.",
+  "src": [
+   {
+    "n": "Bloomberg",
+    "u": "https://bloomberg.com/news/articles/2026-12-08/ai-boom-to-fuel-1-9-trillion-in-debt-through-2029-kbra-says"
+   },
+   {
+    "n": "Benzinga (Reuters)",
+    "u": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/63749271/ai-data-center-loans"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-finra-private-credit",
+  "date": "2026-12-07",
+  "area": "Credit",
+  "title": "FINRA adds private credit to its 2027 oversight priorities",
+  "short": "The broker-dealer regulator's annual report now has a section on private credit sold to individuals through BDCs, interval funds and tender offer funds.",
+  "what": "FINRA released its 2027 Annual Regulatory Oversight Report on December 7, adding a product-specific section on private credit sold through business development companies, interval funds and tender offer funds. FINRA said retail investors have increasingly gained exposure to private credit through these vehicles, and that its reviews in 2025 and 2026 found variations in supervision and controls across firms, including vague procedures and uneven valuation disclosure. It flagged practices such as independent due diligence, monitoring valuations, liquidity, delinquencies and concentrations, and updating investor disclosures when liquidity limits apply. Event contracts were added to the same section.",
+  "why": [
+   "Semi-liquid funds like BCRED have capped withdrawals this year; FINRA is now looking at how these products were sold, not just how they performed.",
+   "Brokers selling private credit to individuals will face more scrutiny on disclosures about valuation and redemption limits.",
+   "Tighter distribution rules could slow new money into wealth-channel private credit, which matters for funds already shrinking on net."
+  ],
+  "take": "After a year of gated redemptions, the regulatory focus is moving from the funds to the people selling them. Expect clearer liquidity warnings at the point of sale.",
+  "src": [
+   {
+    "n": "InvestmentNews",
+    "u": "https://www.investmentnews.com/independent-broker-dealers/finra-oversight-report-puts-ai-agents-private-credit-under-scrutiny/269350"
+   },
+   {
+    "n": "Financial Advisor",
+    "u": "https://www.fa-mag.com/news/finra-flags-risky-investments--fees-in-2027-oversight-report-89472.html"
+   }
+  ]
+ },
+ {
   "id": "2026-12-07-brent",
   "date": "2026-12-07",
   "area": "Resources",
