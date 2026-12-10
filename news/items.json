@@ -1,5 +1,53 @@
 [
  {
+  "id": "2026-12-09-fed-hike",
+  "date": "2026-12-09",
+  "area": "Macro",
+  "title": "The Fed hikes to 4.00–4.25% and signals two more increases in 2027",
+  "short": "A unanimous quarter-point hike, the second of 2026. The median official now sees two more hikes next year.",
+  "what": "The Federal Reserve raised the federal funds target range by a quarter point to 4.00–4.25% on December 9, its second hike of 2026, in a 12–0 vote. The median projection in the new dot plot shows two more quarter-point hikes in 2027. Chair Warsh said the trends going into the meeting showed further action was needed and that inflation has been elevated. The decision came days after a November jobs report that showed payrolls falling by 6,000.",
+  "why": [
+   "Floating-rate borrowers, including most private credit and leveraged loans, pay more straight away, and the dot plot says relief is not coming in 2027.",
+   "Higher policy rates raise the hurdle for data center and infrastructure deals that were underwritten on refinancing at lower rates.",
+   "Hiking into a weak labor market raises the odds that credit stress shows up first in consumer-facing and highly levered borrowers."
+  ],
+  "take": "The Fed is choosing inflation over a soft jobs market. For credit, plan for higher-for-longer base rates and watch interest coverage on floating-rate books.",
+  "src": [
+   {
+    "n": "CNBC",
+    "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+   },
+   {
+    "n": "Fox Business",
+    "u": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+   },
+   {
+    "n": "Federal Reserve (press conference)",
+    "u": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-dc-letters-of-credit",
+  "date": "2026-12-09",
+  "area": "Credit",
+  "title": "Banks turn to large letters of credit to fund data center grid connections",
+  "short": "Requests that used to be around $200mn are now $1bn to $3bn, and banks are syndicating them to spread the exposure.",
+  "what": "Major U.S. banks are using bigger versions of trade finance tools, mainly standby letters of credit, to help data center developers secure grid connections, bankers told Global Trade Review. Utilities often require collateral before building out connections, and one banker said typical requests have grown from around $200 million to $1 billion to $3 billion. Banks are increasingly syndicating these letters of credit to spread the risk, and private credit funds are also taking part in broader syndicated data center deals.",
+  "why": [
+   "Grid access is now a financing problem as well as an engineering one: developers have to post large collateral before they get power.",
+   "Letters of credit are contingent exposures that do not show up as loans, so bank exposure to data centers may be larger than loan books suggest.",
+   "Syndication spreads the risk, but also spreads it to more lenders if a developer cannot complete a project."
+  ],
+  "take": "Follow the collateral. Utility security requirements are a quiet but growing slice of data center financing, and they sit ahead of the project's own debt.",
+  "src": [
+   {
+    "n": "Global Trade Review",
+    "u": "https://www.gtreview.com/news/americas/data-centre-boom-reshaping-traditional-trade-finance-us-bankers-say/"
+   }
+  ]
+ },
+ {
   "id": "2026-12-08-kbra-ai-debt",
   "date": "2026-12-08",
   "area": "AI",
