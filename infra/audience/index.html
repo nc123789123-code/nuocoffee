@@ -174,6 +174,13 @@ ol.qs li .lead::before{content:none;}
 .reg b{color:var(--text);font-weight:600;}
 .reg i{font-style:normal;color:var(--muted);display:block;}
 .qmap td:last-child{white-space:nowrap;color:var(--tiffany2);font-family:var(--mono);font-size:.76rem;}
+.bars{list-style:none;display:flex;flex-direction:column;gap:12px;}
+.bars .bl{display:flex;justify-content:space-between;gap:10px;align-items:baseline;}
+.bars b{font-weight:600;font-size:.92rem;color:var(--text);}
+.bars .pc{font-family:var(--display);font-size:1.05rem;color:var(--text);font-variant-numeric:lining-nums tabular-nums;}
+.bars i{font-style:normal;font-size:.8rem;color:var(--muted);display:block;margin-top:1px;line-height:1.45;}
+.bars .track{height:8px;margin-top:6px;border-radius:4px;background:rgba(242,234,223,.06);}
+.bars .fill{height:100%;border-radius:4px;background:var(--tiffany);}
 </style>
 <link rel="stylesheet" href="/lib/editorial.css" />
 <script src="/lib/logo.js" defer></script>
@@ -191,18 +198,12 @@ ol.qs li .lead::before{content:none;}
     <p class="eyebrow">参与者 · Who’s in the room</p>
     <h1>现场<br><span class="grad">都有谁</span></h1>
     <p class="facts">周六 12月12日 · 3:00–5:30 PM · 纽约 · 闭门 Panel</p>
-    <p class="lede">给所有参与者的一份小介绍，方便大家提前了解现场背景。只列领域和报名时填写的兴趣，不包含任何姓名和机构。<a href="/infra/panel/" style="color:var(--tiffany2)">活动详情 →</a></p>
+    <p class="lede">给所有参与者的一份小介绍，方便大家提前了解现场背景。只列大致领域，不包含任何姓名和机构。<a href="/infra/panel/" style="color:var(--tiffany2)">活动详情 →</a></p>
   </header>
 
   <h2 id="mix" style="--ac:var(--tiffany2)">大家的背景</h2>
   <p class="txt">接近一半在基础设施、数据中心和信用领域工作，另有一批量化和科技背景的朋友。</p>
-  <div class="card" style="--ac:var(--tiffany2)"><ul class="dots" style="--ac:var(--tiffany2)">
-    <li><b>基础设施和数据中心投融资</b>：资管、基础设施投资、数据中心融资</li>
-    <li><b>信用和结构化融资</b>：Structured Credit、ABS、Private Credit、重组、养老金信用投资</li>
-    <li><b>量化</b></li>
-    <li><b>银行和投资</b>，以及财富管理、PE</li>
-    <li><b>科技和医疗</b>：量子计算、天气预测、生物科技等</li>
-  </ul></div>
+  <div class="card" style="--ac:var(--tiffany2)"><ul class="bars" role="list"><li title="基础设施和数据中心投融资：约 24%"><div class="bl"><b>基础设施和数据中心投融资</b><span class="pc">24%</span></div><i>资管、基础设施投资、数据中心融资</i><div class="track"><div class="fill" style="width:100%"></div></div></li><li title="信用和结构化融资：约 21%"><div class="bl"><b>信用和结构化融资</b><span class="pc">21%</span></div><i>Structured Credit、ABS、Private Credit、重组、养老金信用投资</i><div class="track"><div class="fill" style="width:88%"></div></div></li><li title="量化：约 21%"><div class="bl"><b>量化</b><span class="pc">21%</span></div><div class="track"><div class="fill" style="width:88%"></div></div></li><li title="银行和投资：约 17%"><div class="bl"><b>银行和投资</b><span class="pc">17%</span></div><i>以及财富管理、PE</i><div class="track"><div class="fill" style="width:71%"></div></div></li><li title="科技和医疗：约 14%"><div class="bl"><b>科技和医疗</b><span class="pc">14%</span></div><i>量子计算、天气预测、生物科技等</i><div class="track"><div class="fill" style="width:58%"></div></div></li><li title="其他：约 3%"><div class="bl"><b>其他</b><span class="pc">3%</span></div><div class="track"><div class="fill" style="width:12%"></div></div></li></ul><p class="src" style="margin-top:8px">按报名信息统计，四舍五入。</p></div>
 
   <p class="foot">Coffee with Onlu · <a href="/">coffeewithonlu.com</a><br>An Onlu Intel project · NYC</p>
 </div>
