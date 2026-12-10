@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Who’s in the room · Dec 12</title>
+<meta name="description" content="Audience overview for the Dec 12 infrastructure panel, for panelists." />
+<meta name="robots" content="noindex" />
+<meta name="theme-color" content="#1c1614" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%232ee0d0%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%209h11v4a4%204%200%200%201-4%204H9a4%204%200%200%201-4-4V9Z%22%2F%3E%3Cpath%20d%3D%22M16%2010h2.4a2.4%202.4%200%200%201%200%204.8H16%22%2F%3E%3Cpath%20d%3D%22M8%203.4c-.5%201%20.5%201.6%200%202.6M11.5%203.4c-.5%201%20.5%201.6%200%202.6%22%2F%3E%3C%2Fsvg%3E" />
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Outfit:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+
+:root{
+  --bg:#0a1520; --surface:rgba(255,255,255,.035);
+  --text:#eef6fb; --muted:#93aec4; --dim:#6d8aa3; --line:rgba(150,200,230,.14);
+  --tiffany:#2ee0d0; --tiffany2:#9befe4; --sky:#4cc4ff; --indigo:#8a9bff; --pink:#ff4f9a;
+  --display:'Unbounded',system-ui,sans-serif;
+  --body:'Outfit',system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;
+  --mono:'Space Mono',ui-monospace,'Courier New',monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);color:var(--text);font-family:var(--body);font-size:16px;
+  line-height:1.55;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%;
+  padding-bottom:60px;overflow-x:hidden;}
+
+.fx{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);}
+.b1{width:80vw;height:80vw;top:-26vh;right:-30vw;
+  background:radial-gradient(circle,var(--tiffany),transparent 68%);opacity:.22;}
+.b2{width:75vw;height:75vw;bottom:-14vh;left:-30vw;
+  background:radial-gradient(circle,var(--pink),transparent 68%);opacity:.13;}
+.wrap{position:relative;z-index:1;max-width:640px;margin-inline:auto;padding:0 18px;}
+
+.bar{position:sticky;top:0;z-index:20;background:rgba(6,14,22,.9);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);}
+.bar__in{max-width:640px;margin-inline:auto;padding:10px 18px;display:flex;align-items:center;gap:10px;}
+.cup{color:var(--tiffany2);line-height:0;flex:none;}
+.cup svg{width:21px;height:21px;display:block;}
+.bar__n{font-family:var(--display);font-weight:600;font-size:.85rem;letter-spacing:-.01em;}
+.lang{margin-left:auto;flex:none;white-space:nowrap;font-family:var(--mono);font-weight:700;
+  font-size:.7rem;letter-spacing:.1em;color:var(--muted);background:var(--surface);
+  border:1px solid var(--line);border-radius:999px;padding:7px 13px;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;}
+
+header{padding:32px 0 4px;}
+.eyebrow{font-family:var(--mono);text-transform:uppercase;letter-spacing:.18em;
+  font-size:.68rem;font-weight:700;color:var(--tiffany2);}
+h1{font-family:var(--display);font-weight:800;letter-spacing:-.025em;line-height:1.08;
+  font-size:clamp(1.8rem,8vw,2.5rem);margin:.32em 0 .36em;}
+.grad{background:linear-gradient(100deg,var(--tiffany2),var(--tiffany) 30%,var(--sky) 58%,var(--pink) 92%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;}
+.facts{font-family:var(--mono);font-size:.78rem;color:var(--dim);letter-spacing:.04em;line-height:1.7;}
+.lede{font-size:.95rem;color:var(--muted);margin-top:16px;line-height:1.6;}
+.lede b{color:var(--text);font-weight:600;}
+
+h2{font-family:var(--display);font-weight:600;letter-spacing:-.015em;font-size:1.05rem;
+  margin:38px 0 12px;display:flex;align-items:center;gap:9px;}
+h2::before{content:"";width:9px;height:9px;border-radius:50%;flex:none;
+  background:var(--ac,var(--tiffany));box-shadow:0 0 12px var(--ac,var(--tiffany));}
+
+.flow{list-style:none;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden;}
+.flow li{display:flex;gap:14px;padding:12px 15px;border-top:1px solid var(--line);font-size:.92rem;line-height:1.45;}
+.flow li:first-child{border-top:0;}
+.flow .t{font-family:var(--mono);font-size:.74rem;color:var(--tiffany2);flex:none;width:44px;padding-top:2px;}
+.flow .s{color:var(--dim);font-size:.82rem;display:block;margin-top:2px;}
+
+.topic{border:1px solid var(--line);border-radius:14px;background:var(--surface);
+  padding:15px;margin-bottom:10px;border-left:3px solid var(--ac);}
+.topic__n{font-family:var(--mono);font-size:.64rem;font-weight:700;letter-spacing:.14em;color:var(--ac);}
+.topic__t{font-weight:600;font-size:1rem;margin:5px 0 9px;line-height:1.4;}
+.topic ul{list-style:none;display:flex;flex-direction:column;gap:7px;}
+.topic li{position:relative;padding-left:16px;font-size:.9rem;color:var(--muted);line-height:1.5;}
+.topic li::before{content:"";position:absolute;left:0;top:.6em;width:5px;height:5px;
+  border-radius:50%;background:var(--ac);opacity:.75;}
+
+.bring{border:1px solid rgba(46,224,208,.3);background:rgba(46,224,208,.07);border-radius:14px;
+  padding:14px 15px;font-size:.9rem;color:var(--muted);line-height:1.6;}
+.bring b{color:var(--text);font-weight:600;}
+
+.foot{margin:40px 0 10px;padding-top:18px;border-top:1px solid var(--line);
+  font-family:var(--mono);font-size:.7rem;color:var(--dim);line-height:1.8;}
+.foot a{color:var(--tiffany2);}
+
+.wrap{max-width:680px;}
+.facts a,.lede a{color:var(--tiffany2);}
+.bar__in{max-width:680px;}
+.bar__n a{color:inherit;text-decoration:none;}
+.jump{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;margin-left:auto;min-width:0;}
+.jump::-webkit-scrollbar{display:none;}
+.jump a{flex:none;font-family:var(--mono);font-size:.68rem;font-weight:700;letter-spacing:.06em;color:var(--muted);
+  text-decoration:none;padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface);}
+h2{scroll-margin-top:64px;}
+h3{font-size:.95rem;font-weight:600;margin:16px 0 6px;}
+p.txt{font-size:.92rem;color:var(--muted);line-height:1.65;margin:8px 0;}
+p.txt b,li b{color:var(--text);font-weight:600;}
+.card{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:15px 16px;margin-bottom:10px;border-left:3px solid var(--ac,var(--tiffany));}
+.card > p{font-size:.9rem;color:var(--muted);line-height:1.6;margin-top:6px;}
+.card > p:first-child{margin-top:0;}
+.k{font-family:var(--mono);font-size:.64rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ac,var(--tiffany));}
+.t{font-weight:600;font-size:1rem;margin:4px 0 8px;line-height:1.4;}
+ul.dots{list-style:none;display:flex;flex-direction:column;gap:6px;margin:6px 0;}
+ul.dots li{position:relative;padding-left:16px;font-size:.9rem;color:var(--muted);line-height:1.55;}
+ul.dots li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--ac,var(--tiffany));opacity:.8;}
+ol.qs{list-style:none;counter-reset:q;display:flex;flex-direction:column;gap:9px;margin:8px 0;}
+ol.qs li{counter-increment:q;position:relative;padding-left:30px;font-size:.92rem;line-height:1.55;color:var(--text);}
+ol.qs li::before{content:"Q" counter(q);position:absolute;left:0;top:1px;font-family:var(--mono);font-size:.7rem;font-weight:700;color:var(--ac,var(--tiffany));}
+ol.qs li .zh{display:block;color:var(--muted);font-size:.86rem;margin-top:2px;}
+ol.qs li .f{display:block;color:var(--dim);font-size:.82rem;margin-top:3px;}
+.flow .t{font-weight:400;margin:0;}
+.flow b{font-weight:600;}
+.facts-box{border:1px solid rgba(76,196,255,.3);background:rgba(76,196,255,.06);border-radius:14px;padding:14px 16px;}
+.facts-box li{font-size:.88rem;}
+.src{font-family:var(--mono);font-size:.68rem;color:var(--dim);}
+.src a,.links a{color:var(--tiffany2);text-decoration:none;border-bottom:1px solid rgba(155,239,228,.35);}
+.links{list-style:none;display:flex;flex-direction:column;gap:6px;font-size:.84rem;color:var(--muted);}
+table{width:100%;border-collapse:collapse;font-size:.84rem;margin:8px 0;}
+th,td{text-align:left;padding:7px 8px 7px 0;border-top:1px solid var(--line);vertical-align:top;color:var(--muted);}
+th{color:var(--text);font-weight:600;border-top:0;font-size:.78rem;}
+.say{border-left:2px solid var(--pink);padding:8px 0 8px 12px;margin:10px 0;font-size:.92rem;line-height:1.7;color:var(--text);}
+.say .lbl{display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;color:var(--pink);font-weight:700;margin-bottom:2px;}
+.mine{border:1px dashed rgba(255,79,154,.45);border-radius:12px;padding:11px 13px;margin:10px 0;font-size:.88rem;color:var(--muted);line-height:1.6;}
+.mine .lbl{display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;color:var(--pink);font-weight:700;margin-bottom:3px;}
+.mine b{color:var(--text);}
+.time{display:inline-block;font-family:var(--mono);font-size:.66rem;font-weight:700;color:#08131c;background:var(--ac,var(--tiffany));border-radius:999px;padding:2px 8px;margin-right:6px;vertical-align:2px;}
+.cut{font-family:var(--mono);font-size:.7rem;color:#ffc35a;margin-top:6px;}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;}
+.chk{list-style:none;display:flex;flex-direction:column;gap:6px;}
+.chk li{font-size:.88rem;color:var(--muted);}
+.chk li::before{content:"\2610  ";color:var(--tiffany2);}
+dl.gl{display:grid;grid-template-columns:minmax(90px,max-content) 1fr;gap:6px 12px;font-size:.84rem;}
+dl.gl dt{font-weight:600;color:var(--text);}
+dl.gl dd{color:var(--muted);}
+.cta{display:inline-block;margin-top:10px;font-weight:700;font-size:.9rem;color:#08131c;text-decoration:none;
+  background:linear-gradient(100deg,var(--tiffany2),var(--tiffany) 30%,var(--sky) 58%,var(--pink) 92%);border-radius:999px;padding:10px 18px;}
+.who{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px;}
+.who span{font-family:var(--mono);font-size:.66rem;font-weight:700;letter-spacing:.06em;color:var(--ac,var(--tiffany));border:1px solid var(--ac,var(--tiffany));border-radius:999px;padding:2px 9px;opacity:.9;}
+ol.qs li .who{margin-top:5px;}
+#qwrap{counter-reset:q;}
+#qwrap ol.qs{counter-reset:none;}
+.part{font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;color:var(--dim);margin-left:auto;}
+#primer ~ .card .flow .t{width:70px;white-space:nowrap;}
+#primer ~ .card td:first-child{white-space:nowrap;padding-right:10px;}
+ol.qs li .lead{display:block;font-size:.86rem;color:var(--muted);border-left:2px solid var(--pink);padding:1px 0 1px 9px;margin-bottom:6px;line-height:1.6;}
+.plead{font-size:.88rem;color:var(--muted);margin:-2px 0 10px;line-height:1.6;}
+.plead b{color:var(--pink);font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;font-weight:700;margin-right:6px;}
+.chain{display:flex;flex-direction:column;gap:0;margin:10px 0 6px;}
+.lyr{border:1px solid var(--line);border-left:3px solid var(--ac);border-radius:12px;background:var(--surface);padding:11px 14px;}
+.lyr.hot{background:rgba(95,212,196,.10);border-color:var(--ac);box-shadow:0 0 0 1px var(--ac) inset;}
+.lyr__top{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;}
+.lyr__n{font-family:var(--mono);font-size:.62rem;font-weight:700;letter-spacing:.12em;color:var(--ac);text-transform:uppercase;}
+.lyr__t{font-weight:600;font-size:.98rem;}
+.lyr__who{font-size:.84rem;color:var(--muted);margin-top:3px;line-height:1.5;}
+.lyr__cap{font-size:.8rem;color:var(--dim);margin-top:4px;line-height:1.5;}
+.lyr__cap b{color:var(--text);font-weight:600;}
+.arr{font-family:var(--mono);font-size:.66rem;color:var(--dim);padding:4px 0 4px 18px;letter-spacing:.04em;}
+.take{display:grid;gap:8px;margin-top:12px;}
+.mc{border:1px dashed rgba(232,129,159,.55);border-radius:12px;padding:11px 14px;margin:12px 0;font-size:.92rem;line-height:1.7;color:var(--text);}
+.mc .lbl{display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;color:var(--pink);font-weight:700;margin-bottom:4px;}
+ol.qs li .lead::before{content:"主持人：";color:var(--pink);font-weight:600;}
+ol.qs li .qt{display:block;font-weight:700;font-size:.98rem;color:var(--text);margin-bottom:6px;}
+.who em{font-style:normal;font-family:var(--mono);font-size:.64rem;letter-spacing:.08em;color:var(--dim);align-self:center;margin-right:2px;}
+ol.qs li .lead::before{content:none;}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0;}
+.tile{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:11px 13px;border-left:3px solid var(--ac);}
+.tile b{display:block;font-family:var(--display);font-size:1.6rem;font-weight:600;line-height:1.1;color:var(--text);font-variant-numeric:lining-nums;}
+.tile span{font-size:.82rem;color:var(--muted);line-height:1.4;display:block;margin-top:2px;}
+.reg{list-style:none;counter-reset:r;display:flex;flex-direction:column;}
+.reg li{counter-increment:r;display:grid;grid-template-columns:26px 1fr;gap:4px 8px;padding:8px 0;border-top:1px solid var(--line);font-size:.88rem;line-height:1.5;}
+.reg li:first-child{border-top:0;}
+.reg li::before{content:counter(r);font-family:var(--mono);font-size:.7rem;color:var(--dim);padding-top:2px;}
+.reg b{color:var(--text);font-weight:600;}
+.reg i{font-style:normal;color:var(--muted);display:block;}
+.qmap td:last-child{white-space:nowrap;color:var(--tiffany2);font-family:var(--mono);font-size:.76rem;}
+</style>
+<link rel="stylesheet" href="/lib/editorial.css" />
+<script src="/lib/logo.js" defer></script>
+</head>
+<body>
+<div class="fx"><span class="blob b1"></span><span class="blob b2"></span></div>
+<nav class="bar"><div class="bar__in">
+  <span class="cup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h11v4a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V9Z"/><path d="M16 10h2.4a2.4 2.4 0 0 1 0 4.8H16"/><path d="M8 3.4c-.5 1 .5 1.6 0 2.6M11.5 3.4c-.5 1 .5 1.6 0 2.6"/></svg></span>
+  <span class="bar__n"><a href="/">Coffee with Onlu</a></span>
+  <span class="jump"><a href="#mix">构成</a><a href="#want">想听什么</a><a href="#tips">建议</a></span>
+</div></nav>
+<div class="wrap">
+
+  <header>
+    <p class="eyebrow">嘉宾参考 · Who’s in the room</p>
+    <h1>现场观众<br><span class="grad">是谁、想听什么</span></h1>
+    <p class="facts">周六 12月12日 · 3:00–5:30 PM · 纽约 · 闭门 Panel</p>
+    <p class="lede">这页给嘉宾参考，帮大家提前了解现场观众的背景和关注点。只列领域和报名时填写的兴趣，不包含任何姓名和机构。<a href="/infra/panelists/" style="color:var(--tiffany2)">← 回到嘉宾版议程</a></p>
+  </header>
+
+  <h2 id="mix" style="--ac:var(--tiffany2)">观众构成</h2>
+  <p class="txt">目前约 <b>29 位</b>（其中一位报名时买了两张票）。接近一半在基础设施、数据中心和信用领域工作，另有一批量化和科技背景的朋友。</p>
+  <div class="tiles">
+    <div class="tile" style="--ac:var(--tiffany)"><b>7</b><span>基础设施 / 数据中心投融资</span></div>
+    <div class="tile" style="--ac:var(--sky)"><b>6</b><span>信用 / 结构化融资（ABS、Private Credit、重组、养老金信用等）</span></div>
+    <div class="tile" style="--ac:var(--indigo)"><b>6</b><span>量化</span></div>
+    <div class="tile" style="--ac:var(--pink)"><b>3</b><span>银行 / 投资</span></div>
+    <div class="tile" style="--ac:#ffc35a"><b>2</b><span>财富管理、Consumer PE</span></div>
+    <div class="tile" style="--ac:#c58bd6"><b>2</b><span>医疗、生物科技</span></div>
+    <div class="tile" style="--ac:var(--tiffany2)"><b>2</b><span>科技：量子计算、天气预测</span></div>
+    <div class="tile" style="--ac:var(--dim)"><b>1</b><span>同行（买了第二张票，背景未填）</span></div>
+  </div>
+
+  <h2 id="want" style="--ac:var(--tiffany)">他们最想听什么</h2>
+  <p class="txt">根据报名时填写的兴趣整理，右边是议程里最相关的问题。</p>
+  <div class="card" style="--ac:var(--tiffany)">
+    <table class="qmap">
+      <tr><th>关注点</th><th style="white-space:nowrap">人数</th><th>相关问题</th></tr>
+      <tr><td><b>数据中心融资</b></td><td>3</td><td>Q4 · Q5 · Q6</td></tr>
+      <tr><td><b>AI、digital infra 和数据中心的整体趋势与展望</b></td><td>4</td><td>Q1 · Q10 · Q11</td></tr>
+      <tr><td><b>Project finance、ABS、private credit 在基础设施里的新趋势</b></td><td>3</td><td>Q4 · Q8 · Q10</td></tr>
+      <tr><td><b>传统基础设施交易受到的影响</b></td><td>1</td><td>Q1 · Q3</td></tr>
+      <tr><td><b>Deal sourcing、现金流建模、风险管理</b></td><td>1</td><td>Q7 · Q8</td></tr>
+      <tr><td><b>Seller financing</b></td><td>1</td><td>Q9</td></tr>
+      <tr><td><b>数据中心相关技术</b></td><td>1</td><td>Q2</td></tr>
+      <tr><td><b>生物科技</b></td><td>1</td><td>—</td></tr>
+    </table>
+  </div>
+
+  <h2 id="tips" style="--ac:var(--pink)">给嘉宾的几点建议</h2>
+  <ul class="dots" style="--ac:var(--pink)">
+    <li><b>可以讲得深一点</b>：做信用、ABS 和结构化融资的人不少，讲交易结构和现金流时不用从零解释 project finance 或 ABS。</li>
+    <li><b>术语第一次出现时带一句解释</b>：现场有 6 位量化和几位科技、医疗背景的朋友，DSCR、Locked Box 这类词简单说一句就好。</li>
+    <li><b>多讲具体案例</b>：最多人想听的是“数据中心到底怎么融资”，一个匿名的交易例子往往比框架更有用。</li>
+    <li><b>可能会被问到</b>：
+      <ul class="dots" style="--ac:var(--pink);margin-top:6px">
+        <li>数据中心 ABS 和 project finance 现在市场怎么样，和传统基建比有什么不同？</li>
+        <li>Private credit 在基础设施里扮演什么角色，有哪些新变化？</li>
+        <li>AI 对传统基础设施交易有什么影响，资金是不是都流向了数据中心？</li>
+        <li>做数据中心的现金流模型，最关键的假设是什么？</li>
+        <li>数据中心并购里会用到 seller financing 吗？</li>
+        <li>从财富管理客户的角度，现在该怎么看 AI 基础设施投资？</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h2 id="list" style="--ac:var(--sky)">报名明细</h2>
+  <p class="txt">报名时填写的领域和想聊的话题（不含另一批 13 位参与者，他们的背景已计入上面的构成）。</p>
+  <div class="card" style="--ac:var(--sky)"><ol class="reg"><li><span><b>Digital Infra</b><i>想听：想聊 digital infra</i></span></li><li><span><b>Data Centers &amp; AI Infrastructure</b><i>想听：数据中心融资</i></span></li><li><span><b>Structured Credit</b><i>想听：Project finance 和基础设施的最新趋势</i></span></li><li><span><b>ABS</b><i>想听：ABS 融资和基础设施整体趋势</i></span></li><li><span><b>Infra</b><i>想听：传统基础设施交易受到的影响</i></span></li><li><span><b>Private Credit Investment</b><i>想听：基础设施领域 private credit 的新趋势</i></span></li><li><span><b>Finance</b><i>想听：数据中心融资</i></span></li><li><span><b>Consumer PE</b><i>想听：数据中心相关技术</i></span></li><li><span><b>Asset Management</b><i>想听：基础设施</i></span></li><li><span><b>Financials</b><i>想听：数据中心融资</i></span></li><li><span><b>Biotech</b><i>想听：生物科技</i></span></li><li><span><b>Restructuring</b><i>想听：Seller financing</i></span></li><li><span><b>Private IG asset-based financing</b><i>想听：Deal sourcing、现金流建模、风险管理</i></span></li><li><span><b>Wealth Management</b><i>想听：AI 基础设施的投资趋势和展望</i></span></li><li><span><b>Asset Management</b><i>想听：数据中心</i></span></li></ol></div>
+
+  <p class="foot">Coffee with Onlu · <a href="/">coffeewithonlu.com</a><br>仅供嘉宾参考，请勿外传。</p>
+</div>
+</body>
+</html>
