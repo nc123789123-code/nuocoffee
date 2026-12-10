@@ -33,13 +33,13 @@
   "area": "Credit",
   "title": "Banks turn to large letters of credit to fund data center grid connections",
   "short": "Requests that used to be around $200mn are now $1bn to $3bn, and banks are syndicating them to spread the exposure.",
-  "what": "Major U.S. banks are using bigger versions of trade finance tools, mainly standby letters of credit, to help data center developers secure grid connections, bankers told Global Trade Review. Utilities often require collateral before building out connections, and one banker said typical requests have grown from around $200 million to $1 billion to $3 billion. Banks are increasingly syndicating these letters of credit to spread the risk, and private credit funds are also taking part in broader syndicated data center deals.",
+  "what": "Major U.S. banks are using bigger versions of trade finance tools, mainly standby letters of credit, to help data center developers secure grid connections, bankers told Global Trade Review. One banker said typical requests have grown from around $200 million to $1 billion to $3 billion. Banks are increasingly syndicating these letters of credit to spread the risk, and private credit funds are also taking part in broader syndicated data center deals.",
   "why": [
    "Grid access is now a financing problem as well as an engineering one: developers have to post large collateral before they get power.",
    "Letters of credit are contingent exposures that do not show up as loans, so bank exposure to data centers may be larger than loan books suggest.",
    "Syndication spreads the risk, but also spreads it to more lenders if a developer cannot complete a project."
   ],
-  "take": "Follow the collateral. Utility security requirements are a quiet but growing slice of data center financing, and they sit ahead of the project's own debt.",
+  "take": "Follow the contingent exposure. Letters of credit for grid connections are a quiet but growing slice of data center financing.",
   "src": [
    {
     "n": "Global Trade Review",
