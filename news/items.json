@@ -1,5 +1,53 @@
 [
  {
+  "id": "2026-12-10-cpi-nov",
+  "date": "2026-12-10",
+  "area": "Macro",
+  "title": "November CPI: prices fall 0.1% on cheaper gas, but annual inflation holds at 3.7%",
+  "short": "Gasoline fell 8.6% in the month. Core CPI rose 0.2%, after three months at 0.3% or more, and is 2.9% higher than a year ago.",
+  "what": "Consumer prices fell 0.1% in November on a seasonally adjusted basis, the Bureau of Labor Statistics said on December 10, as the gasoline index dropped 8.6%. Over the past 12 months the CPI rose 3.7%, in line with forecasts, and energy prices are still up 13.9% from a year earlier. Core CPI, which excludes food and energy, rose 0.2% for the month, after three months at 0.3% or more, and 2.9% from a year earlier. The report came a day after the Fed raised rates to 4.00–4.25%.",
+  "why": [
+   "A softer core reading is the first sign the Fed's hikes may be working, but one month does not change the 2027 dot plot.",
+   "Most of the headline relief is gasoline, which can reverse quickly if Gulf shipping is disrupted again.",
+   "Wages grew about 3% in November against 3.7% inflation, so real incomes are still falling, which matters for consumer credit."
+  ],
+  "take": "Good month, same story. Rate-sensitive borrowers should not plan on cuts until core inflation shows a run of 0.2% prints.",
+  "src": [
+   {
+    "n": "BLS",
+    "u": "https://www.bls.gov/news.release/cpi.nr0.htm"
+   },
+   {
+    "n": "CBS News",
+    "u": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-nscale-pause",
+  "date": "2026-12-09",
+  "area": "AI",
+  "title": "Nscale pauses its West Virginia data center for Anthropic while it waits for financing",
+  "short": "The neocloud expects to close financing in early 2027. The campus underpins a reported $45bn, six-year Anthropic compute deal.",
+  "what": "Nscale is pausing construction in stages at its campus in Mason County, West Virginia, saying current market conditions are making financing take longer; it expects to close financing in the first quarter of 2027 and then resume work. The campus underpins a deal in which Anthropic agreed to spend about $45 billion over six years, which Anthropic can exit if capacity is not delivered on time. Bloomberg reported the pause comes as Nscale has been delayed in lining up a credit backstop with Nvidia, postponed a planned IPO and dropped a proposed $1.65 billion acquisition of Anyscale. Neocloud stocks fell on the news.",
+  "why": [
+   "It is a live example of the neocloud credit gap: a strong tenant contract is not enough if the developer cannot fund the build.",
+   "Delivery-date clauses turn construction delays into contract risk, which lenders have to price in.",
+   "Investors are separating hyperscaler-backed projects from neocloud ones, a flight to quality in AI infrastructure finance."
+  ],
+  "take": "In this market, who is building matters as much as who is renting. Check the developer's funding plan, not just the tenant's name.",
+  "src": [
+   {
+    "n": "Bloomberg",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic"
+   },
+   {
+    "n": "TechCrunch",
+    "u": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+   }
+  ]
+ },
+ {
   "id": "2026-12-09-fed-hike",
   "date": "2026-12-09",
   "area": "Macro",
