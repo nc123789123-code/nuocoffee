@@ -397,7 +397,7 @@ legend small{font-weight:400;color:var(--dim);}
       '<form id="auth" novalidate>' +
         (mode === "join"
           ? '<label for="code">Event code <small>optional: from your Onlu event, or add it later</small><input id="code" autocomplete="off" autocapitalize="off" value="' + esc(decodeURIComponent(code)) + '" placeholder="From your Onlu event"></label>' +
-            '<label for="name">Name<input id="name" autocomplete="name" placeholder="Karlie Chen"></label>'
+            '<label for="name">Name<input id="name" autocomplete="name" placeholder="Your name"></label>'
           : "") +
         '<label for="email">Email<input id="email" type="email" autocomplete="email" placeholder="you@email.com"></label>' +
         '<label for="pw">Password <small>' + (mode === "join" ? "at least 8 characters" : "") + '</small><input id="pw" type="password" autocomplete="' + (mode === "join" ? "new-password" : "current-password") + '"></label>' +
