@@ -1,5 +1,29 @@
 [
  {
+  "id": "2026-12-10-fed-basel-final",
+  "date": "2026-12-10",
+  "area": "Credit",
+  "title": "The Fed finalizes looser Basel capital rules for big banks in a 4–3 vote",
+  "short": "The Fed estimates the largest banks' capital requirements fall by 4.1%, and smaller banks' by 7.9%. All three Democratic-appointed governors dissented.",
+  "what": "The Federal Reserve finalized its Basel III capital rules and changes to the surcharge for global systemically important banks on December 10, in a 4–3 vote. The Fed estimates capital requirements for the largest banks will fall by 4.1%, much of it from a 3.9% reduction tied to the G-SIB surcharge, and by 7.9% for smaller banks. Reported estimates of the total capital freed up for large banks range from about $60 billion to $82 billion. All three Democratic-appointed governors opposed the rule, arguing that cutting capital in a strong economy is imprudent.",
+  "why": [
+   "Lower capital requirements give big banks more room to lend, buy back stock and hold assets on balance sheet, including loans they might otherwise sell or insure.",
+   "More bank balance sheet means more competition for private credit in lending that banks had pulled back from, such as larger corporate and infrastructure loans.",
+   "The split vote makes the rule a political target: a future Fed board could revisit it before it fully takes effect."
+  ],
+  "take": "Watch whether banks use the room to take back lending they ceded to private credit, or mostly return the capital to shareholders.",
+  "src": [
+   {
+    "n": "Banking Dive",
+    "u": "https://www.bankingdive.com/news/fed-basel-gsib-surcharge-capital-requirements-bowman-barr-cook-jefferson-bank/876984/"
+   },
+   {
+    "n": "Particle (summary)",
+    "u": "https://particle.news/story/fed-finalizes-looser-basel-iii-bank-capital-rules"
+   }
+  ]
+ },
+ {
   "id": "2026-12-10-cpi-nov",
   "date": "2026-12-10",
   "area": "Macro",
