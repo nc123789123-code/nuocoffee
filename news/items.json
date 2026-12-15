@@ -1,5 +1,29 @@
 [
  {
+  "id": "2026-12-14-stocks-ai-financing",
+  "date": "2026-12-14",
+  "area": "AI",
+  "title": "Stocks fall as worries about financing the AI build-out spread to financials",
+  "short": "The S&P 500 fell 1.15% and the Nasdaq 1.18% on Monday, with financials and tech leading the decline after a losing week for AI-linked shares.",
+  "what": "U.S. stocks fell on December 14, with financials and technology leading the decline after a losing week for AI-linked shares, CNBC reported. The S&P 500 dropped 1.15% to 6,984.58, the Nasdaq Composite fell 1.18% to 23,308.75 and the Dow lost 494.33 points, or 1.01%. Concern about how the AI build-out will be financed weighed on markets, after Nscale paused its West Virginia data center pending financing, alongside stubborn inflation and Fed projections of two more rate hikes next year.",
+  "why": [
+   "Financials falling alongside tech suggests investors now see AI risk in lenders' books, not just in chipmakers and cloud companies.",
+   "Higher rates and tighter financing hit capital-hungry developers and neoclouds first, because they depend on new money to finish projects.",
+   "A sell-off driven by financing concerns usually shows up in credit spreads too, so data center bonds and loans are worth watching this week."
+  ],
+  "take": "The market is starting to price who pays for AI capex, not just who benefits from it. Funding risk is the theme into year-end.",
+  "src": [
+   {
+    "n": "CNBC",
+    "u": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+   },
+   {
+    "n": "Lido Advisors",
+    "u": "https://www.lidoadvisors.com/perspectives/economic-market-outlooks/market-update-12-14-2026/"
+   }
+  ]
+ },
+ {
   "id": "2026-12-10-fed-basel-final",
   "date": "2026-12-10",
   "area": "Credit",
