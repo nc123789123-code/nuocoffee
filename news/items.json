@@ -1,5 +1,29 @@
 [
  {
+  "id": "2026-12-16-terawulf-notes",
+  "date": "2026-12-16",
+  "area": "Credit",
+  "title": "TeraWulf's $5.25bn data center bond leans on Anthropic's lease and Google's backstop",
+  "short": "The senior secured notes due 2031 fund a Kentucky campus leased to Anthropic. Anthropic reportedly agreed to cover interest above about 8.6%.",
+  "what": "TeraWulf has brought $5.25 billion of senior secured notes due 2031 to fund data center buildings in Kentucky leased to Anthropic, one of the largest high-yield data center deals since the market reopened this month alongside a $1.49 billion sale by Applied Digital. Google backstops about $19 billion of Anthropic's lease commitments for the site, according to Reuters. Anthropic also reportedly agreed to cover interest costs above an assumed yield of about 8.6%, according to a report citing Bloomberg. The deal comes as spreads on data center debt have widened over the past quarter.",
+  "why": [
+   "It is a three-layer credit: a high-yield developer, an AI tenant with a long lease, and a hyperscaler backstop behind the tenant. Investors are pricing all three.",
+   "A tenant agreeing to absorb interest above a set yield is unusual, and shows how much AI companies need the capacity built on schedule.",
+   "Deals like this test whether the junk market will keep funding data centers as rates rise and spreads widen."
+  ],
+  "take": "Read the support stack, not the headline coupon: the backstop and the interest cover are doing much of the credit work here.",
+  "src": [
+   {
+    "n": "Investing.com (Reuters)",
+    "u": "https://au.investing.com/news/stock-market-news/data-center-firms-return-to-junkbond-market-with-67b-in-deals-4818317"
+   },
+   {
+    "n": "The Inference",
+    "u": "https://theinference.org/article/morgan-stanley-and-goldman-now-earn-more-on-data-center-debt-than-on-all-energy-deals"
+   }
+  ]
+ },
+ {
   "id": "2026-12-15-dow-erases-gains",
   "date": "2026-12-15",
   "area": "Macro",
