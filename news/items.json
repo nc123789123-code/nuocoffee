@@ -1,5 +1,53 @@
 [
  {
+  "id": "2026-12-17-ecb-boe",
+  "date": "2026-12-17",
+  "area": "Macro",
+  "title": "The ECB hikes for a third time this year while the Bank of England holds in a 5–4 vote",
+  "short": "The ECB raised its deposit rate 25bp to 2.75%, citing high energy prices. The BoE kept Bank Rate at 4.0%.",
+  "what": "The European Central Bank raised its deposit rate by a quarter point to 2.75% on December 17, effective December 23, its third hike this year, as expected by markets and citing high energy prices. The Bank of England surprised markets by holding Bank Rate at 4.0% in a 5–4 vote. The decisions came a week after the Fed raised U.S. rates to 4.00–4.25%, and the Bank of Japan also lifted rates this week.",
+  "why": [
+   "Major central banks are tightening at the same time, which keeps global funding costs high into 2027.",
+   "A narrow 5–4 BoE vote shows how split policymakers are between energy-driven inflation and slowing growth.",
+   "Euro and sterling borrowers, including European infrastructure and leveraged loan issuers, face higher floating-rate costs."
+  ],
+  "take": "This is a coordinated higher-for-longer message. Cross-border lenders should price refinancing risk in Europe as well as the U.S.",
+  "src": [
+   {
+    "n": "Forex.com",
+    "u": "https://www.forex.com/ie/news-and-analysis/stock-market-today-17-december-2026-chips-rebound-rate-day/"
+   },
+   {
+    "n": "Investing.com",
+    "u": "https://za.investing.com/news/economy-news/micron-guidance-underwhelms-bank-of-japan-lifts-rates--whats-moving-markets-4635453"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-17-micron-guidance",
+  "date": "2026-12-17",
+  "area": "AI",
+  "title": "Micron beats on AI memory demand, but softer guidance knocks the shares",
+  "short": "Quarterly revenue of $63.61bn topped estimates, but next-quarter guidance of about $68bn fell short of some forecasts above $70bn.",
+  "what": "Micron reported fiscal first-quarter earnings per share of $39.93 and revenue of $63.61 billion on December 17, both above analyst estimates. But it guided next-quarter revenue to about $68 billion, below some analysts' forecasts of more than $70 billion, and the shares fell more than 6% in after-hours trading. Chip stocks had rallied sharply into the report, and U.S. stock futures slipped the next morning.",
+  "why": [
+   "Memory is one of the clearest readings on AI hardware spending; a guide below the highest expectations suggests growth is still strong but no longer accelerating as fast.",
+   "Chip names are now trading on guidance more than on results, which makes AI-linked equity, and the credit behind it, more volatile.",
+   "Hardware demand drives GPU and server financing volumes, so a slower ramp could ease the pace of new AI equipment debt."
+  ],
+  "take": "Strong is no longer enough for AI hardware. For lenders, the signal to watch is whether customer capex plans for 2027 hold up.",
+  "src": [
+   {
+    "n": "Yahoo Finance",
+    "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
+   },
+   {
+    "n": "Investing.com",
+    "u": "https://za.investing.com/news/economy-news/micron-guidance-underwhelms-bank-of-japan-lifts-rates--whats-moving-markets-4635453"
+   }
+  ]
+ },
+ {
   "id": "2026-12-16-terawulf-notes",
   "date": "2026-12-16",
   "area": "Credit",
