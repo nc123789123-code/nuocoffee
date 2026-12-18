@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8" />
+<meta name="robots" content="noindex" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Host notes · Cyber × Finance</title>
+<meta name="description" content="Coffee with Onlu: Cybersecurity × Finance coffee chat. Sunday, Dec 20, NYC. Flow, topics and what is worth knowing this week." />
+<meta name="robots" content="noindex" />
+<meta name="theme-color" content="#1c1614" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%232ee0d0%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%209h11v4a4%204%200%200%201-4%204H9a4%204%200%200%201-4-4V9Z%22%2F%3E%3Cpath%20d%3D%22M16%2010h2.4a2.4%202.4%200%200%201%200%204.8H16%22%2F%3E%3Cpath%20d%3D%22M8%203.4c-.5%201%20.5%201.6%200%202.6M11.5%203.4c-.5%201%20.5%201.6%200%202.6%22%2F%3E%3C%2Fsvg%3E" />
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Outfit:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+
+:root{
+  --bg:#0a1520; --surface:rgba(255,255,255,.035);
+  --text:#eef6fb; --muted:#93aec4; --dim:#6d8aa3; --line:rgba(150,200,230,.14);
+  --tiffany:#2ee0d0; --tiffany2:#9befe4; --sky:#4cc4ff; --indigo:#8a9bff; --pink:#ff4f9a;
+  --display:'Unbounded',system-ui,sans-serif;
+  --body:'Outfit',system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;
+  --mono:'Space Mono',ui-monospace,'Courier New',monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);color:var(--text);font-family:var(--body);font-size:16px;
+  line-height:1.55;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%;
+  padding-bottom:60px;overflow-x:hidden;}
+
+.fx{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);}
+.b1{width:80vw;height:80vw;top:-26vh;right:-30vw;
+  background:radial-gradient(circle,var(--tiffany),transparent 68%);opacity:.22;}
+.b2{width:75vw;height:75vw;bottom:-14vh;left:-30vw;
+  background:radial-gradient(circle,var(--pink),transparent 68%);opacity:.13;}
+.wrap{position:relative;z-index:1;max-width:640px;margin-inline:auto;padding:0 18px;}
+
+.bar{position:sticky;top:0;z-index:20;background:rgba(6,14,22,.9);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);}
+.bar__in{max-width:640px;margin-inline:auto;padding:10px 18px;display:flex;align-items:center;gap:10px;}
+.cup{color:var(--tiffany2);line-height:0;flex:none;}
+.cup svg{width:21px;height:21px;display:block;}
+.bar__n{font-family:var(--display);font-weight:600;font-size:.85rem;letter-spacing:-.01em;}
+.lang{margin-left:auto;flex:none;white-space:nowrap;font-family:var(--mono);font-weight:700;
+  font-size:.7rem;letter-spacing:.1em;color:var(--muted);background:var(--surface);
+  border:1px solid var(--line);border-radius:999px;padding:7px 13px;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;}
+
+header{padding:32px 0 4px;}
+.eyebrow{font-family:var(--mono);text-transform:uppercase;letter-spacing:.18em;
+  font-size:.68rem;font-weight:700;color:var(--tiffany2);}
+h1{font-family:var(--display);font-weight:800;letter-spacing:-.025em;line-height:1.08;
+  font-size:clamp(1.8rem,8vw,2.5rem);margin:.32em 0 .36em;}
+.grad{background:linear-gradient(100deg,var(--tiffany2),var(--tiffany) 30%,var(--sky) 58%,var(--pink) 92%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;}
+.facts{font-family:var(--mono);font-size:.78rem;color:var(--dim);letter-spacing:.04em;line-height:1.7;}
+.lede{font-size:.95rem;color:var(--muted);margin-top:16px;line-height:1.6;}
+.lede b{color:var(--text);font-weight:600;}
+
+h2{font-family:var(--display);font-weight:600;letter-spacing:-.015em;font-size:1.05rem;
+  margin:38px 0 12px;display:flex;align-items:center;gap:9px;}
+h2::before{content:"";width:9px;height:9px;border-radius:50%;flex:none;
+  background:var(--ac,var(--tiffany));box-shadow:0 0 12px var(--ac,var(--tiffany));}
+
+.flow{list-style:none;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden;}
+.flow li{display:flex;gap:14px;padding:12px 15px;border-top:1px solid var(--line);font-size:.92rem;line-height:1.45;}
+.flow li:first-child{border-top:0;}
+.flow .t{font-family:var(--mono);font-size:.74rem;color:var(--tiffany2);flex:none;width:44px;padding-top:2px;}
+.flow .s{color:var(--dim);font-size:.82rem;display:block;margin-top:2px;}
+
+.topic{border:1px solid var(--line);border-radius:14px;background:var(--surface);
+  padding:15px;margin-bottom:10px;border-left:3px solid var(--ac);}
+.topic__n{font-family:var(--mono);font-size:.64rem;font-weight:700;letter-spacing:.14em;color:var(--ac);}
+.topic__t{font-weight:600;font-size:1rem;margin:5px 0 9px;line-height:1.4;}
+.topic ul{list-style:none;display:flex;flex-direction:column;gap:7px;}
+.topic li{position:relative;padding-left:16px;font-size:.9rem;color:var(--muted);line-height:1.5;}
+.topic li::before{content:"";position:absolute;left:0;top:.6em;width:5px;height:5px;
+  border-radius:50%;background:var(--ac);opacity:.75;}
+
+.bring{border:1px solid rgba(46,224,208,.3);background:rgba(46,224,208,.07);border-radius:14px;
+  padding:14px 15px;font-size:.9rem;color:var(--muted);line-height:1.6;}
+.bring b{color:var(--text);font-weight:600;}
+
+.foot{margin:40px 0 10px;padding-top:18px;border-top:1px solid var(--line);
+  font-family:var(--mono);font-size:.7rem;color:var(--dim);line-height:1.8;}
+.foot a{color:var(--tiffany2);}
+
+.wrap{max-width:680px;}
+.facts a,.lede a{color:var(--tiffany2);}
+.bar__in{max-width:680px;}
+.bar__n a{color:inherit;text-decoration:none;}
+.jump{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;margin-left:auto;min-width:0;}
+.jump::-webkit-scrollbar{display:none;}
+.jump a{flex:none;font-family:var(--mono);font-size:.68rem;font-weight:700;letter-spacing:.06em;color:var(--muted);
+  text-decoration:none;padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface);}
+h2{scroll-margin-top:64px;}
+h3{font-size:.95rem;font-weight:600;margin:16px 0 6px;}
+p.txt{font-size:.92rem;color:var(--muted);line-height:1.65;margin:8px 0;}
+p.txt b,li b{color:var(--text);font-weight:600;}
+.card{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:15px 16px;margin-bottom:10px;border-left:3px solid var(--ac,var(--tiffany));}
+.card > p{font-size:.9rem;color:var(--muted);line-height:1.6;margin-top:6px;}
+.card > p:first-child{margin-top:0;}
+.k{font-family:var(--mono);font-size:.64rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ac,var(--tiffany));}
+.t{font-weight:600;font-size:1rem;margin:4px 0 8px;line-height:1.4;}
+ul.dots{list-style:none;display:flex;flex-direction:column;gap:6px;margin:6px 0;}
+ul.dots li{position:relative;padding-left:16px;font-size:.9rem;color:var(--muted);line-height:1.55;}
+ul.dots li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--ac,var(--tiffany));opacity:.8;}
+ol.qs{list-style:none;counter-reset:q;display:flex;flex-direction:column;gap:9px;margin:8px 0;}
+ol.qs li{counter-increment:q;position:relative;padding-left:30px;font-size:.92rem;line-height:1.55;color:var(--text);}
+ol.qs li::before{content:"Q" counter(q);position:absolute;left:0;top:1px;font-family:var(--mono);font-size:.7rem;font-weight:700;color:var(--ac,var(--tiffany));}
+ol.qs li .zh{display:block;color:var(--muted);font-size:.86rem;margin-top:2px;}
+ol.qs li .f{display:block;color:var(--dim);font-size:.82rem;margin-top:3px;}
+.flow .t{font-weight:400;margin:0;}
+.flow b{font-weight:600;}
+.facts-box{border:1px solid rgba(76,196,255,.3);background:rgba(76,196,255,.06);border-radius:14px;padding:14px 16px;}
+.facts-box li{font-size:.88rem;}
+.src{font-family:var(--mono);font-size:.68rem;color:var(--dim);}
+.src a,.links a{color:var(--tiffany2);text-decoration:none;border-bottom:1px solid rgba(155,239,228,.35);}
+.links{list-style:none;display:flex;flex-direction:column;gap:6px;font-size:.84rem;color:var(--muted);}
+table{width:100%;border-collapse:collapse;font-size:.84rem;margin:8px 0;}
+th,td{text-align:left;padding:7px 8px 7px 0;border-top:1px solid var(--line);vertical-align:top;color:var(--muted);}
+th{color:var(--text);font-weight:600;border-top:0;font-size:.78rem;}
+.say{border-left:2px solid var(--pink);padding:8px 0 8px 12px;margin:10px 0;font-size:.92rem;line-height:1.7;color:var(--text);}
+.say .lbl{display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;color:var(--pink);font-weight:700;margin-bottom:2px;}
+.mine{border:1px dashed rgba(255,79,154,.45);border-radius:12px;padding:11px 13px;margin:10px 0;font-size:.88rem;color:var(--muted);line-height:1.6;}
+.mine .lbl{display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;color:var(--pink);font-weight:700;margin-bottom:3px;}
+.mine b{color:var(--text);}
+.time{display:inline-block;font-family:var(--mono);font-size:.66rem;font-weight:700;color:#08131c;background:var(--ac,var(--tiffany));border-radius:999px;padding:2px 8px;margin-right:6px;vertical-align:2px;}
+.cut{font-family:var(--mono);font-size:.7rem;color:#ffc35a;margin-top:6px;}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;}
+.chk{list-style:none;display:flex;flex-direction:column;gap:6px;}
+.chk li{font-size:.88rem;color:var(--muted);}
+.chk li::before{content:"\2610  ";color:var(--tiffany2);}
+dl.gl{display:grid;grid-template-columns:minmax(90px,max-content) 1fr;gap:6px 12px;font-size:.84rem;}
+dl.gl dt{font-weight:600;color:var(--text);}
+dl.gl dd{color:var(--muted);}
+.cta{display:inline-block;margin-top:10px;font-weight:700;font-size:.9rem;color:#08131c;text-decoration:none;
+  background:linear-gradient(100deg,var(--tiffany2),var(--tiffany) 30%,var(--sky) 58%,var(--pink) 92%);border-radius:999px;padding:10px 18px;}
+</style>
+<link rel="stylesheet" href="/lib/editorial.css" />
+<script src="/lib/logo.js" defer></script>
+</head>
+<body>
+<div class="fx"><span class="blob b1"></span><span class="blob b2"></span></div>
+<nav class="bar"><div class="bar__in">
+  <span class="cup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h11v4a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V9Z"/><path d="M16 10h2.4a2.4 2.4 0 0 1 0 4.8H16"/><path d="M8 3.4c-.5 1 .5 1.6 0 2.6M11.5 3.4c-.5 1 .5 1.6 0 2.6"/></svg></span>
+  <span class="bar__n"><a href="/">Coffee with Onlu</a></span>
+  <span class="jump"><a href="#cases">案例</a><a href="#map">产业链</a><a href="#spicy">冷场问题</a></span>
+</div></nav>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">主持人准备 · Host notes</p>
+    <h1>Cybersecurity ×<br><span class="grad">Finance</span></h1>
+    <p class="facts">Sunday, Dec 20 · 2:30–3:45 PM · <a href="/cyber/">参与者页面 →</a></p>
+    <p class="lede">自由交流，不用按顺序。建议：自我介绍 10 分钟，挑 3–4 个方向各聊 15 分钟左右，最后 5 分钟每人说一句。优先 <b>02 AI × Cybersecurity</b> 和 <b>04 The Business of Cybersecurity</b>，最容易让技术和金融背景的人聊起来。</p>
+  </header>
+
+  <h2 id="cases" style="--ac:var(--pink)">开场案例</h2>
+  <div class="card" style="--ac:var(--pink)"><div class="k">Crypto · 2025 年 2 月</div><div class="t">Bybit 被盗约 15 亿美元</div>
+    <p>交易所 Bybit 的冷钱包被盗走约 15 亿美元的 ETH，是当时最大的一起加密货币盗窃。FBI 认定是朝鲜黑客所为。问题不在区块链本身：攻击者先攻破了多签钱包服务商的一台开发者电脑，篡改了签名界面，让 Bybit 的签名人以为自己在批准一笔正常转账。</p>
+    <p><b>可以抛的问题：</b>区块链没被攻破，钱还是丢了，那“链上更安全”到底指什么？</p></div>
+  <div class="card" style="--ac:var(--indigo)"><div class="k">Deepfake · 2024 年初</div><div class="t">一通视频会议骗走约 2,500 万美元</div>
+    <p>工程公司 Arup 香港办公室的一名员工，参加了一场“CFO 和同事都在线”的视频会议，按指示转出约 2,500 万美元。会上除他之外的人都是 AI 合成的。Arup 事后证实了这起诈骗。</p>
+    <p><b>可以抛的问题：</b>如果连视频都不能信，大额转账的审批流程该怎么改？</p></div>
+  <div class="card" style="--ac:var(--sky)"><div class="k">Supply chain · 2024 年 7 月</div><div class="t">CrowdStrike 一次更新让全球电脑宕机</div>
+    <p>这不是攻击：CrowdStrike 推送了一个有问题的更新，据 Microsoft 估计约 850 万台 Windows 电脑崩溃，航空、银行、医院都受影响。它说明了“大家都用同一家”本身就是风险。</p>
+    <p><b>可以抛的问题：</b>平台化让安全更强，还是让单点故障更致命？</p></div>
+  <div class="card" style="--ac:#ffc35a"><div class="k">This year · 2026 年 10 月</div><div class="t">Binance 被盗约 63 亿美元</div>
+    <p>攻击者冒充招聘方，用一份带恶意代码的“笔试作业”攻破了一名工程师。Binance 用自有资金补上了用户损失，这是“补偿”，不是“追回”。</p>
+    <p><b>可以抛的问题：</b>传统银行被黑有存款保险兜底，加密交易所被黑谁兜底？</p></div>
+
+  <h2 id="map" style="--ac:var(--tiffany)">产业链：谁在做什么</h2>
+  <table>
+    <tr><th>环节</th><th>做什么</th><th>主要玩家</th></tr>
+    <tr><td><b>终端</b>（EDR / XDR）</td><td>保护笔记本和服务器，发现并处置攻击</td><td>CrowdStrike、SentinelOne、Microsoft Defender</td></tr>
+    <tr><td><b>网络 / 防火墙</b></td><td>守住公司网络的边界</td><td>Palo Alto Networks、Fortinet、Check Point</td></tr>
+    <tr><td><b>零信任接入</b>（SASE / SSE）</td><td>员工在任何地方安全地访问应用，不再依赖 VPN</td><td>Zscaler、Netskope、Palo Alto、Cloudflare</td></tr>
+    <tr><td><b>网络边缘</b>（CDN / DDoS / WAF）</td><td>挡住流量攻击，保护网站和 API</td><td>Cloudflare、Akamai</td></tr>
+    <tr><td><b>身份</b>（IAM / PAM）</td><td>管理谁能登录、能访问什么</td><td>Okta、Microsoft Entra、CyberArk（已被 Palo Alto 收购）</td></tr>
+    <tr><td><b>云安全</b></td><td>找出云上的配置漏洞和风险</td><td>Wiz（已被 Google 收购）、Palo Alto、CrowdStrike</td></tr>
+    <tr><td><b>安全运营</b>（SIEM / SOC）</td><td>收集日志、发现异常、协调响应</td><td>Splunk（Cisco）、Microsoft Sentinel、Google</td></tr>
+    <tr><td><b>邮件和数据安全</b></td><td>防钓鱼邮件、保护敏感数据</td><td>Proofpoint、Mimecast、Varonis</td></tr>
+  </table>
+  <ul class="dots" style="--ac:var(--tiffany);margin-top:10px">
+    <li><b>CrowdStrike</b>：从终端起家，现在想做覆盖云、身份和日志的大平台。</li>
+    <li><b>Palo Alto Networks</b>：从防火墙起家，最积极做平台化，收购 CyberArk 后补上了身份。</li>
+    <li><b>Zscaler</b>：云上的“安全中转站”，员工访问任何应用都先经过它，是零信任的代表。</li>
+    <li><b>Cloudflare</b>：全球网络边缘，先做网站加速和防 DDoS，再延伸到零信任。</li>
+    <li><b>Okta</b>：最大的独立身份公司，对手是把身份打包进 Office 的 Microsoft。</li>
+    <li><b>Microsoft</b>：把安全打包进企业软件授权，是所有独立安全公司最大的竞争对手。</li>
+  </ul>
+
+  <h2 id="spicy" style="--ac:var(--indigo)">冷场时可以抛的问题</h2>
+  <ol class="qs" style="--ac:var(--indigo)">
+    <li>银行被勒索时，该不该付赎金？</li>
+    <li>Microsoft 把安全打包进授权里，独立安全公司还有护城河吗？</li>
+    <li>CrowdStrike 宕机之后，你还会把所有安全交给一家平台吗？</li>
+    <li>AI agent 能自己登录、转账之后，“谁授权了这笔交易”还说得清吗？</li>
+    <li>如果一家稳定币发行方被黑，谁来兜底？</li>
+    <li>网络保险会不会像 2008 年前的 CDS 一样，低估了“大家同时出事”的风险？</li>
+    <li>量子计算：现在被偷走的加密数据，会不会十年后被解开？</li>
+    <li>你会给一家拒绝披露安全投入的公司放贷吗？</li>
+  </ol>
+
+  <h2 id="rulesmap" style="--ac:var(--sky)">聊到 05 时可能用到：金融业的几条规则</h2>
+  <table>
+    <tr><th>规则</th><th>要求</th></tr>
+    <tr><td>SEC 网络安全披露（2023 年 12 月起）</td><td>上市公司认定重大网络事件后，4 个工作日内在 8-K 里披露</td></tr>
+    <tr><td>美国银行监管的通报规则</td><td>重大网络安全事件发生后 36 小时内通报监管</td></tr>
+    <tr><td>NYDFS Part 500</td><td>纽约监管的银行和保险公司要有 CISO、多因素认证、事件报告和年度合规认证</td></tr>
+    <tr><td>欧盟 DORA（2025 年 1 月起）</td><td>管理技术风险、报告重大事件；云服务商等关键技术供应商纳入直接监管</td></tr>
+  </table>
+
+  <p class="foot">主持人准备，请勿外传 · <a href="/cyber/">参与者页面</a></p>
+</div>
+</body>
+</html>

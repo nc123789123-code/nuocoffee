@@ -93,7 +93,7 @@
       date: "Sunday, Dec 20",
       time: "2:30–3:45 PM",
       place: "Union Square",
-      note: "Coffee chat · the threat, cyber as a financial risk, and security as an investment",
+      note: "5–7 person coffee chat · cyber attacks, AI, crypto, the business of security",
       full: true,
       page: "/cyber/",
       partiful: "",
