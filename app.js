@@ -21,6 +21,7 @@
     clock:     '<circle cx="12" cy="12" r="8.4"/><path d="M12 7.6V12l3 1.8"/>',
     pin:       '<path d="M12 21s6.8-5.4 6.8-11A6.8 6.8 0 1 0 5.2 10c0 5.6 6.8 11 6.8 11Z"/><circle cx="12" cy="10" r="2.4"/>',
     pulse:     '<path d="M3 12h4l2.2-5.5 4 11 2.3-5.5H21"/>',
+    shield:    '<path d="M12 3 5 6v5.5c0 4.3 3 7.7 7 9.5 4-1.8 7-5.2 7-9.5V6Z"/><path d="m9 12 2 2 4-4"/>',
     dinner:    '<path d="M6 3v6a1.9 1.9 0 0 0 3.8 0V3"/><path d="M7.9 9v12"/><path d="M16.6 3c-1.4 0-2.4 1.9-2.4 4.6s1 3.9 2.4 3.9v9.5"/>',
   };
 
@@ -83,6 +84,20 @@
       partiful: "",
       page: "/infra/panel/",
       luma: "https://luma.com/fq4y5lqk",
+    },
+    {
+      title: "Cybersecurity × Finance",
+      vertical: "Cybersecurity × Finance",
+      formVertical: "Cybersecurity × Finance",
+      iso: "2026-12-20",
+      date: "Sunday, Dec 20",
+      time: "2:30–3:45 PM",
+      place: "Union Square",
+      note: "Coffee chat · the threat, cyber as a financial risk, and security as an investment",
+      full: true,
+      page: "/cyber/",
+      partiful: "",
+      luma: "",
     },
     {
       title: "Healthcare × Finance × AI",
@@ -295,6 +310,7 @@
     if (n.indexOf("dinner") > -1 || n.indexOf("lunch") > -1) return { c: "var(--pink)", i: "dinner" };
     if (n.indexOf("crypto") > -1)         return { c: "var(--indigo)",    i: "chart" };
     if (n.indexOf("healthcare") > -1)     return { c: "var(--pink)",      i: "pulse" };
+    if (n.indexOf("cyber") > -1)          return { c: "var(--sky)",       i: "shield" };
     if (/\bai\b/.test(n))                 return { c: "var(--sky)",       i: "cpu" };
     if (n.indexOf("private equity") > -1) return { c: "var(--tiffany)",   i: "bank" };
     if (n.indexOf("private credit") > -1) return { c: "var(--tiffany)",   i: "receipt" };
