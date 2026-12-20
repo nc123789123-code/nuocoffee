@@ -136,6 +136,10 @@ dl.gl dt{font-weight:600;color:var(--text);}
 dl.gl dd{color:var(--muted);}
 .cta{display:inline-block;margin-top:10px;font-weight:700;font-size:.9rem;color:#08131c;text-decoration:none;
   background:linear-gradient(100deg,var(--tiffany2),var(--tiffany) 30%,var(--sky) 58%,var(--pink) 92%);border-radius:999px;padding:10px 18px;}
+.note{font-size:.9rem;color:var(--muted);line-height:1.65;margin-top:6px;}
+.note b{color:var(--text);}
+.sub{display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ac,var(--tiffany));margin:10px 0 4px;font-weight:700;}
+.en{display:block;color:var(--muted);font-style:italic;margin-top:6px;}
 </style>
 <link rel="stylesheet" href="/lib/editorial.css" />
 <script src="/lib/logo.js" defer></script>
@@ -145,29 +149,129 @@ dl.gl dd{color:var(--muted);}
 <nav class="bar"><div class="bar__in">
   <span class="cup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h11v4a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V9Z"/><path d="M16 10h2.4a2.4 2.4 0 0 1 0 4.8H16"/><path d="M8 3.4c-.5 1 .5 1.6 0 2.6M11.5 3.4c-.5 1 .5 1.6 0 2.6"/></svg></span>
   <span class="bar__n"><a href="/">Coffee with Onlu</a></span>
-  <span class="jump"><a href="#cases">案例</a><a href="#map">产业链</a><a href="#spicy">冷场问题</a></span>
+  <span class="jump"><a href="#plan">节奏</a><a href="#cases">案例</a><a href="#notes">话题笔记</a><a href="#nums">数字</a><a href="#spicy">冷场</a></span>
 </div></nav>
 <div class="wrap">
   <header>
     <p class="eyebrow">主持人准备 · Host notes</p>
     <h1>Cybersecurity ×<br><span class="grad">Finance</span></h1>
-    <p class="facts">Sunday, Dec 20 · 2:30–3:45 PM · <a href="/cyber/">参与者页面 →</a></p>
-    <p class="lede">自由交流，不用按顺序。建议：自我介绍 10 分钟，挑 3–4 个方向各聊 15 分钟左右，最后 5 分钟每人说一句。优先 <b>02 AI × Cybersecurity</b> 和 <b>04 The Business of Cybersecurity</b>，最容易让技术和金融背景的人聊起来。</p>
+    <p class="facts">Sunday, Dec 20 · 2:30–3:45 PM · 参与者页面：<a href="/cyber/">English</a> · <a href="/cyber/zh/">中文</a></p>
+    <p class="lede">自由交流，不用按顺序。75 分钟能深入聊三四个方向就很好。优先 <b>02 AI × Cybersecurity</b> 和 <b>04 The Business of Cybersecurity</b>，最容易让技术和金融背景的人聊起来。</p>
   </header>
 
+  <h2 id="plan" style="--ac:var(--tiffany2)">今天的节奏（建议）</h2>
+  <ol class="flow">
+    <li><span class="t">2:30</span><span><b>到场、点单、寒暄</b><span class="s">等人齐，别太早开始</span></span></li>
+    <li><span class="t">2:35</span><span><b>开场白 + 自我介绍</b><span class="s">每人 1 分钟：背景 + 网络安全和工作的交集</span></span></li>
+    <li><span class="t">2:50</span><span><b>开场案例 → 01</b><span class="s">讲一个故事（Bybit 或 Arup），自然带到“为什么金融市场越来越在意”</span></span></li>
+    <li><span class="t">3:00</span><span><b>02 AI × Cybersecurity</b><span class="s">重点之一，约 15 分钟</span></span></li>
+    <li><span class="t">3:15</span><span><b>04 The Business of Cybersecurity</b><span class="s">重点之二，约 15 分钟</span></span></li>
+    <li><span class="t">3:30</span><span><b>看气氛：03 或 05</b><span class="s">人多做 crypto 就聊 03，人多做信用 / 保险就聊 05</span></span></li>
+    <li><span class="t">3:40</span><span><b>收尾</b><span class="s">每人一句：金融业最低估的一个网络风险</span></span></li>
+  </ol>
+
+  <h2 id="open" style="--ac:var(--pink)">开场白和收尾</h2>
+  <div class="card" style="--ac:var(--pink)">
+    <span class="sub">开场</span>
+    <p class="say">谢谢大家来。今天是一场很小的自由交流，没有 slides，也不是 panel。页面上列了几个方向，我们哪里聊得最有意思就往哪里走。先快速转一圈：你的名字、在做什么，还有网络安全和你的工作有什么交集。</p>
+    <span class="en">Thanks for coming. This is a small, open conversation: no slides, no panel. There are a few directions on the page, and we'll follow whatever is most interesting. Let's start with a quick round: your name, what you do, and where cyber shows up in your work.</span>
+    <span class="sub">从自我介绍过渡到案例</span>
+    <p class="say">我先讲一个故事。去年 2 月，Bybit 一次被偷了大约 15 亿美元，区块链本身一点没坏，坏的是一位工程师的电脑和一个签名页面……</p>
+    <span class="en">Let me start with a story. In February 2025, Bybit lost about $1.5 billion in one go. The blockchain itself was fine. What broke was one developer's laptop and a signing screen…</span>
+    <span class="sub">收尾</span>
+    <p class="say">最后每人一句：你觉得金融业现在最低估的网络风险是什么？……谢谢大家，结束后可以在 Onlu Members 里互相加联系方式。</p>
+    <span class="en">To wrap up, one sentence each: what's the cyber risk finance still underrates? … Thank you all. You can swap contacts in Onlu Members afterwards.</span>
+  </div>
+
   <h2 id="cases" style="--ac:var(--pink)">开场案例</h2>
-  <div class="card" style="--ac:var(--pink)"><div class="k">Crypto · 2025 年 2 月</div><div class="t">Bybit 被盗约 15 亿美元</div>
-    <p>交易所 Bybit 的冷钱包被盗走约 15 亿美元的 ETH，是当时最大的一起加密货币盗窃。FBI 认定是朝鲜黑客所为。问题不在区块链本身：攻击者先攻破了多签钱包服务商的一台开发者电脑，篡改了签名界面，让 Bybit 的签名人以为自己在批准一笔正常转账。</p>
-    <p><b>可以抛的问题：</b>区块链没被攻破，钱还是丢了，那“链上更安全”到底指什么？</p></div>
-  <div class="card" style="--ac:var(--indigo)"><div class="k">Deepfake · 2024 年初</div><div class="t">一通视频会议骗走约 2,500 万美元</div>
-    <p>工程公司 Arup 香港办公室的一名员工，参加了一场“CFO 和同事都在线”的视频会议，按指示转出约 2,500 万美元。会上除他之外的人都是 AI 合成的。Arup 事后证实了这起诈骗。</p>
-    <p><b>可以抛的问题：</b>如果连视频都不能信，大额转账的审批流程该怎么改？</p></div>
-  <div class="card" style="--ac:var(--sky)"><div class="k">Supply chain · 2024 年 7 月</div><div class="t">CrowdStrike 一次更新让全球电脑宕机</div>
-    <p>这不是攻击：CrowdStrike 推送了一个有问题的更新，据 Microsoft 估计约 850 万台 Windows 电脑崩溃，航空、银行、医院都受影响。它说明了“大家都用同一家”本身就是风险。</p>
-    <p><b>可以抛的问题：</b>平台化让安全更强，还是让单点故障更致命？</p></div>
+  <div class="card" style="--ac:var(--pink)"><div class="k">Crypto · 2025 年 2 月 21 日</div><div class="t">Bybit 被盗约 15 亿美元</div>
+    <p class="note">FBI 认定是朝鲜所为（它称这类活动为 TraderTraitor）。攻击路径：2 月 4 日，多签钱包服务商 Safe{Wallet} 一位开发者下载了一个 Docker 项目，电脑被攻破；攻击者劫持 AWS 会话令牌绕过了多因素认证，2 月 19 日把 Safe 网页里的一个 JavaScript 文件换成恶意代码，专门等 Bybit 的以太坊冷钱包下一次转账。Bybit 的签名人看到的是正常界面，批准的却是攻击者的交易。</p>
+    <p class="note"><b>抛给大家：</b>区块链没被攻破，钱还是丢了，那“链上更安全”到底指什么？</p>
+    <span class="src">来源：<a href="https://ic3.gov/psa/2025/psa250226" target="_blank" rel="noopener">FBI 公告</a> · <a href="https://thehackernews.com/2025/02/bybit-hack-traced-to-safewallet-supply.html" target="_blank" rel="noopener">The Hacker News</a></span></div>
+  <div class="card" style="--ac:var(--indigo)"><div class="k">Deepfake · 2024 年</div><div class="t">一通视频会议骗走约 2,500 万美元</div>
+    <p class="note">Arup 香港办公室的一名员工参加视频会议，“CFO”和几位“同事”都在，按指示分 15 笔转出 2 亿港元（约 2,560 万美元）。会上其他人全是用公开视频合成的 deepfake。警方 2024 年 2 月公布案件，Arup 5 月才承认是自己。据报道到 2025 年初钱还没追回。</p>
+    <p class="note"><b>抛给大家：</b>连视频都不能信了，大额转账的审批流程要怎么改？</p>
+    <span class="src">来源：<a href="https://fortune.com/europe/2024/05/17/arup-deepfake-fraud-scam-victim-hong-kong-25-million-cfo/" target="_blank" rel="noopener">Fortune</a> · <a href="https://www.cfodive.com/news/scammers-siphon-25m-engineering-firm-arup-via-ai-deepfake-cfo/716501/" target="_blank" rel="noopener">CFO Dive</a></span></div>
+  <div class="card" style="--ac:var(--sky)"><div class="k">Supply chain · 2024 年 7 月 19 日</div><div class="t">CrowdStrike 一次更新让全球电脑宕机</div>
+    <p class="note">不是攻击：CrowdStrike 推送了一个有问题的更新，据 Microsoft 估计约 850 万台 Windows 电脑崩溃，航空、银行、医院都受影响。说明了“大家都用同一家”本身就是风险。</p>
+    <p class="note"><b>抛给大家：</b>平台化让安全更强，还是让单点故障更致命？</p></div>
   <div class="card" style="--ac:#ffc35a"><div class="k">This year · 2026 年 10 月</div><div class="t">Binance 被盗约 63 亿美元</div>
-    <p>攻击者冒充招聘方，用一份带恶意代码的“笔试作业”攻破了一名工程师。Binance 用自有资金补上了用户损失，这是“补偿”，不是“追回”。</p>
-    <p><b>可以抛的问题：</b>传统银行被黑有存款保险兜底，加密交易所被黑谁兜底？</p></div>
+    <p class="note">攻击者冒充招聘方，用一份带恶意代码的“笔试作业”攻破了一名工程师。Binance 用自有资金补上了用户损失，这是“补偿”，不是“追回”。</p>
+    <p class="note"><b>抛给大家：</b>银行被黑有存款保险兜底，加密交易所被黑谁兜底？</p>
+    <span class="src">来源：<a href="https://www.bloomberg.com/news/articles/2026-11-03/binance-hackers-used-fake-job-interviews-in-6-3-billion-heist" target="_blank" rel="noopener">Bloomberg</a></span></div>
+  <p class="txt">共同点：四个案例里，没有一个是“破解了加密算法”。攻击的都是人、流程和供应商。这句话本身就是很好的讨论起点。</p>
+
+  <h2 id="notes" style="--ac:var(--tiffany)">每个方向的主持笔记</h2>
+
+  <div class="card" style="--ac:var(--sky)"><div class="k">01 · Recent Cyber Attacks &amp; Emerging Risks</div>
+    <span class="sub">你可以补充的</span>
+    <ul class="dots" style="--ac:var(--sky)">
+      <li>今年针对金融业的攻击明显变多：路透统计，8 月以来有 13 家金融公司遭遇网络事件。<span class="src">来源：<a href="https://wtvbam.com/2026/12/14/factbox-global-finance-industry-grapples-with-surge-in-cyberattacks/" target="_blank" rel="noopener">Reuters factbox</a></span></li>
+      <li>供应商是薄弱环节：12 月 18 日，澳洲 AMP Bank 因第三方房贷服务商被攻破，近 5,000 人的数据外泄。<span class="src">来源：<a href="https://abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942" target="_blank" rel="noopener">ABC News</a></span></li>
+      <li>为什么市场越来越在意：上市公司要在认定重大网络事件后 4 个工作日内披露，股价会直接反应；支付或交易系统停摆就是业务中断；还涉及罚款、诉讼和保险理赔。</li>
+    </ul>
+    <span class="sub">追问</span>
+    <ul class="dots" style="--ac:var(--sky)"><li>你们公司最近一年的安全培训或钓鱼演练有变化吗？</li><li>供应商出事，合同和责任一般怎么写？</li></ul>
+    <span class="sub">搭桥</span>
+    <p class="note">问技术背景的人：“现在最难防的是哪一类？”问金融背景的人：“这种事会改变你对一家公司的估值或放贷吗？”</p></div>
+
+  <div class="card" style="--ac:var(--indigo)"><div class="k">02 · AI × Cybersecurity（重点）</div>
+    <span class="sub">你可以补充的</span>
+    <ul class="dots" style="--ac:var(--indigo)">
+      <li><b>攻击方：</b>AI 让钓鱼邮件更便宜、更像真人，deepfake 声音和视频成本很低，也能更快找到漏洞。据报道，Group-IB 统计 8 月到 12 月初有 54 家金融机构遭遇 AI 驱动的入侵，上半年只有 1 家。<span class="src">来源：<a href="https://www.pymnts.com/news/artificial-intelligence/2026/cyberattacks-hit-financial-services-as-ai-driven-intrusions-climb/" target="_blank" rel="noopener">PYMNTS</a></span></li>
+      <li><b>防守方：</b>AI 主要用在告警分诊、调查和安全运营自动化，减少分析师的重复工作。</li>
+      <li><b>AI agents 的新风险：</b>agent 有自己的账号和权限，可以登录、调数据、发起付款。风险包括：权限给得太大、被恶意内容“劫持”（prompt injection）、数据外泄，以及出事后说不清是谁授权的。据报道，保险公司也在因为 AI agents 重新审视保单条款。</li>
+      <li><b>会不会取代传统产品：</b>最可能被替代的是初级、重复的工作（比如一线告警分析）；大平台则把 AI 直接内置进产品。</li>
+    </ul>
+    <span class="sub">追问</span>
+    <ul class="dots" style="--ac:var(--indigo)"><li>如果一个 AI agent 被骗着转了一笔钱，责任算谁的：公司、agent 供应商，还是批准它上线的人？</li><li>你们公司现在允许员工把内部数据放进 AI 工具吗？</li><li>长期看，AI 是帮攻击方多，还是帮防守方多？可以让大家站队。</li></ul></div>
+
+  <div class="card" style="--ac:var(--pink)"><div class="k">03 · Traditional Finance vs. Crypto</div>
+    <span class="sub">你可以补充的</span>
+    <ul class="dots" style="--ac:var(--pink)">
+      <li><b>链本身很难改，但链外全是攻击面：</b>私钥、钱包软件、交易所、跨链桥、签名流程和人。Bybit 就是签名界面被篡改。</li>
+      <li><b>传统金融的“安全垫”：</b>多层审批、交易可以撤回或冻结、存款保险、监管检查。加密交易大多不可撤销，被偷就很难追回。</li>
+      <li><b>Tokenization 和稳定币：</b>新增了智能合约漏洞、发行方托管和价格预言机等风险。美国 OCC 针对稳定币发行方的 GENIUS Act 规则 2027 年 1 月 18 日生效。<span class="src">来源：<a href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html" target="_blank" rel="noopener">OCC</a></span></li>
+      <li><b>量子计算：</b>担心的是“现在偷、以后解”：今天截获的加密数据，等量子计算机成熟后再破解。美国 NIST 2024 年 8 月已发布第一批后量子加密标准，银行在规划迁移。</li>
+    </ul>
+    <span class="sub">追问</span>
+    <ul class="dots" style="--ac:var(--pink)"><li>如果银行发行自己的稳定币，安全标准应该和存款一样吗？</li><li>你的数据有多少需要保密十年以上？那现在就该担心量子了。</li></ul></div>
+
+  <div class="card" style="--ac:#ffc35a"><div class="k">04 · The Business of Cybersecurity（重点）</div>
+    <span class="sub">你可以补充的</span>
+    <ul class="dots" style="--ac:#ffc35a">
+      <li><b>市场规模：</b>据报道，Gartner 预计 2026 年全球信息安全支出约 2,120 亿美元，比 2025 年增长约 15%。<span class="src">来源：<a href="https://app.stationx.net/articles/cybersecurity-spending-statistics" target="_blank" rel="noopener">StationX（转述 Gartner）</a></span></li>
+      <li><b>钱花在哪：</b>除了软件（终端、网络、身份、云、安全运营），很大一块是人和外包服务，比如安全团队、托管安全服务和事件响应。</li>
+      <li><b>Platform vs. best-of-breed：</b>Palo Alto 和 CrowdStrike 都在推平台化，客户也想减少供应商数量；反方论点是集中风险（CrowdStrike 宕机），而新领域（比如 AI 安全）往往先由单点产品领跑。</li>
+      <li><b>Microsoft：</b>把安全打包进企业授权，2023 年就宣布安全业务年收入超过 200 亿美元，是独立安全公司最大的对手。</li>
+      <li><b>大交易：</b>Google 收购 Wiz（约 320 亿美元，2026 年 3 月完成）；Palo Alto 收购 CyberArk（约 250 亿美元，2026 年 2 月完成）；Cisco 收购 Splunk（约 280 亿美元，2024 年完成）；据报道 Thoma Bravo 旗下的 Proofpoint 同意以约 63 亿美元收购 Varonis。<span class="src">来源：<a href="https://windsordrake.com/cybersecurity-ma-report/" target="_blank" rel="noopener">Windsor Drake</a></span></li>
+      <li><b>新机会：</b>给 AI agents 这类“非人身份”做身份和权限管理、deepfake 检测、后量子加密迁移、保护 AI 模型和训练数据。</li>
+    </ul>
+    <span class="sub">追问</span>
+    <ul class="dots" style="--ac:#ffc35a"><li>如果你是 PE，你买平台还是买单点产品？为什么？</li><li>安全支出真的不受经济周期影响吗？裁员时安全预算会不会被砍？</li><li>大厂收购之后，被收购的产品通常会变好还是变差？</li></ul></div>
+
+  <div class="card" style="--ac:var(--tiffany2)"><div class="k">05 · Pricing Cyber Risk</div>
+    <span class="sub">你可以补充的</span>
+    <ul class="dots" style="--ac:var(--tiffany2)">
+      <li><b>估值和信用：</b>重大事件会带来股价下跌、罚款、诉讼和客户流失；信用分析里通常把网络风险算作运营和治理风险的一部分。</li>
+      <li><b>网络保险：</b>据报道，Swiss Re 预计 2026 年全球网络保险保费约 164 亿美元。今年的价格走向说法不一：S&amp;P 预计涨 15–20%，Swiss Re 的数据显示费率下降约 5%。安全控制做得差（比如没有多因素认证、备份或终端防护）的企业涨价最多。<span class="src">来源：<a href="https://beinsure.com/global-cyber-insurance-market-rates-ai-risks/" target="_blank" rel="noopener">Beinsure</a></span></li>
+      <li><b>系统性风险：</b>风险在于集中：大量机构依赖同几家云服务和安全供应商，一出事就是同时出事，这也是欧盟 DORA 把关键技术供应商纳入监管的原因。</li>
+    </ul>
+    <span class="sub">追问</span>
+    <ul class="dots" style="--ac:var(--tiffany2)"><li>如果一家大云服务商停摆一天，哪些金融功能会停？</li><li>网络保险会不会像 2008 年前的 CDS 一样，低估了大家同时出事的风险？</li></ul></div>
+
+  <h2 id="nums" style="--ac:var(--sky)">关键数字速查</h2>
+  <table>
+    <tr><th>事项</th><th>数字</th></tr>
+    <tr><td>Bybit 被盗（2025 年 2 月）</td><td>约 15 亿美元</td></tr>
+    <tr><td>Arup deepfake（2024 年）</td><td>2 亿港元，约 2,560 万美元，15 笔转账</td></tr>
+    <tr><td>CrowdStrike 宕机（2024 年 7 月）</td><td>约 850 万台 Windows 电脑（Microsoft 估计）</td></tr>
+    <tr><td>Binance 被盗（2026 年 10 月）</td><td>约 63 亿美元</td></tr>
+    <tr><td>全球安全支出（2026 年）</td><td>约 2,120 亿美元，+15%（据报道，Gartner）</td></tr>
+    <tr><td>全球网络保险保费（2026 年）</td><td>约 164 亿美元（据报道，Swiss Re）</td></tr>
+    <tr><td>SEC 披露时限</td><td>认定重大后 4 个工作日</td></tr>
+    <tr><td>银行通报监管</td><td>36 小时内</td></tr>
+  </table>
 
   <h2 id="map" style="--ac:var(--tiffany)">产业链：谁在做什么</h2>
   <table>
@@ -190,6 +294,7 @@ dl.gl dd{color:var(--muted);}
     <li><b>Microsoft</b>：把安全打包进企业软件授权，是所有独立安全公司最大的竞争对手。</li>
   </ul>
 
+  
   <h2 id="spicy" style="--ac:var(--indigo)">冷场时可以抛的问题</h2>
   <ol class="qs" style="--ac:var(--indigo)">
     <li>银行被勒索时，该不该付赎金？</li>
@@ -197,10 +302,23 @@ dl.gl dd{color:var(--muted);}
     <li>CrowdStrike 宕机之后，你还会把所有安全交给一家平台吗？</li>
     <li>AI agent 能自己登录、转账之后，“谁授权了这笔交易”还说得清吗？</li>
     <li>如果一家稳定币发行方被黑，谁来兜底？</li>
-    <li>网络保险会不会像 2008 年前的 CDS 一样，低估了“大家同时出事”的风险？</li>
+    <li>网络保险会不会像 2008 年前的 CDS 一样，低估了大家同时出事的风险？</li>
     <li>量子计算：现在被偷走的加密数据，会不会十年后被解开？</li>
     <li>你会给一家拒绝披露安全投入的公司放贷吗？</li>
+    <li>二选一：未来五年，AI 更帮攻击方还是防守方？</li>
+    <li>如果只能给公司加一项安全投入，你选什么：员工培训、身份管理，还是备份？</li>
   </ol>
+
+  <h2 id="tips" style="--ac:var(--pink)">控场小技巧</h2>
+  <ul class="dots" style="--ac:var(--pink)">
+    <li><b>开头搭桥：</b>自我介绍后，先请一位技术背景、一位金融背景的人各说一句对开场案例的看法。</li>
+    <li><b>有人讲太久：</b>“这点很好，我们听听 XX 从金融角度怎么看？”</li>
+    <li><b>冷场：</b>抛一个二选一，让大家站队，然后请两边各说一个理由。</li>
+    <li><b>安静的人：</b>问一个和他背景直接相关的小问题，比如“你们做量化的，会担心数据被投毒吗？”</li>
+    <li><b>有人开始推销产品：</b>拉回到行业层面：“我们先不聊具体产品，聊聊这类产品为什么有需求。”</li>
+    <li><b>涉及保密：</b>提醒大家不讲具体公司和正在处理中的事件。</li>
+    <li><b>时间：</b>每个方向 15 分钟左右就换；聊得好的话就留下，少聊一个方向没关系。</li>
+  </ul>
 
   <h2 id="rulesmap" style="--ac:var(--sky)">聊到 05 时可能用到：金融业的几条规则</h2>
   <table>
@@ -211,7 +329,8 @@ dl.gl dd{color:var(--muted);}
     <tr><td>欧盟 DORA（2025 年 1 月起）</td><td>管理技术风险、报告重大事件；云服务商等关键技术供应商纳入直接监管</td></tr>
   </table>
 
-  <p class="foot">主持人准备，请勿外传 · <a href="/cyber/">参与者页面</a></p>
+  
+  <p class="foot">主持人准备，请勿外传 · 参与者页面：<a href="/cyber/">English</a> · <a href="/cyber/zh/">中文</a></p>
 </div>
 </body>
 </html>
