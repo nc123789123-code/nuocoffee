@@ -1,70 +1,70 @@
 {
- "id": "gip",
- "updated": "2026-12-14",
- "name": "Global Infrastructure Partners",
- "ticker": "GIP",
- "manager": "BlackRock (since October 2024)",
- "type": "Closed-end infrastructure equity funds",
- "launched": "2006",
- "size": "Fund V closed at about $25.2bn (2025)",
- "liquidity": "Closed-end; capital committed for the fund's life",
- "dek": "One of the largest infrastructure investors in the world, now BlackRock's infrastructure arm, and a measure of how big the asset class has become.",
+ "id": "gpfg",
+ "updated": "2026-12-21",
+ "name": "Government Pension Fund Global",
+ "ticker": "GPFG",
+ "manager": "Norges Bank Investment Management (NBIM)",
+ "type": "Sovereign wealth fund: equities, bonds, real estate",
+ "launched": "1990 (first money in 1996)",
+ "size": "About NOK 22.7trn, roughly $2.4trn (June 30, 2026)",
+ "liquidity": "Mostly listed assets; a spending rule caps withdrawals",
+ "dek": "Norway's oil fund, the world's largest sovereign wealth fund, and the clearest example of turning a commodity windfall into a global portfolio.",
  "timeline": [
   {
-   "when": "May 2006",
-   "what": "Founded. Its first investment later that year is London City Airport, bought in a joint venture with AIG."
+   "when": "1990",
+   "what": "Norway's parliament creates the Government Petroleum Fund to save oil revenue for future generations."
   },
   {
-   "when": "2008–2012",
-   "what": "Fund I closes in May 2008 with $5.64bn; Fund II closes in September 2012 at $8.25bn."
+   "when": "1996",
+   "what": "The first capital transfer from oil income arrives."
   },
   {
-   "when": "Jan 2017",
-   "what": "Fund III closes at about $15.8bn."
+   "when": "1998",
+   "what": "Norges Bank Investment Management is set up and the fund starts buying shares."
   },
   {
-   "when": "Dec 2019",
-   "what": "Fund IV closes at $22bn."
-  },
-  {
-   "when": "Jan 2024",
-   "what": "BlackRock agrees to buy GIP for about $12.5bn: $3bn in cash and about 12 million BlackRock shares."
-  },
-  {
-   "when": "Oct 2024",
-   "what": "The acquisition closes, making GIP the core of BlackRock's infrastructure business."
+   "when": "2006",
+   "what": "Renamed the Government Pension Fund Global."
   },
   {
    "when": "2025",
-   "what": "Fund V closes at about $25.2bn, above its $25bn target, reported as one of the largest infrastructure funds ever raised."
+   "what": "Returns 15.1%, or NOK 2,362bn, ending the year at NOK 21,268bn."
+  },
+  {
+   "when": "H1 2026",
+   "what": "After a -1.9% first quarter, returns 9.4% for the half, NOK 1,753bn, its highest half-year krone return on record; value about NOK 22.7trn."
   }
  ],
  "why": [
-  "Its flagship funds grew from $5.64bn to about $25bn in under two decades, a rough map of how infrastructure became a core allocation for pensions and insurers.",
-  "BlackRock buying it shows the largest asset managers want infrastructure, including power and digital assets, as a platform rather than a niche.",
-  "Funds like GIP are the equity behind much of the power, energy and data center build-out that banks and private credit then finance."
+  "It is the largest sovereign wealth fund in the world and a reference point for long-term, low-cost global investing.",
+  "Because it holds a slice of nearly every large listed company, its returns track global markets closely, including the AI-heavy U.S. tech stocks.",
+  "A spending rule limits how much the government can take out each year, a model other commodity exporters study."
  ],
  "watch": [
-  "Where Fund V is deployed: power, data centers, energy transition",
-  "How BlackRock combines GIP with its wealth and credit platforms",
-  "Exit pace and distributions while rates stay high"
+  "Full-year 2026 results, due early 2027",
+  "Exposure to U.S. tech and AI stocks",
+  "Withdrawals under the spending rule as oil income changes"
  ],
  "src": [
   {
-   "n": "Wikipedia",
-   "u": "https://en.wikipedia.org/wiki/Global_Infrastructure_Partners"
+   "n": "NBIM, half-year report 2026",
+   "u": "https://www.nbim.no/en/news-and-insights/reports/2026/half-year-report-2026/"
   },
   {
-   "n": "S&P Global (Jan 2024)",
-   "u": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2024/1/blackrock-gip-s-12-55b-deal-heralds-golden-age-of-infrastructure-investment-80038215"
+   "n": "NBIM, record krone return (H1 2026)",
+   "u": "https://www.nbim.no/en/news-and-insights/the-press/press-releases/2026/record-high-krone-return-in-the-first-half-of-the-year/"
   },
   {
-   "n": "BlackRock 10-K FY2023 (SEC)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1364742/000095017024019271/blk-20231231.htm"
+   "n": "NBIM, annual report 2025",
+   "u": "https://www.nbim.no/en/news-and-insights/reports/2025/annual-report-2025/web-report-annual-report-2025/"
   },
   {
-   "n": "Infrastructure Investor (Fund V)",
-   "u": "https://www.infrastructureinvestor.com/gip-closes-fund-v-on-25-2-billion-exclusive/"
+   "n": "Oilprice",
+   "u": "https://oilprice.com/Latest-Energy-News/World-News/Norway-2.3-Trillion-Wealth-Fund-Posts-Record-High-Profit-in-H1.html"
+  },
+  {
+   "n": "NBIM, about the fund",
+   "u": "https://www.nbim.no/en/the-fund/"
   }
  ]
 }
