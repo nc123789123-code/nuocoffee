@@ -1,5 +1,29 @@
 [
  {
+  "id": "2026-12-21-bxdc-amazon-campuses",
+  "date": "2026-12-21",
+  "area": "Real estate",
+  "title": "Blackstone's data center trust buys control of two Amazon-leased campuses for about $5bn",
+  "short": "BXDC took a 75.1% stake in 13 new data center buildings in Indiana and Mississippi, funded partly with $2.5bn of non-recourse mortgage loans.",
+  "what": "Blackstone Digital Infrastructure Trust (BXDC) said in an 8-K filed December 21 that on December 18 it completed the acquisition of a 75.1% controlling interest in two data center campuses leased to Amazon, a deal reported at about $5 billion. The campuses comprise 13 newly built data centers: nine in northern Indiana, which the filing places in the greater Chicago market, and four in Mississippi. The filing also disclosed two non-recourse mortgage loans totaling $2.5 billion.",
+  "why": [
+   "It is the flight to quality in action: buyers are paying up for finished buildings with an investment-grade hyperscaler tenant, while neocloud projects struggle to get financed.",
+   "Non-recourse mortgages on stabilized, single-tenant campuses are the classic real estate way to finance data centers, and a sign lenders still like this end of the market.",
+   "A listed trust owning hyperscale campuses gives public investors a new way to own data center cash flows."
+  ],
+  "take": "Leased-up, hyperscaler-backed buildings are the safest asset in AI infrastructure right now, and they are priced like it.",
+  "src": [
+   {
+    "n": "Unusual Whales",
+    "u": "https://unusualwhales.com/news/blackstone-digital-infrastructure-trust-completes-data-center-acquisition-2026-12-21"
+   },
+   {
+    "n": "Unite.AI",
+    "u": "https://www.unite.ai/blackstones-bxdc-completes-acquisition-of-aws-data-center-ventures/"
+   }
+  ]
+ },
+ {
   "id": "2026-12-18-boj-hike",
   "date": "2026-12-18",
   "area": "Macro",
