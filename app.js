@@ -97,7 +97,7 @@
       full: true,
       page: "/cyber/",
       partiful: "",
-      luma: "",
+      luma: "https://luma.com/en63jq9n",
     },
     {
       title: "In Her Own Way",
