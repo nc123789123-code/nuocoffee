@@ -100,6 +100,19 @@
       luma: "",
     },
     {
+      title: "In Her Own Way",
+      vertical: "Women & Entrepreneurship",
+      formVertical: "Women & Entrepreneurship",
+      iso: "2027-01-08",
+      date: "Friday, Jan 8",
+      time: "6:00–8:00 PM",
+      place: "West Chelsea",
+      note: "Women & entrepreneurship",
+      full: false,
+      partiful: "",
+      luma: "https://luma.com/gokgrda9",
+    },
+    {
       title: "Healthcare × Finance × AI",
       vertical: "Healthcare × Finance × AI",
       formVertical: "Healthcare × Finance × AI",
@@ -311,6 +324,7 @@
     if (n.indexOf("crypto") > -1)         return { c: "var(--indigo)",    i: "chart" };
     if (n.indexOf("healthcare") > -1)     return { c: "var(--pink)",      i: "pulse" };
     if (n.indexOf("cyber") > -1)          return { c: "var(--sky)",       i: "shield" };
+    if (n.indexOf("entrepreneur") > -1)   return { c: "var(--pink)",      i: "briefcase" };
     if (/\bai\b/.test(n))                 return { c: "var(--sky)",       i: "cpu" };
     if (n.indexOf("private equity") > -1) return { c: "var(--tiffany)",   i: "bank" };
     if (n.indexOf("private credit") > -1) return { c: "var(--tiffany)",   i: "receipt" };
