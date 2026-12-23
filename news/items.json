@@ -1,5 +1,33 @@
 [
  {
+  "id": "2026-12-21-chip-export-bill",
+  "date": "2026-12-21",
+  "area": "AI",
+  "title": "Congress passes a bill to tighten AI chip export controls, sending it to Trump",
+  "short": "The House voted 331–0 after unanimous Senate approval. The package tightens chip tracking, targets smuggling and raises penalties.",
+  "what": "The House passed a bill to tighten export controls on advanced AI chips by 331–0 on December 21, after the Senate approved it unanimously in a rare weekend session; it now goes to President Trump. The package combines parts of the AI Overwatch Act, the Chip Security Act and the MATCH Act: tighter tracking of chip exports, measures against smuggling and higher civil penalties. One report says it also requires the administration to notify Congress when certain chips are approved for sale to China and bars sales of Nvidia's more advanced Blackwell chips there; the final details should be checked against the enrolled text. The push followed investigations into Nvidia chips reaching China despite existing rules. The White House did not immediately say whether Trump will sign it.",
+  "why": [
+   "Export limits cap one of the largest potential markets for AI chips, which feeds into chipmakers' revenue forecasts and the cash flows behind their debt.",
+   "Tracking and anti-smuggling rules add compliance costs and paperwork across the chip supply chain, including resellers and cloud providers.",
+   "Nvidia is already under review: S&P put its AA rating on watch for a possible downgrade in November over governance concerns."
+  ],
+  "take": "Policy risk for AI hardware is now bipartisan and unanimous. Underwrite chip-linked revenue with China largely out of the picture.",
+  "src": [
+   {
+    "n": "Philadelphia Inquirer (AP)",
+    "u": "https://www.inquirer.com/news/nation-world/house-unanimous-vote-export-control-advanced-computer-chips-nvidia-huang-lutnick-trump-20261221.html"
+   },
+   {
+    "n": "CTV News",
+    "u": "https://www.ctvnews.ca/sci-tech/article/us-senate-house-approve-chips-export-control-legislation-send-bill-to-trump/"
+   },
+   {
+    "n": "The Next Web (S&P watch)",
+    "u": "https://thenextweb.com/news/nvidia-credit-rating-sp-creditwatch-governance"
+   }
+  ]
+ },
+ {
   "id": "2026-12-21-bxdc-amazon-campuses",
   "date": "2026-12-21",
   "area": "Real estate",
