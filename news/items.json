@@ -1,5 +1,29 @@
 [
  {
+  "id": "2026-12-23-gdp-pce",
+  "date": "2026-12-23",
+  "area": "Macro",
+  "title": "Q3 growth holds at 4.3% as November PCE inflation cools to 0.1% for the month",
+  "short": "The BEA left third-quarter GDP growth at a 4.3% annual rate. November PCE prices reportedly rose 0.1%, with core up 0.2%.",
+  "what": "The U.S. economy grew at a 4.3% annual rate in the third quarter, the Bureau of Economic Analysis said in its third estimate on December 23, unchanged from the second estimate and up from 3.4% in the first. Quarterly PCE price inflation was revised up 0.1 point, to 2.2% for the headline and 2.6% excluding food and energy, both annualized. In the monthly data released the same morning, the November PCE price index reportedly rose 0.1% and core PCE 0.2%, roughly in line with forecasts, though reports of the details differ.",
+  "why": [
+   "Strong growth with cooling monthly inflation is the mix the Fed needs to slow its hikes, but one month will not change the January debate.",
+   "A 4.3% growth rate means the economy has absorbed two rate hikes so far, which supports corporate cash flows and credit quality for now.",
+   "The data close the year: credit investors head into 2027 with solid growth, rates above 4% and inflation still above target."
+  ],
+  "take": "The economy is running hot enough to justify the Fed's hikes and cool enough on inflation to argue for a pause. Expect the January decision to be close.",
+  "src": [
+   {
+    "n": "BEA",
+    "u": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+   },
+   {
+    "n": "Zacks",
+    "u": "https://www.zacks.com/stock/news/3049849/big-morning-for-economic-data-pre-markets-mixed"
+   }
+  ]
+ },
+ {
   "id": "2026-12-21-chip-export-bill",
   "date": "2026-12-21",
   "area": "AI",
