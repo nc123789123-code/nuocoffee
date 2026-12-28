@@ -1,5 +1,33 @@
 [
  {
+  "id": "2026-12-23-us-china-truce",
+  "date": "2026-12-23",
+  "area": "Macro",
+  "title": "The U.S. and China extend their trade truce by six months, to July 10, 2027",
+  "short": "The truce was due to expire on January 10. It adds no new terms and, a U.S. official said, does not cover export controls.",
+  "what": "The Trump administration said on December 23 that the U.S. and China had agreed to extend their trade truce by six months, moving the deadline from January 10 to July 10, 2027; China's Ministry of Commerce confirmed it the next day. The extension follows a meeting between President Trump and Chinese leader Xi Jinping at the G20 summit in Miami. It keeps the existing terms: lower fentanyl-related U.S. tariffs, suspended higher reciprocal tariffs and China's suspension of the rare earth export controls it announced in October 2025. A U.S. official told Reuters the extension does not cover export controls, and Beijing has warned of possible countermeasures over the chip export bill Congress just passed.",
+  "why": [
+   "Six more months of stable tariffs takes one big risk off the table for companies with China supply chains heading into 2027.",
+   "Rare earth supplies matter for chips, power equipment and defense, so keeping China's export controls suspended helps the data center and grid build-out.",
+   "Export controls are outside the truce, so the chip bill is now the main flashpoint that could unsettle it."
+  ],
+  "take": "A truce with a carve-out: tariffs are calm, technology is not. Price China risk through chips, not tariffs.",
+  "src": [
+   {
+    "n": "Al Jazeera",
+    "u": "https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+   },
+   {
+    "n": "Bloomberg Law",
+    "u": "https://news.bloomberglaw.com/tariff-news/us-china-to-extend-trade-truce-by-six-months-bessent-says-1"
+   },
+   {
+    "n": "Washington Times (AP)",
+    "u": "https://www.washingtontimes.com/news/2026/dec/24/us-china-agree-extend-trade-truce-six-months/"
+   }
+  ]
+ },
+ {
   "id": "2026-12-23-gdp-pce",
   "date": "2026-12-23",
   "area": "Macro",

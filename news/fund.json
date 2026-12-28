@@ -1,70 +1,70 @@
 {
- "id": "gpfg",
- "updated": "2026-12-21",
- "name": "Government Pension Fund Global",
- "ticker": "GPFG",
- "manager": "Norges Bank Investment Management (NBIM)",
- "type": "Sovereign wealth fund: equities, bonds, real estate",
- "launched": "1990 (first money in 1996)",
- "size": "About NOK 22.7trn, roughly $2.4trn (June 30, 2026)",
- "liquidity": "Mostly listed assets; a spending rule caps withdrawals",
- "dek": "Norway's oil fund, the world's largest sovereign wealth fund, and the clearest example of turning a commodity windfall into a global portfolio.",
+ "id": "pure-alpha",
+ "updated": "2026-12-28",
+ "name": "Bridgewater Pure Alpha",
+ "ticker": "Pure Alpha",
+ "manager": "Bridgewater Associates",
+ "type": "Global macro hedge fund",
+ "launched": "December 1991",
+ "size": "Not publicly disclosed",
+ "liquidity": "Private fund for large institutional investors",
+ "dek": "The flagship of the world's best-known macro hedge fund firm, which just had its best year on record after a long stretch of weak returns.",
  "timeline": [
   {
-   "when": "1990",
-   "what": "Norway's parliament creates the Government Petroleum Fund to save oil revenue for future generations."
+   "when": "1975",
+   "what": "Bridgewater Associates is founded."
   },
   {
-   "when": "1996",
-   "what": "The first capital transfer from oil income arrives."
+   "when": "Dec 1991",
+   "what": "Pure Alpha launches, trading interest rates, currencies, stocks and commodities around the world based on economic views."
   },
   {
-   "when": "1998",
-   "what": "Norges Bank Investment Management is set up and the fund starts buying shares."
+   "when": "1991–2005",
+   "what": "Loses money in only three calendar years, according to Institutional Investor."
   },
   {
-   "when": "2006",
-   "what": "Renamed the Government Pension Fund Global."
+   "when": "2008",
+   "what": "Gains 9.4% in a year when the S&P 500 falls 37%, cementing its reputation as a crisis hedge."
   },
   {
    "when": "2025",
-   "what": "Returns 15.1%, or NOK 2,362bn, ending the year at NOK 21,268bn."
+   "what": "Returns about 33%, its best year in the firm's 50 years, nearly double the S&P 500's gain, according to Reuters."
   },
   {
    "when": "H1 2026",
-   "what": "After a -1.9% first quarter, returns 9.4% for the half, NOK 1,753bn, its highest half-year krone return on record; value about NOK 22.7trn."
+   "what": "Reportedly up 8.1% in the first half, below the roughly 17% of the same period in 2025."
   }
  ],
  "why": [
-  "It is the largest sovereign wealth fund in the world and a reference point for long-term, low-cost global investing.",
-  "Because it holds a slice of nearly every large listed company, its returns track global markets closely, including the AI-heavy U.S. tech stocks.",
-  "A spending rule limits how much the government can take out each year, a model other commodity exporters study."
+  "Macro funds make money from moves in rates, currencies and commodities, so they tend to do well in years like 2026, when central banks are hiking.",
+  "Pure Alpha shows why investors hold macro: it can make money when stocks and bonds fall together.",
+  "Its long dry spell before 2025 is a reminder that even the best-known strategies can lag for years."
  ],
  "watch": [
-  "Full-year 2026 results, due early 2027",
-  "Exposure to U.S. tech and AI stocks",
-  "Withdrawals under the spending rule as oil income changes"
+  "Full-year 2026 return, usually reported in early January",
+  "How it traded this year's Fed, ECB and BoJ hikes",
+  "Client flows after the 2025 rebound"
  ],
  "src": [
   {
-   "n": "NBIM, half-year report 2026",
-   "u": "https://www.nbim.no/en/news-and-insights/reports/2026/half-year-report-2026/"
+   "n": "Finimize (Reuters)",
+   "u": "https://finimize.com/content/bridgewater-just-logged-its-best-year-in-50-years"
   },
   {
-   "n": "NBIM, record krone return (H1 2026)",
-   "u": "https://www.nbim.no/en/news-and-insights/the-press/press-releases/2026/record-high-krone-return-in-the-first-half-of-the-year/"
+   "n": "Hedgeweek",
+   "u": "https://www.hedgeweek.com/bridgewaters-pure-alpha-outpaces-peers-with-33-2025-gain/"
   },
   {
-   "n": "NBIM, annual report 2025",
-   "u": "https://www.nbim.no/en/news-and-insights/reports/2025/annual-report-2025/web-report-annual-report-2025/"
+   "n": "Institutional Investor",
+   "u": "https://www.institutionalinvestor.com/index%2ephp/article/2bsxa6cu6tic60cizc8ao/portfolio/in-disappointing-year-bridgewaters-flagship-fund-returns-0-5"
   },
   {
-   "n": "Oilprice",
-   "u": "https://oilprice.com/Latest-Energy-News/World-News/Norway-2.3-Trillion-Wealth-Fund-Posts-Record-High-Profit-in-H1.html"
+   "n": "Crypto Briefing (H1 2026)",
+   "u": "https://cryptobriefing.com/bridgewater-macro-fund-gains-h1-2026/"
   },
   {
-   "n": "NBIM, about the fund",
-   "u": "https://www.nbim.no/en/the-fund/"
+   "n": "Wikipedia",
+   "u": "https://en.wikipedia.org/wiki/Bridgewater_Associates"
   }
  ]
 }
