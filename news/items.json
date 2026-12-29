@@ -52,6 +52,30 @@
   ]
  },
  {
+  "id": "2026-12-22-td-srt-blocked",
+  "date": "2026-12-22",
+  "area": "Credit",
+  "title": "Canada's bank regulator reportedly blocks TD from capital relief on a data center loan hedge",
+  "short": "OSFI reportedly ruled that a significant risk transfer on a bundle of TD's data center loans did not qualify. TD shares fell more than 3%.",
+  "what": "Canada's banking regulator, OSFI, declined to let TD Bank count regulatory capital relief from a significant risk transfer (SRT) tied to a bundle of data center loans, concluding the structure did not meet its thresholds, according to people familiar with the matter cited by Bloomberg and The Logic. The decision reportedly concerns that particular loan bundle, not data center lending as a whole, and talks between banks and the regulator are ongoing. OSFI said it does not comment on specific transactions. TD shares fell more than 3% on the report. TD has said its AI-related lending is less than 1% of gross loans and not under stress, and its CET1 ratio is 14.0%.",
+  "why": [
+   "SRTs are one of the main ways banks offload data center risk; if regulators push back, banks have to hold more capital against these loans or lend less.",
+   "It is a test case: other regulators watching AI lending could take a similar view of synthetic risk transfers.",
+   "Less bank capacity pushes more data center financing toward private credit and insurers, at higher spreads."
+  ],
+  "take": "Regulators are starting to check whether banks have really shed AI risk or just moved it on paper. Expect SRT structures to get stricter.",
+  "src": [
+   {
+    "n": "American Banker (Bloomberg)",
+    "u": "https://www.americanbanker.com/external-article/regulators-block-td-from-capital-relief-on-data-center-loans"
+   },
+   {
+    "n": "The Logic",
+    "u": "https://thelogic.co/briefing/osfi-blocked-td-risk-transfer-on-data-centre-loans/"
+   }
+  ]
+ },
+ {
   "id": "2026-12-21-chip-export-bill",
   "date": "2026-12-21",
   "area": "AI",
