@@ -1,5 +1,33 @@
 [
  {
+  "id": "2026-12-29-10y-above-5",
+  "date": "2026-12-29",
+  "area": "Macro",
+  "title": "The 10-year Treasury yield climbs past 5% on bets of more Fed hikes",
+  "short": "The yield rose to roughly 5.06–5.10%, heading for its ninth straight daily gain, the longest run since late 2017. Stocks slipped.",
+  "what": "The 10-year Treasury yield rose to between about 5.06% and 5.10% on December 29, according to market recaps, and was on course for a ninth consecutive daily increase, its longest streak since late 2017. Bets on further Federal Reserve rate hikes lifted the dollar ahead of the minutes of the Fed's December meeting, due the next day. The S&P 500 fell about 0.35% to roughly 7,393 and the Nasdaq about 0.6%, led by a drop in Micron on worries about slowing memory price growth.",
+  "why": [
+   "A 10-year above 5% raises the base rate for mortgages, commercial real estate and long-dated infrastructure debt, including data center financings.",
+   "Higher long yields lower the value of long-duration assets, from growth stocks to stabilized real estate, through higher discount rates.",
+   "A long run of rising yields into year-end suggests investors expect inflation and Fed hikes to persist into 2027."
+  ],
+  "take": "Long rates are doing some of the Fed's tightening for it. Refinancing in 2027 will be priced off a base above 5%.",
+  "src": [
+   {
+    "n": "Motley Fool",
+    "u": "https://fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise"
+   },
+   {
+    "n": "Babypips",
+    "u": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-29"
+   },
+   {
+    "n": "StockMarketWatch",
+    "u": "https://stockmarketwatch.com/digest/2026-12-29"
+   }
+  ]
+ },
+ {
   "id": "2026-12-23-us-china-truce",
   "date": "2026-12-23",
   "area": "Macro",
