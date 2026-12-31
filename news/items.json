@@ -1,5 +1,33 @@
 [
  {
+  "id": "2026-12-30-fomc-minutes",
+  "date": "2026-12-30",
+  "area": "Macro",
+  "title": "Fed minutes: almost all officials expect more hikes, and a couple saw merit in a half-point move",
+  "short": "Minutes of the December 8–9 meeting show broad agreement that rates need to go higher, with inflation risks tilted to the upside.",
+  "what": "Minutes of the Fed's December 8–9 meeting, released December 30, show that almost all officials expect further rate increases to be needed and see inflation risks as elevated and tilted to the upside. A couple of participants saw some merit in a 50 basis point increase before agreeing that 25 basis points was appropriate; the committee voted unanimously to raise the target range to 4.00–4.25%. The minutes do not say when the next hike will come, leaving the January 26–27 meeting as the next decision point.",
+  "why": [
+   "The bar for a pause is high: officials were debating bigger moves, not stopping.",
+   "Floating-rate borrowers, from leveraged loans to data center construction debt, should plan for base rates rising further in early 2027.",
+   "With the 10-year already above 5%, more hikes keep pressure on refinancing and on long-duration asset valuations."
+  ],
+  "take": "The Fed ends 2026 leaning hawkish. Treat a January hike as the base case unless inflation data surprise to the downside.",
+  "src": [
+   {
+    "n": "Digg (news summary)",
+    "u": "https://digg.com/world-business/pwj9wjuq"
+   },
+   {
+    "n": "JKN News",
+    "u": "https://news.jkn.co.kr/editions/english/post/1215853"
+   },
+   {
+    "n": "Federal Reserve calendar",
+    "u": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   }
+  ]
+ },
+ {
   "id": "2026-12-29-10y-above-5",
   "date": "2026-12-29",
   "area": "Macro",
