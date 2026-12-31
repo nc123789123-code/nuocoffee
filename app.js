@@ -107,7 +107,7 @@
       date: "Friday, Jan 8",
       time: "6:00–8:00 PM",
       place: "West Chelsea",
-      note: "Women & entrepreneurship",
+      note: "Panel · four women founders in lifestyle design, art advisory, med spa and music",
       full: false,
       partiful: "",
       luma: "https://luma.com/gokgrda9",

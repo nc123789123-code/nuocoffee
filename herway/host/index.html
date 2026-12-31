@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Host run sheet · In Her Own Way</title>
+<meta name="robots" content="noindex" />
+<meta name="theme-color" content="#1c1614" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
+<style>
+:root{--bg:#1c1614;--surface:rgba(242,234,223,.04);--text:#f2eadf;--muted:#b9ac9c;--dim:#857868;--line:rgba(242,234,223,.12);--teal:#5fd4c4;--pink:#e8819f;
+--display:'Playfair Display',Georgia,serif;--body:'Inter',system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);color:var(--text);font-family:var(--body);font-size:clamp(16px,1.6vw,20px);line-height:1.6;-webkit-font-smoothing:antialiased;}
+.top{position:sticky;top:0;z-index:5;background:rgba(28,22,20,.96);border-bottom:1px solid var(--line);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);}
+.top__in{max-width:1000px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
+.clock{font-family:var(--display);font-size:clamp(1.6rem,3.4vw,2.4rem);font-variant-numeric:lining-nums tabular-nums;line-height:1;}
+.now{flex:1;min-width:200px;}
+.now small{display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;color:var(--dim);text-transform:uppercase;}
+.now b{font-weight:600;font-size:1rem;display:block;line-height:1.35;}
+.timer{font-family:var(--mono);font-size:1.1rem;font-weight:600;color:var(--teal);font-variant-numeric:tabular-nums;white-space:nowrap;}
+.timer.over{color:var(--pink);}
+.ctl{display:flex;gap:6px;}
+.ctl button{font-family:var(--mono);font-size:.72rem;font-weight:600;letter-spacing:.06em;color:var(--text);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 13px;cursor:pointer;}
+.ctl button.on{border-color:var(--teal);color:var(--teal);}
+main{max-width:1000px;margin:0 auto;padding:18px 20px 80px;}
+h1{font-family:var(--display);font-weight:500;font-size:clamp(1.6rem,3vw,2.2rem);margin:6px 0 2px;}
+.sub{color:var(--muted);font-size:.85rem;margin-bottom:14px;}
+.ph{margin:26px 0 8px;padding-top:14px;border-top:1px solid var(--line);}
+.pk{display:block;font-family:var(--mono);font-size:.72rem;font-weight:600;letter-spacing:.14em;color:var(--teal);text-transform:uppercase;}
+.pz{display:block;font-family:var(--display);font-size:1.4rem;line-height:1.3;margin-top:2px;}
+.pl{display:block;color:var(--muted);font-size:.92rem;margin-top:4px;}
+.seg{display:grid;grid-template-columns:88px 1fr;gap:14px;padding:14px 14px;margin:8px 0;border:1px solid var(--line);border-radius:14px;background:var(--surface);cursor:pointer;transition:opacity .2s;}
+.seg.done{opacity:.45;}
+.seg.cur{border-color:var(--teal);box-shadow:0 0 0 1px var(--teal) inset;background:rgba(95,212,196,.07);opacity:1;}
+.tm b{display:block;font-family:var(--display);font-size:1.5rem;font-weight:500;line-height:1.1;font-variant-numeric:lining-nums;}
+.tm span{font-family:var(--mono);font-size:.66rem;color:var(--dim);}
+.tt{font-weight:700;font-size:1.08rem;line-height:1.4;}
+.qn{font-family:var(--mono);font-size:.78rem;color:var(--teal);margin-right:8px;}
+.who{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 2px;}
+.who span{font-family:var(--mono);font-size:.72rem;font-weight:600;color:var(--teal);border:1px solid var(--teal);border-radius:999px;padding:2px 10px;}
+.ctx{color:var(--muted);font-size:.9rem;margin-top:6px;}
+.qq{font-size:1.08rem;margin-top:6px;line-height:1.7;}
+.say{margin-top:6px;font-size:1.02rem;line-height:1.75;border-left:2px solid var(--pink);padding-left:12px;}
+.k-qa .tt,.k-qa .tm b{color:var(--pink);}
+.k-qa{border-style:dashed;}
+@media (max-width:600px){.seg{grid-template-columns:1fr;gap:4px;}.tm{display:flex;gap:8px;align-items:baseline;}.tm b{font-size:1.2rem;}}
+@media print{
+  :root{--bg:#fff;--text:#111;--muted:#444;--dim:#666;--line:#ccc;--teal:#0e7a6d;--pink:#a8284f;--surface:#fff;}
+  .top{display:none;} body{font-size:11pt;} .seg{break-inside:avoid;padding:8px 10px;margin:5px 0;} .seg.done,.seg.cur{opacity:1;box-shadow:none;background:#fff;border-color:#ccc;}
+  .ph{break-after:avoid;}
+}
+.guests{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:6px 0 4px;}
+.guest{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--surface);}
+.guest b{display:block;font-size:1rem;}
+.guest span{font-size:.85rem;color:var(--muted);}
+.theme{font-family:var(--display);font-size:1.15rem;color:var(--muted);margin:2px 0 10px;}
+</style>
+</head>
+<body>
+<div class="top"><div class="top__in">
+  <div class="clock" id="clock">--:--</div>
+  <div class="now"><small id="nowlab">现在</small><b id="nowt">点一下任意环节开始计时</b></div>
+  <div class="timer" id="timer"></div>
+  <div class="ctl"><button id="prev" aria-label="上一个">←</button><button id="next" aria-label="下一个">→</button><button id="auto" title="按纽约时间自动跟随">按时间</button></div>
+</div></div>
+<main>
+  <h1>主持人流程 · In Her Own Way</h1>
+  <p class="theme">以她的方式，走自己的路 · Women &amp; Entrepreneurship</p>
+  <p class="sub">周五 1月8日 · 6:00–8:00 PM · West Chelsea。点一个环节就从那里开始计时；键盘 ← → 切换；“按时间”会按纽约时间自动跟随（活动当天默认开启）。每题的时间是建议，可以灵活调整。打印会自动变成白底。</p>
+  <div class="guests"><div class="guest"><b>Arya Li</b><span>纽约心声中文合唱团创始人、指挥</span></div><div class="guest"><b>Elin Shi</b><span>Sāmsam Living 山山聆物创始人</span></div><div class="guest"><b>Kailin Li</b><span>Artvest Advisory 创始人</span></div><div class="guest"><b>Yulin Chen</b><span>Glowme Med Spa 创始人，前金融从业者</span></div></div>
+  <p class="sub">名字后面是建议回答的嘉宾，顺序不代表先后。每位嘉宾 4 题，Q9 大家都答；每两位嘉宾之间都有一起回答的题。</p>
+  <section class="seg k-plain" data-a="1080" data-b="1100" data-i="0" data-l="签到 &amp; Networking"><div class="tm"><b>6:00</b><span>20 分钟</span></div><div class="bd"><div class="tt">签到 &amp; Networking</div><p class="ctx">嘉宾建议 5:45 前到场，先认识一下彼此。</p></div></section><section class="seg k-script" data-a="1100" data-b="1110" data-i="1" data-l="开场 &amp; 嘉宾自我介绍"><div class="tm"><b>6:20</b><span>10 分钟</span></div><div class="bd"><div class="tt">开场 &amp; 嘉宾自我介绍</div><p class="say">欢迎大家来到新年的第一场 Onlu Panel。今天的主题是 In Her Own Way，以她的方式，走自己的路。我们请到了四位来自生活美学、艺术咨询、医疗美容和音乐文化领域的女性创业者，聊聊她们怎么把热爱和专业变成事业。先请四位用一两分钟介绍一下自己，和你现在在做的事。</p><p class="ctx">按英文名字顺序：Arya、Elin、Kailin、Yulin。每位 1–2 分钟。</p></div></section><div class="ph"><span class="pk">Part I · 6:30–6:45</span><span class="pz">创业初心：从热爱到事业</span><span class="pl">主持人：我们先从最开始聊起：为什么决定自己做？</span></div><section class="seg k-script" data-a="1110" data-b="1111" data-i="2" data-l="进入 Panel"><div class="tm"><b>6:30</b><span>1 分钟</span></div><div class="bd"><div class="tt">进入 Panel</div><p class="say">四位做的事情看起来很不一样，但其实都在回答同一个问题：怎么把自己真正在意的东西，做成一份能长久走下去的事业。我们就从最开始的那一步聊起。</p></div></section><section class="seg k-q" data-a="1111" data-b="1118" data-i="3" data-l="Q1 · 从原来的路上走出来"><div class="tm"><b>6:31</b><span>7 分钟</span></div><div class="bd"><div class="tt"><span class="qn">Q1</span>从原来的路上走出来</div><div class="who"><span>Yulin</span><span>Kailin</span></div><p class="ctx">主持人：每个人创业前都有一份原来的工作或者生活轨道。</p><p class="qq">从原来的职业轨道走出来自己做，最难放下的是什么？是什么时候、因为什么，让你确定“就是现在”？</p></div></section><section class="seg k-q" data-a="1118" data-b="1125" data-i="4" data-l="Q2 · 热爱和事业之间"><div class="tm"><b>6:38</b><span>7 分钟</span></div><div class="bd"><div class="tt"><span class="qn">Q2</span>热爱和事业之间</div><div class="who"><span>Arya</span><span>Elin</span></div><p class="ctx">主持人：把喜欢的事情变成工作，是很多人的梦想，也是很多人的顾虑。</p><p class="qq">把热爱变成事业以后，热爱会不会被消耗？你是怎么一边守住初心，一边让它能活下去、养活自己的？</p></div></section><div class="ph"><span class="pk">Part II · 6:45–7:00</span><span class="pz">客户与品牌</span><span class="pl">主持人：有了想法之后，怎么让别人看见你、选择你？</span></div><section class="seg k-q" data-a="1125" data-b="1132" data-i="5" data-l="Q3 · 第一批客户"><div class="tm"><b>6:45</b><span>7 分钟</span></div><div class="bd"><div class="tt"><span class="qn">Q3</span>第一批客户</div><div class="who"><span>Elin</span><span>Yulin</span></div><p class="ctx">主持人：一个新品牌最难的，往往是让第一批人走进来。</p><p class="qq">你们的第一批客户或者成员是怎么来的？现在主要靠什么找到新客户：口碑、社交媒体，还是社群？</p></div></section><section class="seg k-q" data-a="1132" data-b="1140" data-i="6" data-l="Q4 · 品味、信任和品牌"><div class="tm"><b>6:52</b><span>8 分钟</span></div><div class="bd"><div class="tt"><span class="qn">Q4</span>品味、信任和品牌</div><div class="who"><span>Kailin</span><span>Arya</span></div><p class="ctx">主持人：你们卖的很多时候不只是一个产品，而是品味、信任和体验。</p><p class="qq">怎么让别人相信你、愿意为此付费？你的品牌是怎么一点一点建立起来的？</p></div></section><div class="ph"><span class="pk">Part III · 7:00–7:15</span><span class="pz">商业模式与不确定性</span><span class="pl">主持人：接下来聊点实际的：钱和难关。</span></div><section class="seg k-q" data-a="1140" data-b="1147" data-i="7" data-l="Q5 · 生意怎么算账"><div class="tm"><b>7:00</b><span>7 分钟</span></div><div class="bd"><div class="tt"><span class="qn">Q5</span>生意怎么算账</div><div class="who"><span>Yulin</span><span>Kailin</span></div><p class="ctx">主持人：热爱需要一个能持续的商业模式来支撑。</p><p class="qq">你的生意主要靠什么赚钱？定价是怎么定的？一路上有没有走过弯路、调整过方向？</p></div></section><section class="seg k-q" data-a="1147" data-b="1155" data-i="8" data-l="Q6 · 最难的那段时间"><div class="tm"><b>7:07</b><span>8 分钟</span></div><div class="bd"><div class="tt"><span class="qn">Q6</span>最难的那段时间</div><div class="who"><span>Arya</span><span>Elin</span></div><p class="ctx">主持人：创业很少一帆风顺。</p><p class="qq">创业到现在，最不确定、最难熬的一段是什么时候？当时是怎么撑过来的？</p></div></section><div class="ph"><span class="pk">Part IV · 7:15–7:30</span><span class="pz">个人成长、自由与成功</span><span class="pl">主持人：最后，聊聊创业带给自己的变化。</span></div><section class="seg k-q" data-a="1155" data-b="1161" data-i="9" data-l="Q7 · 作为女性创业者"><div class="tm"><b>7:15</b><span>6 分钟</span></div><div class="bd"><div class="tt"><span class="qn">Q7</span>作为女性创业者</div><div class="who"><span>Elin</span><span>Kailin</span></div><p class="ctx">主持人：今天的主题是女性和创业。</p><p class="qq">作为女性创业者，你有没有遇到过特别的挑战，或者反而觉得有某种优势？一路上有哪些人或资源特别帮到你？</p></div></section><section class="seg k-q" data-a="1161" data-b="1167" data-i="10" data-l="Q8 · 自由和成功"><div class="tm"><b>7:21</b><span>6 分钟</span></div><div class="bd"><div class="tt"><span class="qn">Q8</span>自由和成功</div><div class="who"><span>Yulin</span><span>Arya</span></div><p class="ctx">主持人：很多人创业，是为了更多的自由。</p><p class="qq">创业之后，你对“自由”和“成功”的定义有变化吗？现在的你，会怎么定义它们？</p></div></section><section class="seg k-q" data-a="1167" data-b="1170" data-i="11" data-l="Q9 · 一句话"><div class="tm"><b>7:27</b><span>3 分钟</span></div><div class="bd"><div class="tt"><span class="qn">Q9</span>一句话</div><div class="who"><span>All speakers</span></div><p class="ctx">主持人：最后一个问题，请四位都说一下。</p><p class="qq">给正在考虑创业、或者想换一种活法的女性朋友，一句最想说的话。</p></div></section><section class="seg k-qa" data-a="1170" data-b="1185" data-i="12" data-l="观众 Q&amp;A"><div class="tm"><b>7:30</b><span>15 分钟</span></div><div class="bd"><div class="tt">观众 Q&amp;A</div><p class="say">谢谢四位的分享。接下来把时间交给大家，提问前可以简单介绍一下自己，也可以指定想问的嘉宾。</p><p class="ctx">控制每个问题的长度；如果某位嘉宾一直没被问到，可以主动请她补充。</p></div></section><section class="seg k-script" data-a="1185" data-b="1200" data-i="13" data-l="收尾 &amp; Networking"><div class="tm"><b>7:45</b><span>15 分钟</span></div><div class="bd"><div class="tt">收尾 &amp; Networking</div><p class="say">今天的 Panel 就到这里，再次谢谢 Arya、Elin、Kailin 和 Yulin，也谢谢大家在新年第一场活动来到这里。接下来是自由交流时间，嘉宾都会留下来，欢迎大家继续聊。也欢迎在 Onlu Members 里互相加联系方式。</p><p class="ctx">可以提醒大家合影。</p></div></section>
+</main>
+<script>
+(function(){
+  var segs=[].slice.call(document.querySelectorAll('.seg'));
+  var cur=-1, started=0, auto=false;
+  function nyNow(){var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit',hour12:false,second:'2-digit',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());var o={};p.forEach(function(x){o[x.type]=x.value;});return {date:o.year+'-'+o.month+'-'+o.day,min:(+o.hour%24)*60+(+o.minute),sec:((+o.hour%24)*60+(+o.minute))*60+(+o.second)};}
+  function fmtClock(m){var h=Math.floor(m/60),mm=m%60,ap=h>=12?'PM':'AM';h=h%12||12;return h+':'+(mm<10?'0':'')+mm+' '+ap;}
+  function set(i,scroll){
+    if(i<0||i>=segs.length)return;
+    cur=i; started=Date.now();
+    segs.forEach(function(s,j){s.classList.toggle('cur',j===i);s.classList.toggle('done',j<i);});
+    document.getElementById('nowt').textContent=segs[i].dataset.l;
+    var nx=segs[i+1];document.getElementById('nowlab').textContent='现在'+(nx?' · 下一个 '+fmtClock(+nx.dataset.a)+' '+nx.dataset.l:'');
+    if(scroll){segs[i].scrollIntoView({block:'start',behavior:'auto'});window.scrollBy(0,-90);}
+    tick();
+  }
+  function tick(){
+    var n=nyNow();document.getElementById('clock').textContent=fmtClock(n.min);
+    if(auto){var idx=-1;segs.forEach(function(s,j){if(n.min>=+s.dataset.a&&n.min<+s.dataset.b)idx=j;});if(idx>=0&&idx!==cur){set(idx,true);}}
+    var t=document.getElementById('timer');
+    if(cur<0){t.textContent='';return;}
+    var dur=(+segs[cur].dataset.b-+segs[cur].dataset.a)*60, left=auto?(+segs[cur].dataset.b*60-n.sec):dur-Math.floor((Date.now()-started)/1000);
+    var a=Math.abs(left),s=(Math.floor(a/60))+':'+('0'+(a%60)).slice(-2);
+    t.textContent=left>=0?'剩 '+s:'超时 '+s; t.classList.toggle('over',left<0);
+  }
+  segs.forEach(function(s,j){s.addEventListener('click',function(){auto=false;document.getElementById('auto').classList.remove('on');set(j,false);});});
+  document.getElementById('prev').onclick=function(){auto=false;document.getElementById('auto').classList.remove('on');set(Math.max(cur-1,0),true);};
+  document.getElementById('next').onclick=function(){auto=false;document.getElementById('auto').classList.remove('on');set(Math.min(cur+1,segs.length-1),true);};
+  document.getElementById('auto').onclick=function(){auto=!auto;this.classList.toggle('on',auto);cur=-2;tick();};
+  document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')document.getElementById('next').click();if(e.key==='ArrowLeft')document.getElementById('prev').click();});
+  if(nyNow().date==='2027-01-08'){auto=true;document.getElementById('auto').classList.add('on');}
+  tick(); setInterval(tick,1000);
+})();
+</script>
+</body>
+</html>
