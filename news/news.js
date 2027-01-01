@@ -259,6 +259,9 @@
     { d: "2026-12-10", t: "8:30 AM", e: "CPI inflation", x: "November consumer prices", src: BLS_SCHED },
     { d: "2026-12-15", t: "8:30 AM", e: "PPI", x: "November producer prices", src: BLS_SCHED },
     { d: "2026-12-23", t: "8:30 AM", e: "PCE inflation", x: "November PCE; Q3 GDP third estimate", src: BEA_SCHED },
+    { d: "2027-01-08", t: "8:30 AM", e: "Jobs report", x: "December payrolls and unemployment rate", src: BLS_SCHED },
+    { d: "2027-01-13", t: "8:30 AM", e: "CPI inflation", x: "December consumer prices", src: BLS_SCHED },
+    { d: "2027-01-14", t: "8:30 AM", e: "PPI", x: "December producer prices", src: BLS_SCHED },
     { d: "2027-01-27", t: "2:00 PM", e: "Fed decision", x: "FOMC rate decision (Jan 26\u201327, tentative)", src: FED_CAL }
   ];
   var WEEKDAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
